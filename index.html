@@ -764,10 +764,6 @@
 </div>
 <div class="fabbar" id="fabbar">
 <a class="join" id="join" href="https://docs.google.com/forms/d/18MqYXiKw-VQP9Fv5CIg65BsEJQxG1R-H9hxU1ywAfBQ/viewform" target="_blank" rel="noopener" title="Hazte socio de la Associació Liantes Metaleros" data-t-title><span class="sk">💀</span> <span data-t>Hazte socio</span></a>
-<div class="tip hidden" id="tip" role="complementary" aria-label="Invítame a algo" data-t-aria>
-  <button class="tip-toggle" id="tip-toggle" aria-expanded="false" aria-controls="tip-amts"><span class="cup">🍺</span> <span class="tip-full" data-t>Invítame a algo</span><span class="tip-short" data-t>Invítame</span> <span class="chev">▲</span></button>
-  <div class="tip-amts" id="tip-amts"></div>
-</div>
 </div>
 <footer>
   <div class="social">
@@ -2016,24 +2012,14 @@ const Deco = (() => {
 })();
 Deco.apply();
 
-/* ---------- Botón flotante "Invítame a algo" ---------- */
+/* ---------- Tarjetas "Invítame a algo" (inicio y fin de partida) ---------- */
 (() => {
   const user = PAYPAL_ME.trim().replace(/^https?:\/\/(www\.)?(paypal\.me|paypal\.com\/paypalme)\//i, "").replace(/\/.*$/, "");
   if (!user) return;
   const url = n => `https://www.paypal.com/paypalme/${encodeURIComponent(user)}/${n}EUR`;
   const amts = DONATION_AMOUNTS.map(([n, e]) =>
     `<a class="amt" href="${url(n)}" target="_blank" rel="noopener" aria-label="${T("Invitar con {n} euros por PayPal", {n})}">${e} ${n} €</a>`).join("");
-  $("tip-amts").innerHTML = amts;
   document.querySelectorAll("[data-tipcard]").forEach(c => { c.querySelector(".tc-amts").innerHTML = amts; c.classList.remove("hidden"); });
-  const tip = $("tip");
-  tip.classList.remove("hidden");
-  $("tip-toggle").addEventListener("click", e => {
-    if (matchMedia("(min-width:1100px)").matches) return;
-    const open = tip.classList.toggle("open");
-    $("tip-toggle").setAttribute("aria-expanded", open);
-    e.stopPropagation();
-  });
-  document.addEventListener("click", e => { if (!tip.contains(e.target)){ tip.classList.remove("open"); $("tip-toggle").setAttribute("aria-expanded", false); } });
 })();
 
 
