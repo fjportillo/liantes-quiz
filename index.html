@@ -2025,7 +2025,7 @@ Deco.apply();
 (() => {
   const user = PAYPAL_ME.trim().replace(/^https?:\/\/(www\.)?(paypal\.me|paypal\.com\/paypalme)\//i, "").replace(/\/.*$/, "");
   if (!user && !KOFI_URL && !Object.keys(STRIPE_LINKS).length) return;
-  const url = n => `https://www.paypal.com/paypalme/${encodeURIComponent(user)}/${n}EUR`;
+  const url = n => `https://www.paypal.com/paypalme/${encodeURIComponent(user)}/${n}EUR?country.x=ES&locale.x=${LANG === "en" ? "en_GB" : "es_ES"}`;   // país y idioma de PayPal
   const amts = !user ? "" : DONATION_AMOUNTS.map(([n, e]) =>
     `<a class="amt" href="${url(n)}" target="_blank" rel="noopener" aria-label="${T("Invitar con {n} euros por PayPal", {n})}">${e} ${n} €</a>`).join("");
   const card = DONATION_AMOUNTS.filter(([n]) => STRIPE_LINKS[n]).map(([n, e]) =>
