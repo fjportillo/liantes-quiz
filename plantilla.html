@@ -234,6 +234,13 @@
   footer .social svg{width:34px;height:34px;fill:currentColor}
   footer .shop{display:inline-block;background:#000;color:#fff;text-decoration:none;font-family:"Red Hat Display";font-size:13px;padding:10px 16px;border:1px solid var(--line);margin-bottom:14px}
   footer .shop:hover{background:var(--blue)}
+  /* Tarjeta "Invítame a algo" visible en inicio y fin de partida */
+  .tipcard{margin-top:16px;border:1px solid rgba(255,196,57,.6);background:linear-gradient(135deg,rgba(255,196,57,.14),rgba(255,196,57,.03));padding:14px 14px 12px;text-align:center}
+  .tipcard .tc-t{font-family:"Red Hat Display";font-weight:900;font-size:16px;color:#ffc439;letter-spacing:.3px}
+  .tipcard .tc-s{font-size:13px;color:var(--muted);margin:3px 0 10px;line-height:1.35}
+  .tipcard .tc-amts{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+  .tipcard .amt{flex:1;min-width:84px;max-width:140px;display:inline-flex;justify-content:center;align-items:center;gap:6px;min-height:44px;padding:8px 12px;border-radius:999px;background:#ffc439;color:#1a1a1a;text-decoration:none;font-weight:900;font-size:15px;font-family:"Red Hat Display";transition:filter .15s,transform .1s}
+  .tipcard .amt:hover{filter:brightness(1.07);transform:translateY(-1px)}
   /* ---------- Botón flotante "Invítame a algo" ---------- */
   .fabbar{position:fixed;left:0;right:0;bottom:0;z-index:45;display:flex;justify-content:space-between;align-items:flex-end;gap:10px;pointer-events:none;
     padding:0 max(14px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left))}
@@ -577,6 +584,7 @@
     </div>
     <button id="btn-start" class="btn block" data-t>¡A liarla!</button>
     <div class="start-2"><button id="btn-hof-start" class="btn ghost hof" data-t>🏆 Hall of Fame</button><button id="btn-prof-start" class="btn ghost hof" data-t>👤 Mi perfil</button></div>
+    <div class="tipcard hidden" data-tipcard><div class="tc-t" data-t>🍺 ¿Te gusta el quiz? Invítame a algo</div><div class="tc-s" data-t>Es gratis y sin anuncios. Con tu ayuda mantenemos el servidor y seguimos creando preguntas.</div><div class="tc-amts"></div></div>
 <!--#marca:evento-->    <div class="group-links">
       <a href="jugar.html" data-t>📱 Tengo un código de sala</a>
       <a href="evento.html" data-t>📺 Modo evento (jugar en grupo)</a>
@@ -634,6 +642,7 @@
     <div class="share-row">
       <button id="btn-share-img" class="btn" data-t>📤 Compartir en redes</button>
     </div>
+    <div class="tipcard hidden" data-tipcard><div class="tc-t" data-t>🍺 ¿Te gusta el quiz? Invítame a algo</div><div class="tc-s" data-t>Es gratis y sin anuncios. Con tu ayuda mantenemos el servidor y seguimos creando preguntas.</div><div class="tc-amts"></div></div>
     <div class="actions">
       <button id="btn-again" class="btn" data-t>Jugar otra vez</button>
       <button id="btn-hof-end" class="btn ghost" data-t>🏆 Hall of Fame</button>
@@ -2012,8 +2021,10 @@ Deco.apply();
   const user = PAYPAL_ME.trim().replace(/^https?:\/\/(www\.)?(paypal\.me|paypal\.com\/paypalme)\//i, "").replace(/\/.*$/, "");
   if (!user) return;
   const url = n => `https://www.paypal.com/paypalme/${encodeURIComponent(user)}/${n}EUR`;
-  $("tip-amts").innerHTML = DONATION_AMOUNTS.map(([n, e]) =>
+  const amts = DONATION_AMOUNTS.map(([n, e]) =>
     `<a class="amt" href="${url(n)}" target="_blank" rel="noopener" aria-label="${T("Invitar con {n} euros por PayPal", {n})}">${e} ${n} €</a>`).join("");
+  $("tip-amts").innerHTML = amts;
+  document.querySelectorAll("[data-tipcard]").forEach(c => { c.querySelector(".tc-amts").innerHTML = amts; c.classList.remove("hidden"); });
   const tip = $("tip");
   tip.classList.remove("hidden");
   $("tip-toggle").addEventListener("click", e => {
