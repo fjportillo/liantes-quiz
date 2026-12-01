@@ -241,7 +241,7 @@
   .tipcard .tc-t{font-family:"Red Hat Display";font-weight:900;font-size:16px;color:#ffc439;letter-spacing:.3px}
   .tipcard .tc-s{font-size:13px;color:var(--muted);margin:3px 0 10px;line-height:1.35}
   .tipcard .tc-amts{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
-  .tipcard .amt{flex:1;min-width:84px;max-width:140px;display:inline-flex;justify-content:center;align-items:center;gap:6px;min-height:44px;padding:8px 12px;border-radius:999px;background:#ffc439;color:#1a1a1a;text-decoration:none;font-weight:900;font-size:15px;font-family:"Red Hat Display";transition:filter .15s,transform .1s}
+  .tipcard .amt{flex:1 1 0;min-width:0;max-width:140px;display:inline-flex;justify-content:center;align-items:center;gap:6px;min-height:44px;padding:8px 6px;border-radius:999px;background:#ffc439;color:#1a1a1a;text-decoration:none;font-weight:900;font-size:15px;font-family:"Red Hat Display";transition:filter .15s,transform .1s}
   .tipcard .tc-sub{font-size:12px;color:var(--muted);margin:10px 0 6px;letter-spacing:.3px}
   .tipcard .amt.alt{background:transparent;color:#ffc439;border:1.5px solid #ffc439}
   .tipcard .kofi{display:block;margin-top:10px;padding:11px 12px;border:1.5px solid #ffc439;border-radius:999px;font-family:"Red Hat Display";font-weight:800;font-size:14px;color:#ffc439;text-decoration:none}
@@ -417,10 +417,11 @@
   .reto-cd{font-size:12px;color:var(--muted)}
   .reto-txt{margin:8px 0 10px;font-size:14px;color:#d8d8d2}
   .reto-btn{margin-top:0}
-  .kind-sw{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0 6px}
+  .kind-sw{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:14px 0 10px}
   .kind-sw button{appearance:none;cursor:pointer;background:#131415;border:1px solid var(--line);color:var(--muted);padding:12px 8px;text-align:center;font-family:"Red Hat Display"}
-  .kind-sw button b{display:block;font-weight:900;font-size:15px;color:var(--text);text-transform:uppercase;letter-spacing:1px}
-  .kind-sw button span{display:block;font-size:11px;margin-top:3px}
+  .kind-sw button b{display:block;font-weight:900;font-size:clamp(11px,3.5vw,15px);color:var(--text);text-transform:uppercase;letter-spacing:0;white-space:nowrap}
+  .kind-sw button span{display:block;font-size:11px;margin-top:3px;line-height:1.25}
+  .kind-sw button{min-width:0;padding:12px 6px}
   .kind-sw button.on{border-color:var(--blue2);background:linear-gradient(180deg,rgba(91,108,240,.25),#131415);color:var(--blue2)}
   .kind-info{font-size:13px;color:var(--muted);margin:4px 0 10px;line-height:1.45}
   .count-hint{font-size:12px;color:#ffd76a;margin:-4px 0 8px}
@@ -434,7 +435,7 @@
   .reto-grid.big-grid{font-size:clamp(20px,6vw,28px);letter-spacing:2px;margin:14px 0 4px;white-space:nowrap}
   .reto-acts{display:flex;gap:8px;flex-wrap:wrap}.reto-acts .btn{flex:1 1 130px;margin:0;min-width:0;overflow-wrap:anywhere}
   .btn.sm{padding:10px 12px;font-size:12px;letter-spacing:1px}
-  .start-2{display:flex;gap:10px}.start-2 .btn{flex:1}
+  .start-2{display:flex;gap:8px}.start-2 .btn{flex:1;min-width:0;padding-left:6px;padding-right:6px;font-size:clamp(11px,3.6vw,14px);letter-spacing:.5px;overflow-wrap:anywhere}
   .share-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.share-row .btn{flex:1;min-width:170px}
   .plink{appearance:none;background:none;border:0;color:inherit;font:inherit;padding:0;cursor:pointer;text-align:left;text-decoration:underline dotted rgba(255,255,255,.35);text-underline-offset:3px}
   .plink:hover{color:var(--blue2)}
@@ -550,7 +551,7 @@
     <div class="reto-box" id="reto-box">
       <div class="reto-head"><span class="reto-tag" data-t>📅 Reto diario <b id="reto-num"></b></span><span class="reto-cd" id="reto-cd"></span></div>
       <div class="reto-esp hidden" id="reto-esp"></div>
-      <div id="reto-todo"><p class="reto-prize" id="reto-prize"></p><p class="reto-txt" data-t>10 preguntas, <b>las mismas para todos</b>. Una sola oportunidad al día. ¿Quién es el Liante del día?</p>
+      <div id="reto-todo"><p class="reto-prize" id="reto-prize"></p><p class="reto-txt" data-t>10 preguntas <b>iguales para todos</b>. Una sola oportunidad al día.</p>
         <button id="btn-reto" class="btn block reto-btn" data-t>Jugar el reto de hoy</button></div>
       <div id="reto-done" class="hidden"><p class="reto-txt" id="reto-res"></p><div class="reto-grid" id="reto-grid"></div>
         <div class="reto-acts"><button id="btn-reto-share" class="btn sm" data-t>📤 Compartir</button><button id="btn-reto-rank" class="btn ghost sm" data-t>🏆 Ranking de hoy</button></div></div>
@@ -558,11 +559,10 @@
     <input id="name" type="hidden">
     <div class="logged" id="logged"><span data-t>🔒 Jugando como</span> <b id="logged-name"></b> <span class="logged-lv" id="logged-lv"></span><button class="report-link" id="btn-logout" type="button" data-t>Cambiar de usuario</button></div>
     <div class="kind-sw hidden" id="kind-sw" role="radiogroup" aria-label="Tipo de partida">
-      <button type="button" data-kind="campeonato" role="radio"><b data-t>🏆 Campeonato</b><span data-t>Puntúa para el ranking</span></button>
-      <button type="button" data-kind="practica" role="radio"><b data-t>🎸 Práctica</b><span data-t>A tu aire, no puntúa</span></button>
+      <button type="button" data-kind="campeonato" role="radio"><b data-t>🏆 Campeonato</b><span data-t>20 preguntas · puntúa</span></button>
+      <button type="button" data-kind="practica" role="radio"><b data-t>🎸 Práctica</b><span data-t>A tu aire · no puntúa</span></button>
     </div>
-    <p class="kind-info hidden" id="kind-info"></p>
-    <div id="practice-opts">
+        <div id="practice-opts">
     <div class="row">
       <div>
         <label for="count" data-t>Número de preguntas</label>
@@ -590,7 +590,6 @@
     </div>
     <button id="btn-start" class="btn block" data-t>¡A liarla!</button>
     <div class="start-2"><button id="btn-hof-start" class="btn ghost hof" data-t>🏆 Hall of Fame</button><button id="btn-prof-start" class="btn ghost hof" data-t>👤 Mi perfil</button></div>
-    <div class="tipcard hidden" data-tipcard><div class="tc-t" data-t>🍺 ¿Te gusta el quiz? Invítame a algo</div><div class="tc-s" data-t>Es gratis y sin anuncios. Con tu ayuda mantenemos el servidor y seguimos creando preguntas.</div><div class="tc-amts"></div></div>
     <div class="group-links">
       <a href="jugar.html" data-t>📱 Tengo un código de sala</a>
       <a href="evento.html" data-t>📺 Modo evento (jugar en grupo)</a>
@@ -600,6 +599,7 @@
     <div id="start-err" class="err hidden"></div>
     <div id="champ" class="champ hidden"></div>
     <div id="source" class="source" data-t>Cargando preguntas…</div>
+    <div class="tipcard hidden" data-tipcard><div class="tc-t" data-t>🍺 ¿Te gusta el quiz? Invítame a algo</div><div class="tc-s" data-t>Es gratis y sin anuncios. Con tu ayuda mantenemos el servidor y seguimos creando preguntas.</div><div class="tc-amts"></div></div>
   </section>
 
   <!-- JUEGO -->
@@ -648,7 +648,6 @@
     <div class="share-row">
       <button id="btn-share-img" class="btn" data-t>📤 Compartir en redes</button>
     </div>
-    <div class="tipcard hidden" data-tipcard><div class="tc-t" data-t>🍺 ¿Te gusta el quiz? Invítame a algo</div><div class="tc-s" data-t>Es gratis y sin anuncios. Con tu ayuda mantenemos el servidor y seguimos creando preguntas.</div><div class="tc-amts"></div></div>
     <div class="actions">
       <button id="btn-again" class="btn" data-t>Jugar otra vez</button>
       <button id="btn-hof-end" class="btn ghost" data-t>🏆 Hall of Fame</button>
@@ -659,6 +658,7 @@
       <h3 data-t>Tus fallos</h3>
       <div class="review" id="review"></div>
     </div>
+    <div class="tipcard hidden" data-tipcard><div class="tc-t" data-t>🍺 ¿Te gusta el quiz? Invítame a algo</div><div class="tc-s" data-t>Es gratis y sin anuncios. Con tu ayuda mantenemos el servidor y seguimos creando preguntas.</div><div class="tc-amts"></div></div>
   </section>
 
   <!-- HALL OF FAME -->
@@ -786,7 +786,7 @@
   <p class="small muted" style="font-size:11px;opacity:.7" data-t>Esta web recoge estadísticas anónimas de uso, sin cookies ni datos personales.</p>
 </footer>
 
-<script src="i18n/ui.js?v=1e3e6df1"></script>
+<script src="i18n/ui.js?v=ed0cd79d"></script>
 <script>
 /* =====================================================================
    CONFIGURACIÓN
@@ -931,13 +931,9 @@ function countHint(){
 let KIND = NEW_RULES ? ((store("rmq-opts") || {}).kind || "campeonato") : null;
 function applyKind(){
   $("kind-sw").classList.toggle("hidden", !NEW_RULES);
-  $("kind-info").classList.toggle("hidden", !NEW_RULES);
   if (!NEW_RULES) return;
   document.querySelectorAll("#kind-sw [data-kind]").forEach(b => { const on = b.dataset.kind === KIND; b.classList.toggle("on", on); b.setAttribute("aria-checked", on); });
   $("practice-opts").classList.toggle("hidden", KIND === "campeonato");
-  $("kind-info").textContent = KIND === "campeonato"
-    ? T("20 preguntas de todas las categorías con dificultad automática. Cada día cuenta tu mejor partida de campeonato para el ranking del mes.")
-    : T("Elige preguntas, dificultad y categoría. Las partidas de práctica se guardan en tu perfil, pero no puntúan para el ranking.");
 }
 document.querySelectorAll("#kind-sw [data-kind]").forEach(b => b.addEventListener("click", () => { KIND = b.dataset.kind; store("rmq-opts", {...(store("rmq-opts") || {}), kind: KIND}); applyKind(); }));
 applyKind();
@@ -1710,7 +1706,7 @@ async function renderHof(){
   ["reto","total","best","champs"].forEach(k => $("tab-" + k).classList.toggle("on", hofTab === k));
   const mes = monthLabel(madridMonthKey());
   $("hof-sub").textContent = hofTab === "champs"
-    ? T("Los tres mejores de cada mes 👑")
+    ? T("El campeón de cada mes 👑")
     : hofTab === "reto" ? T("Reto diario {num} · {fecha} · toca el nombre para ver su perfil", {num: Reto.num(), fecha: new Date().toLocaleDateString(LOCALE,{day:"numeric",month:"long",timeZone:"Europe/Madrid"})})
     : (NEW_RULES ? T("Ranking de {mes} · cuenta tu mejor partida de campeonato de cada día · se reinicia el {dia}", {mes, dia: nextMonthLabel()})
                  : T("Ranking de {mes} · se reinicia el {dia}", {mes, dia: nextMonthLabel()})) + (HOF.online ? "" : " · " + T("este dispositivo"));
@@ -1738,7 +1734,7 @@ async function renderHof(){
     } else {
       const months = await HOF.champions();
       html = months.length ? months.map(m => `<div class="champ-month"><h4>👑 ${monthLabel(m.mes)}</h4>` +
-        m.top.map((p,i) => `<div class="champ-row ${cls(i)}"><span class="medal">${MEDALS[i] || ""}</span><span class="nm">${plink(p.name)}</span><span class="pt">${p.score} pts</span></div>`).join("") + `</div>`).join("")
+        m.top.slice(0, 1).map((p,i) => `<div class="champ-row ${cls(i)}"><span class="medal">${MEDALS[i] || ""}</span><span class="nm">${plink(p.name)}</span><span class="pt">${p.score} pts</span></div>`).join("") + `</div>`).join("")
         : `<div class="empty">${T("Todavía no hay campeones. El primero se coronará el {dia}. 👑", {dia: nextMonthLabel()})}</div>`;
     }
     $("hof-body").innerHTML = html;
