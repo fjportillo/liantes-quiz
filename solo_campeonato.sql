@@ -1,0 +1,4 @@
+-- Desde NEW_RULES_FROM solo puntúa el campeonato en el ranking del mes (el reto solo suma su premio de podio; la práctica no cuenta).
+-- Ya ejecutado en Liantes (fecha 2026-12-01) y en Sabelotodo (partidas_ranking conserva las reglas de noviembre y aplica esto desde 2026-12-01).
+-- Cambia en las vistas partidas_ranking, mejores_partidas_mes y hall_of_fame_mes la condición de partida válida a:  modo = 'campeonato' AND total <= 20
+-- y hall_of_fame_mes incluye también a quien solo tenga premio de podio (UNION con reto_premios).
