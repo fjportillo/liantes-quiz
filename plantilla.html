@@ -417,6 +417,16 @@
   .reto-cd{font-size:12px;color:var(--muted)}
   .reto-txt{margin:8px 0 10px;font-size:14px;color:#d8d8d2}
   .reto-btn{margin-top:0}
+  /* Caja del campeonato: mismo peso que el reto diario */
+  .champ-box{border:1px solid rgba(255,196,57,.6);background:linear-gradient(135deg,rgba(255,196,57,.16),rgba(255,196,57,.03));padding:14px 16px;margin:10px 0 6px}
+  .cb-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+  .cb-tag{font-family:"Red Hat Display";font-weight:900;font-size:18px;text-transform:uppercase;letter-spacing:.5px;color:#ffc439}
+  .cb-sub{font-size:12px;color:var(--muted)}
+  .cb-txt{margin:6px 0 12px;font-size:14px;color:var(--text);line-height:1.4}
+  .cb-btn{margin-top:0;background:#ffc439;color:#1a1a1a}
+  .cb-btn:hover{background:#ffd56a;color:#1a1a1a}
+  .cb-link{appearance:none;background:none;border:0;cursor:pointer;display:block;width:100%;margin-top:10px;padding:6px;color:var(--muted);font-family:"Red Hat Display";font-weight:700;font-size:13px;text-decoration:underline}
+  #practice-panel{margin-top:10px}
   .kind-sw{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0 8px}
   .kind-sw button{appearance:none;cursor:pointer;background:#000;border:1px solid var(--line);color:var(--muted);padding:12px 8px;text-align:center;font-family:"Red Hat Display";min-height:64px;display:flex;flex-direction:column;justify-content:center;align-items:center;border-radius:0}
   .kind-sw button b{display:block;font-weight:900;font-size:clamp(11px,3.6vw,14px);color:var(--text);text-transform:uppercase;letter-spacing:.5px;white-space:nowrap}
@@ -556,12 +566,15 @@
       <div id="reto-done" class="hidden"><p class="reto-txt" id="reto-res"></p><div class="reto-grid" id="reto-grid"></div>
         <div class="reto-acts"><button id="btn-reto-share" class="btn sm" data-t>📤 Compartir</button><button id="btn-reto-rank" class="btn ghost sm" data-t>🏆 Ranking de hoy</button></div></div>
     </div>
+    <div class="champ-box hidden" id="champ-box">
+      <div class="cb-head"><span class="cb-tag" data-t>🏆 Campeonato</span><span class="cb-sub" data-t>puntúa para el ranking del mes</span></div>
+      <p class="cb-txt" data-t>20 preguntas · dificultad automática · cuenta tu mejor partida del día.</p>
+      <button id="btn-champ" class="btn block cb-btn" data-t>Jugar el campeonato</button>
+      <button id="btn-practica" class="cb-link" type="button" data-t>🎸 Práctica (no puntúa)</button>
+    </div>
     <input id="name" type="hidden">
     <div class="logged" id="logged"><span data-t>🔒 Jugando como</span> <b id="logged-name"></b> <span class="logged-lv" id="logged-lv"></span><button class="report-link" id="btn-logout" type="button" data-t>Cambiar de usuario</button></div>
-    <div class="kind-sw hidden" id="kind-sw" role="radiogroup" aria-label="Tipo de partida">
-      <button type="button" data-kind="campeonato" role="radio"><b data-t>🏆 Campeonato</b><span data-t>20 preguntas · puntúa</span></button>
-      <button type="button" data-kind="practica" role="radio"><b data-t>🎸 Práctica</b><span data-t>A tu aire · no puntúa</span></button>
-    </div>
+    <div id="practice-panel">
         <div id="practice-opts">
     <div class="row">
       <div>
@@ -589,6 +602,7 @@
     <select id="cat"><option value="">Todas las categorías</option></select>
     </div>
     <button id="btn-start" class="btn block" data-t>¡A liarla!</button>
+    </div>
     <div class="start-2"><button id="btn-hof-start" class="btn ghost hof" data-t>🏆 Hall of Fame</button><button id="btn-prof-start" class="btn ghost hof" data-t>👤 Mi perfil</button></div>
 <!--#marca:evento-->    <div class="group-links">
       <a href="jugar.html" data-t>📱 Tengo un código de sala</a>
@@ -928,14 +942,16 @@ function countHint(){
   $("count-hint").classList.toggle("hidden", !all);
 }
 /* Tipo de partida (desde diciembre): campeonato (20 preguntas, dificultad automática, puntúa) o práctica (libre, no puntúa) */
-let KIND = NEW_RULES ? ((store("rmq-opts") || {}).kind || "campeonato") : null;
+let KIND = NEW_RULES ? "campeonato" : null;
 function applyKind(){
-  $("kind-sw").classList.toggle("hidden", !NEW_RULES);
-  if (!NEW_RULES) return;
-  document.querySelectorAll("#kind-sw [data-kind]").forEach(b => { const on = b.dataset.kind === KIND; b.classList.toggle("on", on); b.setAttribute("aria-checked", on); });
-  $("practice-opts").classList.toggle("hidden", KIND === "campeonato");
+  $("champ-box").classList.toggle("hidden", !NEW_RULES);
+  const prac = !NEW_RULES || KIND === "practica";
+  $("practice-panel").classList.toggle("hidden", !prac);
+  $("practice-opts").classList.toggle("hidden", !prac);
+  if (NEW_RULES) $("btn-practica").textContent = prac ? T("✕ Cerrar práctica") : T("🎸 Práctica (no puntúa)");
 }
-document.querySelectorAll("#kind-sw [data-kind]").forEach(b => b.addEventListener("click", () => { KIND = b.dataset.kind; store("rmq-opts", {...(store("rmq-opts") || {}), kind: KIND}); applyKind(); }));
+$("btn-practica").addEventListener("click", () => { KIND = KIND === "practica" ? "campeonato" : "practica"; applyKind(); if (KIND === "practica") $("practice-panel").scrollIntoView({block: "nearest", behavior: "smooth"}); });
+$("btn-champ").addEventListener("click", () => { KIND = "campeonato"; tryStart(); });
 applyKind();
 $("count").addEventListener("change", countHint);
 /* Novedades de diciembre: se muestran una vez en cada dispositivo */
@@ -2616,7 +2632,7 @@ const Install = (() => {
 })();
 
 (async () => {
-  $("btn-start").disabled = true; $("btn-reto").disabled = true;
+  $("btn-start").disabled = true; $("btn-reto").disabled = true; $("btn-champ").disabled = true;
   try{
     const {qs, label} = await loadBank();
     BANK = qs;
@@ -2638,7 +2654,7 @@ const Install = (() => {
     $("start-err").textContent = T("No se pudieron cargar las preguntas:") + " " + e.message;
     $("start-err").classList.remove("hidden");
   }
-  $("btn-start").disabled = false; $("btn-reto").disabled = false;
+  $("btn-start").disabled = false; $("btn-reto").disabled = false; $("btn-champ").disabled = false;
 })();
 </script>
 </body>
