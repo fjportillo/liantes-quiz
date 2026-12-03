@@ -371,7 +371,7 @@
   }
   /* Durante la partida, en pantallas pequeñas o bajas, se oculta la cabecera para ver la pregunta entera */
   @media (max-width:900px), (max-height:820px){
-    body.playing header, body.playing .hero, body.playing .tag, body.playing .fest-banner{display:none}
+    body.playing header, body.playing .hero, body.playing .tag, body.playing .fest-banner, body.playing .ticker{display:none}
     body.playing .wrap{padding-top:max(14px,env(safe-area-inset-top))}
   }
   /* Móvil en horizontal */
@@ -390,6 +390,16 @@
   /* =================== DECORACIÓN DE TEMPORADA =================== */
   #deco-canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40}
   body.playing #deco-canvas{opacity:.45}
+  /* Ticker de anuncios (eventos de la asociación, avisos…) */
+  .ticker{position:relative;background:#0b0b0c;border-top:1px solid #ffc439;border-bottom:1px solid #ffc439;color:#ffd56a;font-family:"Red Hat Display";font-weight:800;font-size:clamp(13px,3.4vw,15px);letter-spacing:.4px}
+  .tk-view{overflow:hidden;padding:9px 40px 9px 0}
+  .tk-track{display:inline-flex;white-space:nowrap;animation:tkmove var(--tkd,40s) linear infinite;will-change:transform}
+  .tk-track a,.tk-track span{color:inherit;text-decoration:none;padding-right:70px}
+  .tk-track a:hover{text-decoration:underline}
+  .ticker:hover .tk-track,.ticker:focus-within .tk-track,.ticker:active .tk-track{animation-play-state:paused}
+  @keyframes tkmove{to{transform:translateX(-50%)}}
+  #tk-close{position:absolute;right:0;top:0;bottom:0;width:38px;appearance:none;border:0;cursor:pointer;color:#ffd56a;font-size:20px;line-height:1;background:linear-gradient(90deg,transparent,#0b0b0c 40%)}
+  @media (prefers-reduced-motion:reduce){.tk-track{animation:none;white-space:normal;display:block;padding:0 6px}.tk-track a,.tk-track span{padding-right:0}.tk-track .dup{display:none}}
   .fest-banner{text-align:center;font-family:"Red Hat Display";font-weight:800;font-size:clamp(13px,3.4vw,16px);letter-spacing:.5px;
     padding:10px 44px 10px 16px;color:#fff;position:relative;background:linear-gradient(90deg,var(--deco1,#5b6cf0),var(--deco2,#9aa5ff))}
   .fest-banner button{position:absolute;right:6px;top:50%;transform:translateY(-50%);appearance:none;border:0;background:rgba(0,0,0,.25);color:#fff;
@@ -521,6 +531,7 @@
     <button type="button" data-lang="es" title="Castellano">ES</button><button type="button" data-lang="ca" title="Català">CA</button><button type="button" data-lang="en" title="English">EN</button>
   </div></div>
 </header>
+<div id="ticker" class="ticker hidden" role="note"><div class="tk-view"><div class="tk-track" id="tk-track"></div></div><button id="tk-close" type="button" aria-label="Ocultar anuncio" data-t-aria>×</button></div>
 <div id="fest-banner" class="fest-banner hidden" role="note"><span id="fest-text"></span><button id="fest-close" aria-label="Ocultar aviso" data-t-aria>×</button></div>
 <div class="hero">
   <span class="deco l hidden" id="deco-l" aria-hidden="true"></span><span class="deco r hidden" id="deco-r" aria-hidden="true"></span>
@@ -2629,6 +2640,23 @@ const Install = (() => {
   }
   if (location.hash === "#reto") setTimeout(() => $("reto-box").scrollIntoView({behavior: "smooth", block: "center"}), 400);
   return {open, close, refresh};
+})();
+
+
+/* ---------- Ticker de anuncios ---------- */
+const ANUNCIOS = [{id: "vi-aniversario-2027", desde: "2026-12-03", hasta: "2027-06-12", url: "https://entradium.com/events/vi-aniversario-liantes-metaleros-skeletoon-guru-embellish",
+  es: "🔥 VI ANIVERSARIO DE LIANTES METALEROS · Sábado 12 de junio de 2027 · Sala Salamandra (L'Hospitalet) · SKELETOON 🇮🇹 · GÜRU · EMBELLISH · Entradas en Entradium y Disc Center 🤘",
+  ca: "🔥 VI ANIVERSARI DE LIANTES METALEROS · Dissabte 12 de juny de 2027 · Sala Salamandra (L'Hospitalet) · SKELETOON 🇮🇹 · GÜRU · EMBELLISH · Entrades a Entradium i Disc Center 🤘",
+  en: "🔥 LIANTES METALEROS 6TH ANNIVERSARY · Saturday, 12 June 2027 · Sala Salamandra (L'Hospitalet) · SKELETOON 🇮🇹 · GÜRU · EMBELLISH · Tickets at Entradium and Disc Center 🤘"}];
+(() => {
+  const hoy = madridDay(), off = store("rmq-ticker-off");
+  const a = ANUNCIOS.find(x => hoy >= x.desde && hoy <= x.hasta && x.id !== off);
+  if (!a) return;
+  const txt = a[LANG] || a.es, mk = (dup) => { const e = document.createElement(a.url ? "a" : "span"); e.textContent = txt; if (a.url){ e.href = a.url; e.target = "_blank"; e.rel = "noopener"; } if (dup){ e.className = "dup"; e.setAttribute("aria-hidden", "true"); if (a.url) e.tabIndex = -1; } return e; };
+  const tr = $("tk-track"); tr.append(mk(false), mk(true));
+  tr.style.setProperty("--tkd", Math.max(24, Math.round(txt.length * 0.3)) + "s");
+  $("ticker").classList.remove("hidden");
+  $("tk-close").addEventListener("click", () => { store("rmq-ticker-off", a.id); $("ticker").classList.add("hidden"); });
 })();
 
 (async () => {
