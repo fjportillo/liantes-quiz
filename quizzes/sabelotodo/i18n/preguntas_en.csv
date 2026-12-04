@@ -71,7 +71,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Cuántos cromosomas tiene normalmente una célula humana?,,46,How many chromosomes does a human cell normally have?,,,,
 "¿Qué planeta tiene el día más largo, más largo incluso que su año?",,Venus,Which planet has a day longer than its year?,Venus,Mercury,Mars,Neptune
 ¿Qué ley dice que a toda acción le corresponde una reacción igual y opuesta?,,Tercera ley de Newton,Which law states that every action has an equal and opposite reaction?,Newton's third law,Newton's first law,Ohm's law,Boyle's law
-¿Qué metal es líquido a temperatura ambiente?,,Mercurio,Which metal is liquid at room temperature?,Mercury,Gallium,Lead,Tin
 ¿Qué estructura del ADN describieron Watson y Crick en 1953?,,Doble hélice,Which DNA structure did Watson and Crick describe in 1953?,Double helix,Triple helix,Pleated sheet,Single strand
 ¿Cómo se llama la galaxia vecina más grande de la Vía Láctea?,,Andrómeda,What is the name of the largest galaxy neighbouring the Milky Way?,Andromeda,Triangulum,Large Magellanic Cloud,Sombrero
 ¿Cuál es el pH del agua pura a 25 °C?,,7,What is the pH of pure water at 25 °C?,,,,
@@ -120,11 +119,10 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 "¿Cuánto dura un partido de fútbol reglamentario, sin prórroga?",,90 minutos,"How long is a regulation football match, without extra time?",90 minutes,80 minutes,100 minutes,120 minutes
 ¿En qué deporte compite el equipo neozelandés de los All Blacks?,,Rugby,In which sport do New Zealand's All Blacks compete?,Rugby,Cricket,Field hockey,Football
 ¿Qué gimnasta rumana logró el primer 10 perfecto olímpico en 1976?,,Nadia Comăneci,Which Romanian gymnast scored the first perfect 10 at the 1976 Olympics?,,,,
-"¿Qué piloto tiene el récord de títulos en la categoría reina del motociclismo, por delante de Valentino Rossi y Marc Márquez?",,Giacomo Agostini,Which rider holds the premier-class title record ahead of Valentino Rossi and Marc Márquez?,,,,
+"¿Qué piloto logró ocho títulos de 500 cc, la categoría reina del motociclismo, entre 1966 y 1975?",,Giacomo Agostini,"Which rider won eight 500cc titles, in motorcycle racing's premier class, between 1966 and 1975?",,,,
 ¿Qué jugador de baloncesto español ganó dos anillos de la NBA con Los Angeles Lakers?,,Pau Gasol,Which Spanish basketball player won two NBA rings with the Los Angeles Lakers?,,,,
 ¿Cómo se llama el trofeo de la liga de fútbol americano (NFL)?,,Trofeo Vince Lombardi,What is the NFL championship trophy called?,Vince Lombardi Trophy,Stanley Cup,Larry O'Brien Trophy,Grey Cup
 ¿En qué ciudad se celebraron los Juegos Olímpicos de 2024?,,París,In which city were the 2024 Olympic Games held?,Paris,Los Angeles,Tokyo,Brisbane
-¿Cuántos jugadores forman un equipo de voleibol en pista?,,6,How many players make up an indoor volleyball team on court?,,,,
 ¿Cómo se llama el fontanero protagonista de los videojuegos de Nintendo?,,Mario,What is the name of the plumber who stars in Nintendo's video games?,,,,
 ¿En qué juego de mesa se compran calles y se construyen hoteles?,,Monopoly,In which board game do you buy streets and build hotels?,,,,
 ¿Cuántas casillas tiene un tablero de ajedrez?,,64,How many squares does a chessboard have?,,,,
@@ -132,7 +130,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué personaje de cómic es Bruce Wayne?,,Batman,Which comic-book character is Bruce Wayne?,,,,
 ¿En qué país nació el juego del Tetris?,,Unión Soviética,In which country was Tetris born?,Soviet Union,Japan,United States,Finland
 ¿Qué figura del ajedrez solo puede moverse en diagonal?,,Alfil,Which chess piece can only move diagonally?,Bishop,Rook,Knight,King
-¿Cómo se llama el personaje amarillo que come puntos en un laberinto?,,Pac-Man,What is the name of the yellow character who eats dots in a maze?,,,,
 ¿Qué superhéroe de Marvel lleva un escudo con una estrella?,,Capitán América,Which Marvel superhero carries a shield with a star?,Captain America,Thor,Hulk,Black Panther
 ¿Qué consola lanzó Sony en 1994?,,PlayStation,Which console did Sony launch in 1994?,,,,
 ¿Cuántas cartas tiene una baraja española completa?,,48,How many cards does a complete Spanish deck have?,,,,
@@ -168,7 +165,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué actor protagonizó más películas oficiales de James Bond?,,Roger Moore,Which actor starred in the most official James Bond films?,,,,
 "¿Qué director mexicano ganó el Óscar por ""La forma del agua""?",,Guillermo del Toro,"Which Mexican director won the Oscar for ""The Shape of Water""?",,,,
 "¿Cómo se llama el león protagonista de ""El rey león""?",,Simba,"What is the name of the lion who stars in ""The Lion King""?",,,,
-¿Qué serie de animación tiene como protagonista a la familia de Homer?,,Los Simpson,Which animated series stars Homer's family?,The Simpsons,Family Guy,American Dad,Futurama
 ¿Qué película de Christopher Nolan trata sobre el creador de la bomba atómica?,,Oppenheimer,Which Christopher Nolan film is about the creator of the atomic bomb?,Oppenheimer,Interstellar,Tenet,Dunkirk
 ¿Qué actor dio vida a Forrest Gump?,,Tom Hanks,Which actor played Forrest Gump?,,,,
 ¿En qué desierto de Almería se rodaron muchos spaghetti westerns?,,Tabernas,In which Almería desert were many spaghetti westerns filmed?,,,,
@@ -236,7 +232,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué matemático británico es considerado padre de la informática teórica?,,Alan Turing,Which British mathematician is considered the father of theoretical computer science?,,,,
 ¿En qué año se lanzó el primer iPhone?,,2007,In which year was the first iPhone launched?,,,,
 ¿Qué empresa desarrolla el sistema operativo Android?,,Google,Which company develops the Android operating system?,,,,
-¿Qué mujer es considerada la primera programadora de la historia?,,Ada Lovelace,Which woman is considered the first computer programmer in history?,,,,
 ¿Qué inventor estadounidense patentó una bombilla incandescente práctica en 1879?,,Thomas Edison,Which American inventor patented a practical incandescent light bulb in 1879?,,,,
 "¿Qué significa ""USB""?",,Universal Serial Bus,"What does ""USB"" stand for?",,,,
 ¿Qué red social creó Mark Zuckerberg en 2004?,,Facebook,Which social network did Mark Zuckerberg create in 2004?,,,,
@@ -277,7 +272,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Cuál es el río más caudaloso del mundo?,,Amazonas,Which river has the greatest flow in the world?,Amazon,Nile,Yangtze,Mississippi
 ¿Qué idioma tiene más hablantes nativos en el mundo?,,Chino mandarín,Which language has the most native speakers in the world?,Mandarin Chinese,English,Spanish,Hindi
 "¿Cómo se dice ""gracias"" en japonés?",,Arigatō,"How do you say ""thank you"" in Japanese?",,,,
-¿Qué idioma se habla oficialmente en Brasil?,,Portugués,What is the official language of Brazil?,Portuguese,Spanish,Brazilian,English
 "¿Qué significa ""Danke"" en alemán?",,Gracias,"What does ""Danke"" mean in German?",Thank you,Hello,Goodbye,Please
 ¿Cuántas letras tiene el alfabeto español?,,27,How many letters does the Spanish alphabet have?,,,,
 ¿Qué lengua se habla en Andorra como oficial?,,Catalán,What is Andorra's official language?,Catalan,French,Spanish,Occitan
@@ -411,11 +405,9 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué filósofo griego fue maestro de Alejandro Magno?,,Aristóteles,Which Greek philosopher was Alexander the Great's tutor?,Aristotle,Socrates,Plato,Pythagoras
 ¿Qué continente colonizaron sobre todo los británicos con la llegada a Botany Bay en 1788?,,Oceanía,Which continent did the British begin colonising with their arrival at Botany Bay in 1788?,Oceania,Africa,South America,Asia
 "¿Qué rey francés era conocido como ""el Rey Sol""?",,Luis XIV,"Which French king was known as ""the Sun King""?",Louis XIV,Louis XVI,Louis XIII,Francis I
-¿En qué año se produjo la toma de la Bastilla?,,1789,In what year was the Bastille stormed?,1789,1776,1799,1815
 ¿Qué general cartaginés cruzó los Alpes con elefantes?,,Aníbal,Which Carthaginian general crossed the Alps with elephants?,Hannibal,Hamilcar Barca,Hasdrubal,Scipio
 ¿Qué fecha marca la Diada Nacional de Cataluña por la caída de Barcelona en 1714?,,11 de septiembre,"Which date marks Catalonia's National Day, after the fall of Barcelona in 1714?",11 September,23 April,24 June,12 October
 ¿Qué imperio gobernó Solimán el Magnífico?,,Otomano,Which empire did Suleiman the Magnificent rule?,Ottoman,Persian,Mughal,Byzantine
-¿En qué año llegó el hombre a la Luna por primera vez?,,1969,In what year did humans first land on the Moon?,1969,1965,1972,1961
 ¿Qué rey de Macedonia conquistó el Imperio persa?,,Alejandro Magno,Which king of Macedon conquered the Persian Empire?,Alexander the Great,Philip II,Darius III,Ptolemy I
 ¿Qué político británico fue primer ministro durante casi toda la Segunda Guerra Mundial?,,Winston Churchill,Which British politician was prime minister for most of the Second World War?,Winston Churchill,Neville Chamberlain,Clement Attlee,Anthony Eden
 ¿Qué batalla de 1212 supuso una gran victoria cristiana sobre los almohades?,,Las Navas de Tolosa,Which 1212 battle was a major Christian victory over the Almohads?,Las Navas de Tolosa,Covadonga,Alarcos,Sagrajas
@@ -534,7 +526,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué monumento indio de mármol blanco mandó construir un emperador para su esposa?,,Taj Mahal,Which white marble monument in India did an emperor build for his wife?,Taj Mahal,Red Fort,Golden Temple,Qutb Minar
 "¿Quién escribió ""Pinocho""?",,Carlo Collodi,"Who wrote ""Pinocchio""?",Carlo Collodi,Hans Christian Andersen,Brothers Grimm,Charles Perrault
 "¿Qué escritor danés escribió ""La sirenita""?",,Hans Christian Andersen,"Which Danish writer wrote ""The Little Mermaid""?",Hans Christian Andersen,Charles Perrault,Brothers Grimm,Aesop
-"¿Qué pintor holandés pintó ""Los girasoles""?",,Vincent van Gogh,"Which Dutch painter painted ""Sunflowers""?",Vincent van Gogh,Rembrandt,Vermeer,Piet Mondrian
 "¿Qué escritora inglesa escribió ""Orgullo y prejuicio""?",,Jane Austen,"Which English writer wrote ""Pride and Prejudice""?",Jane Austen,Emily Brontë,Virginia Woolf,Mary Shelley
 "¿Qué autor escribió ""El señor de los anillos""?",,J. R. R. Tolkien,"Which author wrote ""The Lord of the Rings""?",J. R. R. Tolkien,C. S. Lewis,George R. R. Martin,Terry Pratchett
 ¿En qué ciudad está el Museo del Prado?,,Madrid,In which city is the Prado Museum?,Madrid,Barcelona,Seville,Valencia
@@ -566,7 +557,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿En qué ciudad está la Galería de los Uffizi?,,Florencia,In which city is the Uffizi Gallery?,Florence,Rome,Venice,Milan
 ¿Qué escritor español ganó el Nobel de Literatura en 1989?,,Camilo José Cela,Which Spanish writer won the Nobel Prize in Literature in 1989?,Camilo José Cela,Vicente Aleixandre,Juan Ramón Jiménez,Jacinto Benavente
 ¿Qué pintor francés es conocido por sus nenúfares de Giverny?,,Claude Monet,Which French painter is known for his water lilies at Giverny?,Claude Monet,Édouard Manet,Pierre-Auguste Renoir,Edgar Degas
-"¿Qué escritor escribió ""La colmena""?",,Camilo José Cela,"Which writer wrote ""La colmena"" (The Hive)?",Camilo José Cela,Miguel Delibes,Rafael Sánchez Ferlosio,Luis Martín-Santos
 "¿Qué pintor barroco pintó ""La conversión de san Mateo"" con un fuerte claroscuro?",,Caravaggio,"Which Baroque painter painted ""The Calling of Saint Matthew"" with strong chiaroscuro?",Caravaggio,Rubens,Tiziano,El Greco
 ¿Qué escritor portugués ganó el Nobel de Literatura en 1998?,,José Saramago,Which Portuguese writer won the Nobel Prize in Literature in 1998?,José Saramago,Fernando Pessoa,António Lobo Antunes,Eça de Queirós
 ¿Qué pintor cretense desarrolló su carrera en Toledo?,,El Greco,Which Cretan painter built his career in Toledo?,El Greco,Tintoretto,Luis de Morales,Alonso Cano
@@ -590,17 +580,14 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Cuántos jugadores tiene un equipo de fútbol en el campo?,,11,How many players does a football team have on the pitch?,11,10,12,9
 ¿En qué deporte se usa un volante o pluma?,,Bádminton,In which sport is a shuttlecock used?,Badminton,Tennis,Squash,Padel
 ¿De qué color es la camiseta del líder del Tour de Francia?,,Amarilla,What colour is the jersey worn by the leader of the Tour de France?,Yellow,Red,Pink,Green
-¿Cuántos aros tiene el símbolo olímpico?,,5,How many rings are there in the Olympic symbol?,5,4,6,7
 "¿En qué deporte se realiza un ""home run""?",,Béisbol,"In which sport do you hit a ""home run""?",Baseball,Cricket,Rugby,Hockey
 ¿Qué deporte practica Lionel Messi?,,Fútbol,Which sport does Lionel Messi play?,Football,Basketball,Tennis,Handball
 ¿En qué deporte se compite en Wimbledon?,,Tenis,Which sport is played at Wimbledon?,Tennis,Golf,Cricket,Rowing
-¿Cuántos jugadores forman un equipo de balonmano en pista?,,7,How many players make up a handball team on court?,7,6,5,8
 "¿En qué deporte se usan un ""stick"" y un ""puck""?",,Hockey sobre hielo,In which sport are a stick and a puck used?,Ice hockey,Curling,Lacrosse,Polo
 ¿Qué equipo de fútbol juega en el Camp Nou?,,FC Barcelona,Which football club plays at Camp Nou?,FC Barcelona,RCD Espanyol,Real Madrid,Girona FC
 ¿Cada cuántos años se celebra el Mundial de fútbol masculino?,,4,How often is the men's football World Cup held (in years)?,4,2,3,5
 ¿En qué deporte destacó Severiano Ballesteros?,,Golf,In which sport did Severiano Ballesteros excel?,Golf,Tennis,Cycling,Motorcycle racing
 "¿Qué deporte se juega en un ""green"" con hoyos?",,Golf,Which sport is played on a green with holes?,Golf,Croquet,Pétanque,Billiards
-¿Qué país organizó el Mundial de fútbol de 1982?,,España,Which country hosted the 1982 football World Cup?,Spain,Italy,Argentina,Mexico
 ¿En qué deporte se lanza una jabalina?,,Atletismo,In which sport is a javelin thrown?,Athletics,Fencing,Archery,Weightlifting
 ¿Cuántos sets hay que ganar para vencer un partido masculino de Grand Slam?,,3,How many sets must be won to take a men's Grand Slam match?,3,2,4,5
 ¿Qué deporte se practica en el Tour de Francia?,,Ciclismo,Which sport is the Tour de France?,Cycling,Athletics,Motorcycle racing,Motor racing
@@ -609,7 +596,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué tenista suiza ganó cinco Grand Slams y fue número 1 a los 16 años?,,Martina Hingis,Which Swiss tennis player won five Grand Slams and was world No. 1 at 16?,Martina Hingis,Belinda Bencic,Patty Schnyder,Timea Bacsinszky
 ¿Qué piloto británico ha ganado siete títulos de Fórmula 1?,,Lewis Hamilton,Which British driver has won seven Formula 1 titles?,Lewis Hamilton,Jenson Button,Nigel Mansell,Jackie Stewart
 ¿Cuál es la distancia de una piscina corta de competición?,,25 metros,How long is a short-course competition pool?,25 metres,50 metres,20 metres,33 metres
-¿En qué ciudad se celebraron los Juegos Olímpicos de 2016?,,Río de Janeiro,In which city were the 2016 Olympic Games held?,Rio de Janeiro,London,Tokyo,Beijing
 ¿Cuántos puntos vale un tiro libre en baloncesto?,,1,How many points is a free throw worth in basketball?,1,2,3,0.5
 ¿Qué piloto de MotoGP nació en Cervera (Lleida)?,,Marc Márquez,Which MotoGP rider was born in Cervera (Lleida)?,Marc Márquez,Jorge Lorenzo,Dani Pedrosa,Àlex Crivillé
 ¿En qué deporte destaca la gimnasta estadounidense Simone Biles?,,Gimnasia artística,In which sport does American Simone Biles excel?,Artistic gymnastics,Swimming,Athletics,Figure skating
@@ -793,7 +779,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 "¿Qué grupo británico cantó ""Wonderwall""?",,Oasis,"Which British band sang ""Wonderwall""?",Oasis,Blur,Radiohead,Coldplay
 "¿Qué cantante canadiense saltó a la fama con ""Baby"" en 2010?",,Justin Bieber,"Which Canadian singer shot to fame with ""Baby"" in 2010?",Justin Bieber,Shawn Mendes,Drake,The Weeknd
 "¿Qué grupo de Liverpool grabó ""Yellow Submarine""?",,The Beatles,"Which Liverpool band recorded ""Yellow Submarine""?",The Beatles,The Rolling Stones,The Who,The Kinks
-"¿Qué cantante española es famosa por canciones como ""Malamente""?",,Rosalía,"Which Spanish singer is famous for songs like ""Malamente""?",Rosalía,Aitana,Lola Índigo,Bad Gyal
 ¿Qué instrumento de cuerda pulsada es típico del flamenco?,,Guitarra,Which plucked string instrument is typical of flamenco?,Guitar,Lute,Bandurria,Mandolin
 ¿Cómo se llama la persona que dirige una orquesta?,,Director,What is the person who leads an orchestra called?,Conductor,Soloist,Concertmaster,Composer
 "¿Qué compositor alemán escribió los ""Conciertos de Brandeburgo""?",,Johann Sebastian Bach,"Which German composer wrote the ""Brandenburg Concertos""?",Johann Sebastian Bach,Georg Friedrich Händel,Ludwig van Beethoven,Johannes Brahms
@@ -839,7 +824,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué disco de los Beatles de 1967 tiene una portada con decenas de personajes famosos?,,Sgt. Pepper's Lonely Hearts Club Band,Which 1967 Beatles album has a cover featuring dozens of famous figures?,Sgt. Pepper's Lonely Hearts Club Band,Abbey Road,Revolver,Let It Be
 "¿Qué compositor escribió la ópera ""Madama Butterfly""?",,Giacomo Puccini,"Which composer wrote the opera ""Madama Butterfly""?",Giacomo Puccini,Giuseppe Verdi,Pietro Mascagni,Ruggero Leoncavallo
 ¿En qué ciudad se celebra cada año el Festival Internacional de Benicàssim?,,Benicàssim,In which town is the Benicàssim International Festival held every year?,Benicàssim,Benidorm,Castellón de la Plana,Valencia
-"¿Qué compositor gaditano escribió ""La vida breve"" y ""El sombrero de tres picos""?",,Manuel de Falla,"Which composer from Cádiz wrote ""La vida breve"" and ""The Three-Cornered Hat""?",Manuel de Falla,Joaquín Turina,Isaac Albéniz,Joaquín Rodrigo
 ¿Qué cantante portuguesa es la gran figura del fado?,,Amália Rodrigues,Which Portuguese singer is the great icon of fado?,Amália Rodrigues,Mariza,Dulce Pontes,Cesária Évora
 "¿Qué país ganó Eurovisión tres años seguidos, de 1992 a 1994?",,Irlanda,"Which country won Eurovision three years in a row, from 1992 to 1994?",Ireland,Sweden,United Kingdom,Norway
 "¿Qué compositor alemán es autor del ""Himno a la alegría"", himno de la Unión Europea?",,Ludwig van Beethoven,"Which German composer wrote the ""Ode to Joy"", the anthem of the European Union?",Ludwig van Beethoven,Johannes Brahms,Robert Schumann,Felix Mendelssohn
@@ -935,7 +919,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué lenguaje de programación debe su nombre a un grupo de humor británico?,,Python,Which programming language is named after a British comedy group?,Python,Ruby,Perl,Java
 ¿Qué sistema operativo libre creó Linus Torvalds en 1991?,,Linux,Which free operating system did Linus Torvalds create in 1991?,Linux,Unix,MS-DOS,FreeBSD
 ¿Qué compañía japonesa creó el Walkman en 1979?,,Sony,Which Japanese company created the Walkman in 1979?,Sony,Panasonic,Toshiba,JVC
-¿Qué empresa adquirió Instagram en 2012?,,Facebook,Which company acquired Instagram in 2012?,Facebook,Google,Twitter,Microsoft
 ¿Qué tecnología usan los pagos con el móvil acercándolo al datáfono?,,NFC,Which technology do phone payments use when you tap the card reader?,NFC,Bluetooth,Infrared,GPS
 ¿Qué sonda de la NASA lanzada en 1977 es el objeto humano más lejano de la Tierra?,,Voyager 1,Which NASA probe launched in 1977 is the most distant human-made object from Earth?,Voyager 1,Pioneer 10,New Horizons,Voyager 2
 "¿Qué significan las siglas ""URL""?",,Uniform Resource Locator,"What does ""URL"" stand for?",Uniform Resource Locator,Universal Remote Link,Unified Routing Language,User Registration Log
@@ -950,10 +933,7 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué tecnología permite que un coche frene solo ante un obstáculo?,,Frenada automática de emergencia,Which technology lets a car brake by itself in front of an obstacle?,Autonomous emergency braking,ABS,Classic cruise control,Power steering
 ¿Qué inventor escocés es considerado uno de los padres de la televisión?,,John Logie Baird,Which Scottish inventor is considered one of the fathers of television?,John Logie Baird,Alexander Fleming,James Clerk Maxwell,Philo Farnsworth
 ¿Qué ingeniero de Xerox PARC está asociado al desarrollo de la interfaz gráfica que inspiró al Macintosh?,,Alan Kay,Which Xerox PARC engineer is associated with the graphical interface that inspired the Macintosh?,Alan Kay,Bill Gates,Dennis Ritchie,Ken Thompson
-¿Qué científico creó el lenguaje de programación C en los Laboratorios Bell?,,Dennis Ritchie,Which scientist created the C programming language at Bell Labs?,Dennis Ritchie,Bjarne Stroustrup,James Gosling,Guido van Rossum
 ¿Qué máquina descifró los mensajes de la Enigma en Bletchley Park?,,La Bomba,Which machine was used to break Enigma messages at Bletchley Park?,The Bombe,ENIAC,Colossus,Z3
-¿Qué ordenador electrónico de propósito general se presentó en 1946 en EE. UU.?,,ENIAC,Which general-purpose electronic computer was unveiled in 1946 in the USA?,ENIAC,UNIVAC,Colossus,Mark I
-¿Qué ley predice que el número de transistores en un chip se duplica cada dos años?,,Ley de Moore,Which law predicts that the number of transistors on a chip doubles every two years?,Moore's law,Metcalfe's law,Amdahl's law,Murphy's law
 "¿Qué satélite soviético fue el primero en orbitar la Tierra, en 1957?",,Sputnik 1,"Which Soviet satellite was the first to orbit the Earth, in 1957?",Sputnik 1,Vostok 1,Explorer 1,Luna 2
 "¿Qué ingeniero alemán construyó el Z3, uno de los primeros ordenadores programables?",,Konrad Zuse,"Which German engineer built the Z3, one of the first programmable computers?",Konrad Zuse,Wernher von Braun,Heinrich Hertz,Karl Benz
 ¿Qué protocolo convierte nombres de dominio en direcciones IP?,,DNS,Which protocol converts domain names into IP addresses?,DNS,HTTP,FTP,SMTP
@@ -988,7 +968,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué árbol da piñas y piñones?,,Pino,Which tree produces pine cones and pine nuts?,Pine,Oak,Olive tree,Chestnut tree
 ¿Cuál es el ave más rápida del mundo en picado?,,Halcón peregrino,What is the fastest bird in the world in a dive?,Peregrine falcon,Golden eagle,Swift,Albatross
 ¿Cuántos años puede vivir aproximadamente un elefante africano en libertad?,,60-70,Roughly how long can an African elephant live in the wild (years)?,60-70,20-30,100-120,10-15
-¿Qué animal tiene el período de gestación más largo entre los mamíferos?,,Elefante,Which mammal has the longest gestation period?,Elephant,Blue whale,Giraffe,Rhinoceros
 ¿Qué tipo de animal es el ornitorrinco?,,Mamífero que pone huevos,What kind of animal is the platypus?,Egg-laying mammal,Flightless bird,Aquatic reptile,Amphibian
 ¿Qué animal es el mayor pez del mundo?,,Tiburón ballena,What is the largest fish in the world?,Whale shark,Great white shark,Ocean sunfish,Manta ray
 ¿Qué gas absorben las plantas del aire para la fotosíntesis?,,Dióxido de carbono,Which gas do plants absorb from the air for photosynthesis?,Carbon dioxide,Oxygen,Nitrogen,Hydrogen
@@ -1016,7 +995,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué ave tiene la mayor envergadura alar del mundo?,,Albatros viajero,Which bird has the largest wingspan in the world?,Wandering albatross,Andean condor,Pelican,Harpy eagle
 ¿Qué mamífero europeo tiene saliva venenosa?,,Musgaño de cabrera,Which European mammal has venomous saliva?,Mediterranean water shrew,Hedgehog,Mole,Horseshoe bat
 "¿Cuál es el árbol más antiguo conocido del mundo, un pino de California?",,Pino longevo (Pinus longaeva),"What is the oldest known individual tree in the world, a pine from California?",Bristlecone pine (Pinus longaeva),Giant sequoia,Patagonian cypress,Ancient olive tree
-¿Qué ave endémica de Nueva Zelanda no puede volar y da nombre a una fruta?,,Kiwi,Which flightless bird endemic to New Zealand gives its name to a fruit?,Kiwi,Kakapo,Moa,Emú
 ¿Qué animal tiene el cerebro más grande del reino animal?,,Cachalote,Which animal has the largest brain in the animal kingdom?,Sperm whale,African elephant,Blue whale,Orca
 ¿Cuántos estómagos (compartimentos) tiene una vaca?,,4,How many stomach compartments does a cow have?,4,2,3,1
 ¿Qué tipo de animal es el ajolote?,,Anfibio,What kind of animal is the axolotl?,Amphibian,Fish,Reptile,Crustacean
@@ -1061,7 +1039,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 "¿Qué idioma tiene la palabra ""hygge"", sobre el bienestar acogedor?",,Danés,"Which language has the word ""hygge"", about cosy wellbeing?",Danish,Swedish,Finnish,Icelandic
 ¿Qué lengua oficial comparte Bélgica con Francia?,,Francés,Which official language does Belgium share with France?,French,Dutch,German,Luxembourgish
 "¿Qué significa ""Gesundheit"", lo que dicen los alemanes tras un estornudo?",,Salud,"What does ""Gesundheit"", said by Germans after a sneeze, mean?",Health,Jesus,Blessing,Take care
-"¿Qué idioma se habla en Brasil, Portugal, Angola y Mozambique?",,Portugués,"Which language is spoken in Brazil, Portugal, Angola and Mozambique?",Portuguese,Spanish,French,English
 "¿Qué significa ""ubuntu"" en lenguas bantúes como el zulú?",,Humanidad hacia los demás,"What does ""ubuntu"" mean in Bantu languages such as Zulu?",Humanity towards others,Freedom,Mother earth,Closed community
 ¿Qué idioma es oficial en Filipinas junto con el inglés?,,Filipino,Which language is official in the Philippines alongside English?,Filipino,Spanish,Malay,Indonesian
 "¿Qué significa la expresión latina ""alea iacta est""?",,La suerte está echada,"What does the Latin expression ""alea iacta est"" mean?",The die is cast,Such is life,"I came, I saw, I conquered",Until victory
@@ -1166,7 +1143,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué muralla mandó construir un emperador romano en el norte de Britania?,,Muro de Adriano,Which wall did a Roman emperor have built in northern Britain?,Hadrian's Wall,Trajan's Wall,Augustus's Wall,Nero's Wall
 ¿Qué famoso explorador veneciano viajó a la corte de Kublai Kan?,,Marco Polo,Which famous Venetian explorer travelled to the court of Kublai Khan?,Marco Polo,Christopher Columbus,Amerigo Vespucci,John Cabot
 ¿Qué navegante dio nombre al continente americano?,,Américo Vespucio,Which navigator gave his name to the American continent?,Amerigo Vespucci,Christopher Columbus,Ferdinand Magellan,Juan de la Cosa
-¿En qué año fue proclamada la independencia de Estados Unidos?,,1776,In what year was United States independence declared?,1776,1789,1812,1492
 "¿Qué guerra entre Inglaterra y Francia duró, con pausas, de 1337 a 1453?",,Guerra de los Cien Años,"Which war between England and France lasted, with pauses, from 1337 to 1453?",Hundred Years' War,Wars of the Roses,Thirty Years' War,Seven Years' War
 ¿Qué heroína francesa fue quemada en Ruan en 1431?,,Juana de Arco,Which French heroine was burned at Rouen in 1431?,Joan of Arc,Eleanor of Aquitaine,Catherine de' Medici,Marie Antoinette
 ¿Qué rey de Aragón conquistó el reino de Valencia en 1238?,,Jaime I,Which king of Aragon conquered the Kingdom of Valencia in 1238?,James I,Peter III,Alfonso V,Peter IV
@@ -1182,7 +1158,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué científico neozelandés descubrió el núcleo atómico en 1911?,,Ernest Rutherford,Which New Zealand-born scientist discovered the atomic nucleus in 1911?,Ernest Rutherford,J. J. Thomson,Niels Bohr,James Chadwick
 ¿Qué físico alemán descubrió los rayos X en 1895?,,Wilhelm Röntgen,Which German physicist discovered X-rays in 1895?,Wilhelm Röntgen,Max Planck,Heinrich Hertz,Werner Heisenberg
 ¿Qué científico formuló el principio de incertidumbre?,,Werner Heisenberg,Which scientist formulated the uncertainty principle?,Werner Heisenberg,Erwin Schrödinger,Paul Dirac,Max Born
-¿Cuál es el elemento químico de número atómico 1?,,Hidrógeno,Which chemical element has atomic number 1?,Hydrogen,Helium,Lithium,Carbon
 ¿Qué químico francés es considerado el padre de la química moderna y formuló la conservación de la masa?,,Antoine Lavoisier,Which French chemist is considered the father of modern chemistry and formulated the conservation of mass?,Antoine Lavoisier,Louis Pasteur,Joseph Proust,Pierre Curie
 ¿Cuál es la capital de Hungría?,,Budapest,What is the capital of Hungary?,Budapest,Debrecen,Szeged,Vienna
 ¿Cuál es la capital de Austria?,,Viena,What is the capital of Austria?,Vienna,Salzburg,Graz,Innsbruck
@@ -2800,3 +2775,38 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 "¿Qué significa la palabra inglesa ""kitchen""?",,Cocina,"What does the English word ""kitchen"" mean in Spanish?",Cocina,Pollo,Niño,Cuchillo
 ¿Qué legendaria ciudad de oro buscaron los conquistadores españoles en América del Sur?,,El Dorado,Which legendary city of gold did the Spanish conquistadors search for in South America?,El Dorado,Cibola,Shangri-La,Atlantis
 "¿Qué isla legendaria, descrita por Platón, se hundió en el mar en un solo día?",,Atlántida,"Which legendary island, described by Plato, sank into the sea in a single day?",Atlantis,Avalon,Thule,Hyperborea
+¿Qué piloto español ganó en 2026 su octavo título en la categoría reina del motociclismo?,,Marc Márquez,Which Spanish rider won his eighth premier-class motorcycle racing title in 2026?,Marc Márquez,Jorge Martín,Álex Márquez,Pedro Acosta
+¿Con cuál de las armas de la esgrima se puede puntuar tocando cualquier parte del cuerpo del rival?,,Espada,With which fencing weapon can you score by hitting any part of your opponent's body?,Épée,Foil,Sabre,
+¿Cuántos jugadores forman un equipo de curling en su modalidad tradicional?,,4,How many players make up a team in traditional curling?,4,3,5,6
+¿Qué disciplina sustituye a la hípica en el pentatlón moderno tras los Juegos Olímpicos de París 2024?,,Carrera de obstáculos,Which discipline replaces horse riding in modern pentathlon after the Paris 2024 Olympics?,Obstacle course racing,Mountain biking,Climbing,Canoeing
+¿Cómo se llama el correo publicitario no deseado que se envía de forma masiva?,,Spam,What is unwanted advertising email sent in bulk called?,Spam,Cookie,Banner,Firewall
+¿Qué dispositivo sirve para convertir un documento en papel en una imagen digital?,,Escáner,Which device turns a paper document into a digital image?,Scanner,Printer,Speaker,Router
+"¿Qué ordenador de placa única y bajo coste, lanzado en el Reino Unido en 2012, lleva el nombre de una fruta?",,Raspberry Pi,"Which low-cost single-board computer, launched in the UK in 2012, is named after a fruit?",Raspberry Pi,Arduino,BeagleBone,Apple II
+"¿Qué matemático estadounidense publicó en 1948 «Una teoría matemática de la comunicación», base de la teoría de la información?",,Claude Shannon,"Which American mathematician published ""A Mathematical Theory of Communication"" in 1948, the foundation of information theory?",Claude Shannon,Norbert Wiener,John von Neumann,Alonzo Church
+"¿Qué instrumento de origen chino, con una aguja imantada, revolucionó la navegación al señalar el norte?",,Brújula,"Which instrument of Chinese origin, with a magnetised needle, revolutionised navigation by pointing north?",Compass,Astrolabe,Sextant,Spyglass
+"¿Cómo se conoce el periodo iniciado en Japón en 1868, cuando el poder volvió al emperador y el país se modernizó?",,Era Meiji,"What is the period that began in Japan in 1868, when power returned to the emperor and the country modernised, known as?",Meiji era,Edo period,Taisho era,Showa era
+¿Contra qué sultanato libró el Reino Unido en 1896 la que suele considerarse la guerra más corta de la historia?,,Zanzíbar,Against which sultanate did the United Kingdom fight in 1896 what is usually considered the shortest war in history?,Zanzibar,Oman,Brunei,Johor
+"¿Qué significa la palabra francesa ""chien""?",,Perro,"What does the French word ""chien"" mean?",Dog,Cat,Horse,Pig
+"¿Qué significa la palabra alemana ""Flughafen""?",,Aeropuerto,"What does the German word ""Flughafen"" mean?",Airport,Seaport,Train station,Aeroplane
+¿Qué término eligió Oxford University Press como palabra del año 2026?,,Slopaganda,Which term did Oxford University Press choose as its Word of the Year 2026?,Slopaganda,Rage bait,Brain rot,Vibe coding
+¿Qué pequeño mamífero cubierto de púas se enrolla formando una bola para defenderse?,,Erizo,Which small spine-covered mammal rolls into a ball to defend itself?,Hedgehog,Mole,Beaver,Otter
+¿En qué ciudad turca se celebró en noviembre de 2026 la cumbre del clima COP31?,,Antalya,In which Turkish city was the COP31 climate summit held in November 2026?,Antalya,Istanbul,Izmir,Ankara
+"¿Qué pariente de la jirafa, con las patas rayadas como una cebra, vive en las selvas del Congo?",,Okapi,"Which relative of the giraffe, with zebra-like striped legs, lives in the rainforests of the Congo?",Okapi,Bongo,Kudu,Quagga
+¿Cuál es el instrumento de cuerda frotada más grave de la orquesta sinfónica?,,Contrabajo,Which is the lowest-pitched bowed string instrument in a symphony orchestra?,Double bass,Cello,Viola,Violin
+¿Con qué disco ganó Rosalía el Latin Grammy al álbum del año en 2026?,,Lux,With which record did Rosalía win the Latin Grammy for Album of the Year in 2026?,Lux,Motomami,El mal querer,Los ángeles
+"¿Qué instrumento electrónico se toca sin contacto, moviendo las manos cerca de dos antenas?",,Theremín,"Which electronic instrument is played without touching it, by moving your hands near two antennas?",Theremin,Ondes Martenot,Moog synthesizer,Vocoder
+"¿Qué artista urbano de identidad oculta es el autor de ""Niña con globo""?",,Banksy,"Which street artist with a hidden identity created ""Girl with Balloon""?",Banksy,Keith Haring,Shepard Fairey,Jean-Michel Basquiat
+"¿Qué escritor barcelonés, autor de ""Bartleby y compañía"", ganó el Premio Nacional de las Letras Españolas 2026?",,Enrique Vila-Matas,"Which Barcelona-born writer, author of ""Bartleby & Co."", won Spain's National Prize for Spanish Letters in 2026?",Enrique Vila-Matas,Eduardo Mendoza,Quim Monzó,Javier Cercas
+"¿Qué dama de la corte japonesa escribió hacia el año 1000 ""La historia de Genji""?",,Murasaki Shikibu,"Which Japanese lady-in-waiting wrote ""The Tale of Genji"" around the year 1000?",Murasaki Shikibu,Sei Shōnagon,Izumi Shikibu,Ono no Komachi
+"¿Cómo se llama el paso directo de una sustancia del estado sólido al gaseoso, sin pasar por el líquido?",,Sublimación,"What is the direct change of a substance from solid to gas, without becoming liquid, called?",Sublimation,Evaporation,Condensation,Melting
+"¿Qué hueso del cuello, con forma de U, no se articula directamente con ningún otro hueso?",,Hioides,Which U-shaped bone in the neck does not articulate directly with any other bone?,Hyoid,Atlas,Clavicle,Vomer
+¿Cómo se llama el robot compactador de basura que protagoniza una película de Pixar de 2008?,,WALL·E,What is the name of the rubbish-compacting robot that stars in a 2008 Pixar film?,WALL·E,Baymax,R2-D2,Bender
+"¿Qué cineasta de la Nouvelle Vague dirigió ""Cléo de 5 a 7"" (1962)?",,Agnès Varda,"Which French New Wave filmmaker directed ""Cléo from 5 to 7"" (1962)?",Agnès Varda,Marguerite Duras,Chantal Akerman,Jacques Rivette
+¿En qué juego hay que colocar manos y pies sobre círculos de colores en una alfombra sin caerse?,,Twister,In which game do you place hands and feet on coloured circles on a mat without falling over?,Twister,Jenga,Taboo,Cluedo
+"¿Qué país ganó Eurovisión Junior 2026, celebrado en Malta, con España en segundo puesto?",,Armenia,"Which country won Junior Eurovision 2026, held in Malta, with Spain finishing second?",Armenia,Georgia,France,Netherlands
+"¿En qué océano se encuentra la fosa de las Marianas, la más profunda de la Tierra?",,Pacífico,"In which ocean is the Mariana Trench, the deepest on Earth?",Pacific,Atlantic,Indian,Arctic
+¿Cuál es la capital de Kirguistán?,,Biskek,What is the capital of Kyrgyzstan?,Bishkek,Dushanbe,Ashgabat,Tashkent
+¿Con qué semillas molidas se elabora la pasta llamada tahini?,,Sésamo,Which ground seeds is the paste called tahini made from?,Sesame,Sunflower,Pumpkin,Flax
+"¿Qué bebida láctea fermentada, originaria del Cáucaso, se elabora con unos «granos» de bacterias y levaduras?",,Kéfir,"Which fermented milk drink from the Caucasus is made with ""grains"" of bacteria and yeasts?",Kefir,Ayran,Lassi,Horchata
+¿Qué diosa griega personifica la venganza y el castigo contra la soberbia de los mortales?,,Némesis,Which Greek goddess personifies retribution against mortal arrogance?,Nemesis,Iris,Hebe,Hestia
+¿Qué diosa nórdica custodia las manzanas que mantienen jóvenes a los dioses?,,Idunn,Which Norse goddess guards the apples that keep the gods young?,Idunn,Frigg,Sif,Skadi
