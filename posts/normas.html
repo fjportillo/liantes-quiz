@@ -1,0 +1,62 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0}
+body{width:1920px;height:1080px;background:#111112;color:#ecebe6;font-family:"Inter Display","Inter",sans-serif;overflow:hidden;position:relative}
+.bg{position:absolute;inset:0;background:radial-gradient(1200px 600px at 50% -15%,rgba(200,40,40,.32),transparent 70%),repeating-linear-gradient(135deg,rgba(255,255,255,.018) 0 2px,transparent 2px 9px)}
+.wrap{position:relative;padding:48px 64px}
+header{display:flex;align-items:center;gap:26px}
+header img{width:104px;height:104px;border-radius:50%;box-shadow:0 0 0 4px #2b2c30}
+.pre{font-weight:700;letter-spacing:6px;font-size:20px;color:#9a9a94;text-transform:uppercase}
+h1{font-weight:900;font-size:66px;line-height:1;text-transform:uppercase;letter-spacing:-1px}
+h1 span{color:#e0362f}
+.cols{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:26px;margin-top:34px}
+.card{background:#1b1c1e;border:2px solid #2f3034;padding:24px 26px}
+.card+.card{margin-top:22px}
+h2{font-weight:900;font-size:27px;text-transform:uppercase;letter-spacing:1px;margin-bottom:12px;color:#fff}
+h2 small{display:block;font-size:17px;letter-spacing:3px;color:#e0362f;margin-bottom:4px}
+ul{list-style:none}li{font-size:21px;line-height:1.32;padding-left:22px;position:relative;margin:7px 0;color:#d9d8d2}
+li:before{content:"";position:absolute;left:2px;top:11px;width:9px;height:9px;background:#e0362f}
+b{color:#fff}
+.r{display:grid;grid-template-columns:46px 1fr;gap:12px;align-items:start;padding:10px 0;border-bottom:2px solid #26272a}
+.r:last-of-type{border-bottom:0}
+.r .i{font-size:34px;line-height:1}
+.r .t{font-weight:800;font-size:23px;color:#fff}
+.r .d{font-size:20px;line-height:1.3;color:#cfcec8;margin-top:2px}
+.nota{margin-top:12px;font-size:19px;color:#9a9a94}
+.golpe{border-color:#7a1f1b;background:linear-gradient(#2a1514,#1b1c1e)}
+.golpe h2{color:#ff5a4f}
+footer{position:absolute;left:0;right:0;bottom:0;background:#e0362f;color:#fff;padding:20px 64px;display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:26px}
+</style></head><body><div class="bg"></div><div class="wrap">
+<header><img src="logo.png"><div><div class="pre">Liantes Quiz Metalero</div><h1>Normas del <span>modo evento</span></h1></div></header>
+<div class="cols">
+ <div>
+  <div class="card"><h2><small>Para todos</small>Cómo se juega</h2><ul>
+   <li>Entra desde el móvil con el <b>código de la sala</b> o el QR.</li>
+   <li>Solo vale la <b>primera respuesta</b>, antes de que acabe el tiempo.</li>
+   <li>La rapidez la mide el <b>servidor</b>: da igual el móvil.</li>
+   <li>¿Te has salido? Vuelve con el <b>mismo nombre</b> y conservas tus puntos.</li></ul></div>
+  <div class="card"><h2><small>Modalidad 1</small>Partida clásica</h2><ul>
+   <li>Acierto: <b>100 puntos</b> + hasta <b>100 extra</b> por rapidez.</li>
+   <li>Fallar <b>no resta</b>.</li>
+   <li>Clasificación cada <b>3 preguntas</b> y al final.</li></ul></div>
+ </div>
+ <div class="card"><h2><small>Modalidad 2</small>Partida por rondas</h2>
+  <div class="r"><div class="i">🔥</div><div><div class="t">Calentamiento</div><div class="d">Cada acierto suma <b>100</b>. La rapidez no cuenta.</div></div></div>
+  <div class="r"><div class="i">⏱️</div><div><div class="t">Contrarreloj</div><div class="d">Cuanto antes aciertes, más: de <b>200 a 20</b> puntos.</div></div></div>
+  <div class="r"><div class="i">⚡</div><div><div class="t">El más rápido</div><div class="d">Solo puntúa el primero que acierta: <b>+200</b>. Fallar resta <b>100</b>.</div></div></div>
+  <div class="r"><div class="i">🦹</div><div><div class="t">Roba puntos</div><div class="d">Acertar da <b>50</b>, y el más rápido roba hasta <b>150</b> al líder (o al segundo, si el líder es él).</div></div></div>
+  <div class="r"><div class="i">💣</div><div><div class="t">La gran final</div><div class="d">Todo o nada: de <b>300 a 60</b> según la rapidez. Fallar resta <b>150</b>.</div></div></div>
+  <div class="nota">Nadie baja de 0 puntos · Clasificación al acabar cada ronda</div>
+ </div>
+ <div>
+  <div class="card golpe"><h2><small>Opcional</small>💀 Golpe final</h2><ul>
+   <li>Una última pregunta <b>muy difícil</b>.</li>
+   <li>El <b>primero que acierte roba 300 puntos</b> a cada uno de los demás.</li>
+   <li>A quien tenga menos, se le quita lo que tenga.</li>
+   <li>Si nadie acierta, no pasa nada.</li></ul></div>
+  <div class="card"><h2><small>Al terminar</small>Otra partida</h2><ul>
+   <li>Misma sala, todos siguen conectados y los <b>puntos vuelven a 0</b>.</li>
+   <li>Si llegas tarde, esperas a la siguiente viendo la clasificación.</li></ul></div>
+ </div>
+</div></div>
+<footer><span>🤘 ¡Que gane el más liante!</span><span>fjportillo.github.io/liantes-quiz</span></footer>
+</body></html>
