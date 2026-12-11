@@ -16,7 +16,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Cuál es la capital de Nueva Zelanda?,,Wellington,What is the capital of New Zealand?,,,,
 ¿Qué río atraviesa Bagdad?,,Tigris,Which river flows through Baghdad?,Tigris,Euphrates,Jordan,Nile
 ¿Cuál es el país más pequeño del mundo?,,Ciudad del Vaticano,What is the smallest country in the world?,Vatican City,Monaco,San Marino,Liechtenstein
-"¿En qué país están las cataratas Victoria, en la frontera con Zimbabue?",,Zambia,Which country shares Victoria Falls with Zimbabwe?,Zambia,Botswana,Namibia,Mozambique
 ¿Cuál es la capital de Turquía?,,Ankara,What is the capital of Turkey?,Ankara,Istanbul,Izmir,Antalya
 ¿Qué cordillera separa Europa de Asia en Rusia?,,Urales,Which mountain range separates Europe from Asia in Russia?,Urals,Caucasus,Carpathians,Altai
 ¿Cuál es la isla más grande del mundo?,,Groenlandia,What is the largest island in the world?,Greenland,New Guinea,Borneo,Madagascar
@@ -25,7 +24,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué mar baña la costa de Barcelona?,,Mediterráneo,Which sea washes the coast of Barcelona?,Mediterranean,Cantabrian,Adriatic,Tyrrhenian
 ¿Cuál es el país con más habitantes del mundo desde 2023?,,India,Which country has had the largest population in the world since 2023?,India,China,United States,Indonesia
 ¿En qué año cayó el Muro de Berlín?,,1989,In which year did the Berlin Wall fall?,,,,
-¿Quién fue el primer emperador de Roma?,,Augusto,Who was the first emperor of Rome?,Augustus,Julius Caesar,Nero,Trajan
 ¿En qué año llegó Cristóbal Colón a América?,,1492,In which year did Christopher Columbus reach America?,,,,
 ¿Qué civilización construyó Machu Picchu?,,Inca,Which civilisation built Machu Picchu?,Inca,Maya,Aztec,Olmec
 ¿En qué año empezó la Primera Guerra Mundial?,,1914,In which year did World War I begin?,,,,
@@ -70,9 +68,7 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué partícula subatómica tiene carga negativa?,,Electrón,Which subatomic particle has a negative charge?,Electron,Proton,Neutron,Positron
 ¿Cuántos cromosomas tiene normalmente una célula humana?,,46,How many chromosomes does a human cell normally have?,,,,
 "¿Qué planeta tiene el día más largo, más largo incluso que su año?",,Venus,Which planet has a day longer than its year?,Venus,Mercury,Mars,Neptune
-¿Qué ley dice que a toda acción le corresponde una reacción igual y opuesta?,,Tercera ley de Newton,Which law states that every action has an equal and opposite reaction?,Newton's third law,Newton's first law,Ohm's law,Boyle's law
 ¿Qué estructura del ADN describieron Watson y Crick en 1953?,,Doble hélice,Which DNA structure did Watson and Crick describe in 1953?,Double helix,Triple helix,Pleated sheet,Single strand
-¿Cómo se llama la galaxia vecina más grande de la Vía Láctea?,,Andrómeda,What is the name of the largest galaxy neighbouring the Milky Way?,Andromeda,Triangulum,Large Magellanic Cloud,Sombrero
 ¿Cuál es el pH del agua pura a 25 °C?,,7,What is the pH of pure water at 25 °C?,,,,
 "¿Quién escribió ""Don Quijote de la Mancha""?",,Miguel de Cervantes,"Who wrote ""Don Quixote""?",,,,
 "¿Quién pintó ""Las Meninas""?",,Diego Velázquez,"Who painted ""Las Meninas""?",,,,
@@ -97,7 +93,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué escritor creó al detective Sherlock Holmes?,,Arthur Conan Doyle,Which writer created the detective Sherlock Holmes?,,,,
 ¿Qué estilo arquitectónico es la catedral de Notre-Dame de París?,,Gótico,What architectural style is Notre-Dame Cathedral in Paris?,Gothic,Romanesque,Baroque,Renaissance
 ¿Qué escritor ganó el Premio Nobel de Literatura en 2010?,,Mario Vargas Llosa,Which writer won the Nobel Prize in Literature in 2010?,,,,
-"¿Qué pintor del Renacimiento pintó ""El nacimiento de Venus""?",,Sandro Botticelli,"Which Renaissance painter painted ""The Birth of Venus""?",Sandro Botticelli,Titian,Raphael,Leonardo da Vinci
 "¿Quién escribió ""La casa de los espíritus""?",,Isabel Allende,"Who wrote ""The House of the Spirits""?",,,,
 ¿Cada cuántos años se celebran los Juegos Olímpicos de verano?,,4,How often are the Summer Olympic Games held (in years)?,,,,
 ¿Qué país ganó el Mundial de fútbol de 2010?,,España,Which country won the 2010 FIFA World Cup?,Spain,Netherlands,Germany,Brazil
@@ -269,7 +264,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Cómo se llama el fenómeno luminoso de los cielos polares?,,Aurora boreal,What is the light phenomenon seen in polar skies called?,Northern lights,Rainbow,Sun halo,St. Elmo's fire
 ¿Qué serpiente terrestre australiana tiene el veneno más tóxico?,,Taipán del interior,"Which land snake has the most toxic venom, native to Australia?",Inland taipan,Black mamba,King cobra,Russell's viper
 ¿Qué flor es la base del perfume de lavanda y crece en la Provenza?,,Lavanda,Which plant gives lavender perfume and grows in Provence?,Lavender,Rose,Jasmine,Violet
-¿Cuál es el río más caudaloso del mundo?,,Amazonas,Which river has the greatest flow in the world?,Amazon,Nile,Yangtze,Mississippi
 ¿Qué idioma tiene más hablantes nativos en el mundo?,,Chino mandarín,Which language has the most native speakers in the world?,Mandarin Chinese,English,Spanish,Hindi
 "¿Cómo se dice ""gracias"" en japonés?",,Arigatō,"How do you say ""thank you"" in Japanese?",,,,
 "¿Qué significa ""Danke"" en alemán?",,Gracias,"What does ""Danke"" mean in German?",Thank you,Hello,Goodbye,Please
@@ -287,7 +281,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué idioma es oficial en más países del mundo?,,Inglés,Which language is official in the most countries?,English,French,Spanish,Arabic
 "¿Qué significa ""merci"" en francés?",,Gracias,"What does ""merci"" mean in French?",Thank you,Please,Sorry,Welcome
 ¿En qué país se habla el afrikáans?,,Sudáfrica,In which country is Afrikaans spoken?,South Africa,Kenya,Nigeria,Ethiopia
-¿Qué piedra permitió descifrar los jeroglíficos egipcios?,,Piedra de Rosetta,Which stone made it possible to decipher Egyptian hieroglyphs?,Rosetta Stone,Moabite Stone,Code of Hammurabi,Phaistos Disc
 "¿Qué palabra inglesa viene del español ""vaquero""?",,Buckaroo,"Which English word comes from the Spanish ""vaquero""?",,,,
 ¿Cuántas lenguas oficiales tiene Suiza?,,4,How many official languages does Switzerland have?,,,,
 ¿Qué idioma se escribe con el alfabeto hangul?,,Coreano,Which language is written in the Hangul alphabet?,Korean,Japanese,Chinese,Thai
@@ -302,7 +295,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué dios egipcio tiene cabeza de chacal?,,Anubis,Which Egyptian god has the head of a jackal?,Anubis,Horus,Ra,Osiris
 ¿Qué titán fue castigado a sostener el cielo sobre sus hombros?,,Atlas,Which Titan was condemned to hold up the sky on his shoulders?,Atlas,Prometheus,Cronus,Hyperion
 ¿Qué caballo alado nació de la sangre de Medusa?,,Pegaso,Which winged horse sprang from Medusa's blood?,Pegasus,Sleipnir,Bucephalus,Arion
-¿Qué titán robó el fuego a los dioses para dárselo a los humanos?,,Prometeo,Which Titan stole fire from the gods to give it to humans?,Prometheus,Epimetheus,Atlas,Oceanus
 ¿Cómo se llama el salón de los guerreros muertos en la mitología nórdica?,,Valhalla,What is the hall of slain warriors called in Norse mythology?,,,,
 ¿Qué diosa griega de la sabiduría nació de la cabeza de Zeus?,,Atenea,Which Greek goddess of wisdom was born from the head of Zeus?,Athena,Aphrodite,Hera,Artemis
 ¿Qué monstruo vivía en el laberinto de Creta?,,Minotauro,Which monster lived in the labyrinth of Crete?,Minotaur,Cyclops,Cerberus,Griffin
@@ -325,7 +317,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué río atraviesa Londres?,,Támesis,Which river flows through London?,Thames,Seine,Danube,Rhine
 ¿En qué país está la Torre Eiffel?,,Francia,In which country is the Eiffel Tower?,France,Belgium,Italy,Switzerland
 ¿Cuál es la capital de Japón?,,Tokio,What is the capital of Japan?,Tokyo,Osaka,Kyoto,Beijing
-¿Qué país tiene como capital Berlín?,,Alemania,Which country has Berlin as its capital?,Germany,Austria,Poland,Netherlands
 ¿Cuál es el desierto cálido más grande del mundo?,,Sahara,What is the largest hot desert in the world?,Sahara,Gobi,Kalahari,Atacama
 ¿En qué país están las pirámides de Guiza?,,Egipto,In which country are the pyramids of Giza?,Egypt,Mexico,Peru,Sudan
 ¿Cuál es la capital de Argentina?,,Buenos Aires,What is the capital of Argentina?,Buenos Aires,Córdoba,Rosario,Montevideo
@@ -398,7 +389,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué líder indio promovió la resistencia no violenta contra el dominio británico?,,Mahatma Gandhi,Which Indian leader promoted non-violent resistance against British rule?,Mahatma Gandhi,Jawaharlal Nehru,Indira Gandhi,Muhammad Ali Jinnah
 ¿En qué siglo vivió Leonardo da Vinci?,,XV-XVI,In which centuries did Leonardo da Vinci live?,15th-16th,13th-14th,17th,18th
 ¿Qué famosa ciudad inca está en los Andes de Perú?,,Machu Picchu,Which famous Inca city stands in the Andes of Peru?,Machu Picchu,Tikal,Teotihuacán,Chichén Itzá
-¿Qué cosmonauta soviético fue el primer ser humano en viajar al espacio?,,Yuri Gagarin,Which Soviet cosmonaut was the first human to travel into space?,Yuri Gagarin,Valentina Tereshkova,Alexei Leonov,Sergei Korolev
 ¿Qué reina de Egipto se alió con Julio César y Marco Antonio?,,Cleopatra,Which queen of Egypt allied herself with Julius Caesar and Mark Antony?,Cleopatra,Nefertiti,Hatshepsut,Nefertari
 ¿En qué año se produjo el atentado contra las Torres Gemelas de Nueva York?,,2001,In what year did the attack on the Twin Towers in New York take place?,2001,1999,2003,1993
 ¿Qué rey español abdicó en 2014 en favor de su hijo Felipe?,,Juan Carlos I,Which Spanish king abdicated in 2014 in favour of his son Felipe?,Juan Carlos I,Alfonso XIII,Philip V,Ferdinand VII
@@ -477,11 +467,9 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué elemento químico tiene el símbolo K?,,Potasio,Which chemical element has the symbol K?,Potassium,Krypton,Calcium,Carbon
 ¿Qué astrónomo da nombre a un telescopio espacial lanzado en 1990?,,Edwin Hubble,Which astronomer gave his name to a space telescope launched in 1990?,Edwin Hubble,Carl Sagan,James Webb,Johannes Kepler
 ¿Qué tipo de energía tiene un cuerpo por estar en movimiento?,,Cinética,What kind of energy does a body have because it is moving?,Kinetic,Potential,Chemical,Thermal
-¿Qué célula sanguínea transporta el oxígeno?,,Glóbulo rojo,Which blood cell carries oxygen?,Red blood cell,White blood cell,Platelet,Lymphocyte
 "¿Qué planeta tiene la gran mancha roja, una tormenta gigante?",,Júpiter,"Which planet has the Great Red Spot, a giant storm?",Jupiter,Saturn,Mars,Neptune
 ¿Qué químico ruso creó la tabla periódica de los elementos?,,Dmitri Mendeléiev,Which Russian chemist created the periodic table of the elements?,Dmitri Mendeleev,Antoine Lavoisier,John Dalton,Niels Bohr
 ¿Cuántos litros de sangre tiene aproximadamente un adulto?,,5,Roughly how many litres of blood does an adult have?,5,2,8,12
-¿Qué gas noble se usa en los letreros luminosos rojos?,,Neón,Which noble gas is used in red illuminated signs?,Neon,Argon,Helium,Xenon
 ¿Qué parte del cerebro controla principalmente el equilibrio y la coordinación?,,Cerebelo,Which part of the brain mainly controls balance and coordination?,Cerebellum,Hypothalamus,Medulla oblongata,Frontal lobe
 "¿Qué escala mide la magnitud de los terremotos según la energía liberada, usada hoy en lugar de la de Richter?",,Escala de magnitud de momento,"Which scale measures earthquake magnitude by the energy released, used today instead of the Richter scale?",Moment magnitude scale,Beaufort scale,Mohs scale,Kelvin scale
 ¿Cuál es el mineral más duro de la escala de Mohs?,,Diamante,What is the hardest mineral on the Mohs scale?,Diamond,Corundum,Topaz,Quartz
@@ -493,7 +481,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué científico enunció el principio de que un cuerpo sumergido recibe un empuje igual al peso del fluido desalojado?,,Arquímedes,Which scientist stated that a submerged body receives an upward thrust equal to the weight of the fluid displaced?,Archimedes,Pascal,Torricelli,Bernoulli
 "¿Qué planeta enano, antes considerado el noveno planeta, fue reclasificado en 2006?",,Plutón,"Which dwarf planet, once considered the ninth planet, was reclassified in 2006?",Pluto,Ceres,Eris,Makemake
 ¿Cuál es el número atómico del oxígeno?,,8,What is the atomic number of oxygen?,8,6,16,12
-¿Qué elemento químico tiene el símbolo W?,,Wolframio,Which chemical element has the symbol W?,Tungsten,Vanadium,Xenon,Osmium
 ¿Qué hermanos españoles aislaron por primera vez el wolframio en 1783?,,Hermanos Elhuyar,Which Spanish brothers first isolated tungsten in 1783?,The Elhuyar brothers,The Ulloa brothers,The Pinzón brothers,The Machado brothers
 ¿Qué científico español ganó el Nobel de Medicina en 1906 por sus estudios de la neurona?,,Santiago Ramón y Cajal,Which Spanish scientist won the 1906 Nobel Prize in Medicine for his studies of the neuron?,Santiago Ramón y Cajal,Severo Ochoa,Gregorio Marañón,Isaac Peral
 ¿Cuál es la luna más grande del sistema solar?,,Ganimedes,Which is the largest moon in the solar system?,Ganymede,Titan,Callisto,Io
@@ -515,7 +502,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué misión espacial europea aterrizó un módulo en un cometa en 2014?,,Rosetta,Which European space mission landed a probe on a comet in 2014?,Rosetta,Giotto,Huygens,Mars Express
 "¿Quién pintó ""La Gioconda""?",,Leonardo da Vinci,"Who painted the ""Mona Lisa""?",Leonardo da Vinci,Michelangelo,Raphael,Botticelli
 "¿Quién escribió ""Hamlet""?",,William Shakespeare,"Who wrote ""Hamlet""?",William Shakespeare,Christopher Marlowe,Charles Dickens,Oscar Wilde
-¿Qué escritor creó a Drácula?,,Bram Stoker,Which writer created Dracula?,Bram Stoker,Mary Shelley,Edgar Allan Poe,H. P. Lovecraft
 ¿Qué pintor español es famoso por sus relojes blandos?,,Salvador Dalí,Which Spanish painter is famous for his melting clocks?,Salvador Dalí,Joan Miró,Pablo Picasso,Antoni Tàpies
 "¿Quién escribió ""Las aventuras de Tom Sawyer""?",,Mark Twain,"Who wrote ""The Adventures of Tom Sawyer""?",Mark Twain,Jack London,Herman Melville,Charles Dickens
 ¿Qué escultura de Miguel Ángel representa a un joven bíblico desnudo?,,David,Which Michelangelo sculpture depicts a naked young biblical hero?,David,Moses,Pietà,Bacchus
@@ -541,7 +527,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 "¿Qué poeta catalán escribió ""Canigó"" y ""L'Atlàntida""?",,Jacint Verdaguer,"Which Catalan poet wrote ""Canigó"" and ""L'Atlàntida""?",Jacint Verdaguer,Joan Maragall,Salvador Espriu,Josep Carner
 "¿Qué escritor estadounidense escribió ""El viejo y el mar""?",,Ernest Hemingway,"Which American writer wrote ""The Old Man and the Sea""?",Ernest Hemingway,John Steinbeck,William Faulkner,F. Scott Fitzgerald
 "¿Qué pintor pintó ""La noche estrellada""?",,Vincent van Gogh,"Who painted ""The Starry Night""?",Vincent van Gogh,Claude Monet,Paul Gauguin,Edvard Munch
-"¿Qué autor escribió ""Frankenstein""?",,Mary Shelley,"Who wrote ""Frankenstein""?",Mary Shelley,Bram Stoker,Percy Shelley,Lord Byron
 "¿Qué escritor ruso escribió ""Guerra y paz""?",,León Tolstói,"Which Russian writer wrote ""War and Peace""?",Leo Tolstoy,Fyodor Dostoevsky,Anton Chekhov,Nikolai Gogol
 "¿Qué edificio de Gaudí es conocido como ""La Pedrera""?",,Casa Milà,"Which Gaudí building is known as ""La Pedrera""?",Casa Milà,Casa Batlló,Palau Güell,Casa Vicens
 "¿Qué escritor escribió ""Cinco horas con Mario""?",,Miguel Delibes,"Which writer wrote ""Cinco horas con Mario""?",Miguel Delibes,Camilo José Cela,Carmen Martín Gaite,Juan Goytisolo
@@ -725,7 +710,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué serie de HBO sigue a una familia rica que lucha por el control de un imperio mediático?,,Succession,Which HBO series follows a wealthy family fighting for control of a media empire?,Succession,Billions,Dallas,Mad Men
 "¿Qué director español dirigió ""Mar adentro"", ganadora del Óscar?",,Alejandro Amenábar,"Which Spanish director made the Oscar-winning ""The Sea Inside""?",Alejandro Amenábar,Pedro Almodóvar,Juan Antonio Bayona,Fernando Trueba
 ¿Qué película de 1994 cuenta la amistad de dos presos en la cárcel de Shawshank?,,Cadena perpetua,Which 1994 film tells of the friendship between two prisoners at Shawshank?,The Shawshank Redemption,The Green Mile,Escape from Alcatraz,Midnight Express
-"¿Qué actor interpretó al Joker en ""El caballero oscuro"" (2008)?",,Heath Ledger,"Which actor played the Joker in ""The Dark Knight"" (2008)?",Heath Ledger,Joaquin Phoenix,Jack Nicholson,Jared Leto
 "¿Qué estudio japonés creó ""El viaje de Chihiro""?",,Studio Ghibli,"Which Japanese studio made ""Spirited Away""?",Studio Ghibli,Toei Animation,Madhouse,Sunrise
 "¿Qué director dirigió ""2001: una odisea del espacio""?",,Stanley Kubrick,"Who directed ""2001: A Space Odyssey""?",Stanley Kubrick,Ridley Scott,Steven Spielberg,Andrei Tarkovsky
 "¿En qué ciudad transcurre la serie ""The Wire""?",,Baltimore,"In which city is ""The Wire"" set?",Baltimore,Chicago,New York,Detroit
@@ -800,7 +784,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Cómo se llama la voz femenina más aguda?,,Soprano,What is the highest female voice called?,Soprano,Contralto,Mezzosoprano,Tenor
 "¿Qué cantante británico compuso ""Your Song"" y ""Rocket Man""?",,Elton John,"Which British singer wrote ""Your Song"" and ""Rocket Man""?",Elton John,Rod Stewart,Phil Collins,George Michael
 ¿Qué banda de Seattle lideró Kurt Cobain?,,Nirvana,Which Seattle band did Kurt Cobain lead?,Nirvana,Pearl Jam,Soundgarden,Alice in Chains
-"¿Qué compositor ruso escribió ""El cascanueces""?",,Piotr Ilich Chaikovski,"Which Russian composer wrote ""The Nutcracker""?",Pyotr Ilyich Tchaikovsky,Igor Stravinsky,Sergei Prokofiev,Nikolai Rimsky-Korsakov
 "¿Qué cantante española de copla y flamenco era conocida como ""la Faraona""?",,Lola Flores,"Which Spanish copla and flamenco singer was known as ""La Faraona""?",Lola Flores,Rocío Jurado,Isabel Pantoja,Marifé de Triana
 "¿Qué cantante grabó ""Like a Rolling Stone"" en 1965?",,Bob Dylan,"Which singer recorded ""Like a Rolling Stone"" in 1965?",Bob Dylan,Bruce Springsteen,Neil Young,Johnny Cash
 "¿Qué músico de jazz era apodado ""Satchmo""?",,Louis Armstrong,"Which jazz musician was nicknamed ""Satchmo""?",Louis Armstrong,Duke Ellington,Miles Davis,Dizzy Gillespie
@@ -832,7 +815,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿De qué país es típico el croissant?,,Francia,Which country is the croissant typical of?,France,Austria,Belgium,Switzerland
 ¿De qué fruta se obtiene el vino?,,Uva,Which fruit is wine made from?,Grapes,Apples,Pears,Plums
 "¿Qué plato japonés consiste en pescado crudo cortado en láminas, sin arroz?",,Sashimi,Which Japanese dish consists of thinly sliced raw fish without rice?,Sashimi,Sushi,Tempura,Ramen
-¿Qué bebida se obtiene de la fermentación de la cebada y el lúpulo?,,Cerveza,Which drink is made by fermenting barley and hops?,Beer,Wine,Cider,Whisky
 ¿De qué país son típicos los tacos?,,México,Which country are tacos typical of?,Mexico,Spain,Argentina,Perú
 ¿Qué alimento producen las abejas?,,Miel,Which food do bees produce?,Honey,Jam,Sugar,Quince paste
 ¿Qué ingrediente se tuesta y muele para hacer café?,,Granos de café,What is roasted and ground to make coffee?,Coffee beans,Tea leaves,Cocoa seeds,Acorns
@@ -1111,7 +1093,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué barquero transportaba las almas a través del río Estigia?,,Caronte,Which ferryman carried souls across the river Styx?,Charon,Hermes,Thanatos,Hypnos
 ¿Qué criatura con cuerpo de león y cabeza humana planteaba enigmas en Tebas?,,Esfinge,Which creature with a lion's body and human head posed riddles at Thebes?,Sphinx,Chimera,Griffin,Manticore
 ¿Qué gigantes precedieron a los dioses olímpicos según la mitología griega?,,Titanes,Which giants preceded the Olympian gods in Greek mythology?,Titans,Cyclopes,Hecatoncheires,Giants of Phlegra
-"¿Qué espada legendaria sacó el rey Arturo de una piedra, según algunas versiones?",,Excalibur,"Which legendary sword did King Arthur pull from a stone, in some versions?",Excalibur,Durendal,Tizona,Joyeuse
 ¿Qué mago aconsejaba al rey Arturo?,,Merlín,Which wizard advised King Arthur?,Merlin,Gandalf,Morgan le Fay,Lancelot
 ¿Qué dios hindú tiene cabeza de elefante?,,Ganesha,Which Hindu god has an elephant's head?,Ganesha,Shiva,Vishnu,Brahma
 "¿Qué criatura de la mitología griega tenía cuerpo de león, cabeza de cabra y cola de serpiente?",,Quimera,"Which Greek mythological creature had a lion's body, a goat's head and a serpent's tail?",Chimera,Sphinx,Manticore,Griffin
@@ -1132,7 +1113,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué rey fue castigado con hambre y sed eternas teniendo agua y frutas a su alcance?,,Tántalo,Which king was punished with eternal hunger and thirst with water and fruit within reach?,Tantalus,Sisyphus,Ixion,Lycaon
 ¿Qué ser mitológico cántabro es un cíclope de un solo ojo?,,Ojáncano,Which Cantabrian mythological being is a one-eyed cyclops?,Ojáncano,Nuberu,Cuélebre,Trasgu
 ¿Qué ser mitológico asturiano es una serpiente alada que guarda tesoros?,,Cuélebre,Which Asturian mythological being is a winged serpent guarding treasures?,Cuélebre,Nuberu,Trasgu,Xana
-¿Qué tres hermanas tejen el destino de los hombres en la mitología griega?,,Moiras,Which three sisters spin human destiny in Greek mythology?,Moirai (Fates),Graces,Furies,Muses
 ¿Cuántas musas había en la mitología griega?,,9,How many Muses were there in Greek mythology?,9,7,3,12
 ¿Qué musa griega presidía la historia?,,Clío,Which Greek Muse presided over history?,Clio,Calliope,Thalia,Urania
 ¿Qué dios hindú es el destructor en la trimurti?,,Shiva,Which Hindu god is the destroyer in the Trimurti?,Shiva,Brahma,Vishnu,Krishna
@@ -1142,7 +1122,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué rey de los francos fue coronado emperador en el año 800?,,Carlomagno,Which king of the Franks was crowned emperor in the year 800?,Charlemagne,Clovis,Pepin the Short,Charles Martel
 ¿Qué muralla mandó construir un emperador romano en el norte de Britania?,,Muro de Adriano,Which wall did a Roman emperor have built in northern Britain?,Hadrian's Wall,Trajan's Wall,Augustus's Wall,Nero's Wall
 ¿Qué famoso explorador veneciano viajó a la corte de Kublai Kan?,,Marco Polo,Which famous Venetian explorer travelled to the court of Kublai Khan?,Marco Polo,Christopher Columbus,Amerigo Vespucci,John Cabot
-¿Qué navegante dio nombre al continente americano?,,Américo Vespucio,Which navigator gave his name to the American continent?,Amerigo Vespucci,Christopher Columbus,Ferdinand Magellan,Juan de la Cosa
 "¿Qué guerra entre Inglaterra y Francia duró, con pausas, de 1337 a 1453?",,Guerra de los Cien Años,"Which war between England and France lasted, with pauses, from 1337 to 1453?",Hundred Years' War,Wars of the Roses,Thirty Years' War,Seven Years' War
 ¿Qué heroína francesa fue quemada en Ruan en 1431?,,Juana de Arco,Which French heroine was burned at Rouen in 1431?,Joan of Arc,Eleanor of Aquitaine,Catherine de' Medici,Marie Antoinette
 ¿Qué rey de Aragón conquistó el reino de Valencia en 1238?,,Jaime I,Which king of Aragon conquered the Kingdom of Valencia in 1238?,James I,Peter III,Alfonso V,Peter IV
@@ -1161,7 +1140,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué químico francés es considerado el padre de la química moderna y formuló la conservación de la masa?,,Antoine Lavoisier,Which French chemist is considered the father of modern chemistry and formulated the conservation of mass?,Antoine Lavoisier,Louis Pasteur,Joseph Proust,Pierre Curie
 ¿Cuál es la capital de Hungría?,,Budapest,What is the capital of Hungary?,Budapest,Debrecen,Szeged,Vienna
 ¿Cuál es la capital de Austria?,,Viena,What is the capital of Austria?,Vienna,Salzburg,Graz,Innsbruck
-¿Cuál es la capital de Bélgica?,,Bruselas,What is the capital of Belgium?,Brussels,Antwerp,Bruges,Liège
 ¿Cuál es la capital de Eslovaquia?,,Bratislava,What is the capital of Slovakia?,Bratislava,Košice,Budapest,Vienna
 ¿Cuál es la capital de Croacia?,,Zagreb,What is the capital of Croatia?,Zagreb,Split,Dubrovnik,Belgrade
 ¿Cuál es la capital de Serbia?,,Belgrado,What is the capital of Serbia?,Belgrade,Novi Sad,Zagreb,Sofia
@@ -1356,7 +1334,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 "¿Quién grabó ""The Sound of Silence"" (1964)?",,Simon & Garfunkel,"Who recorded ""The Sound of Silence"" (1964)?",,,,
 "¿Quién grabó ""Superstition"" (1972)?",,Stevie Wonder,"Who recorded ""Superstition"" (1972)?",,,,
 "¿Quién grabó ""What's Going On"" (1971)?",,Marvin Gaye,"Who recorded ""What's Going On"" (1971)?",,,,
-"¿Quién grabó ""Respect"" (1967)?",,Aretha Franklin,"Who recorded ""Respect"" (1967)?",,,,
 "¿Quién grabó ""I Will Survive"" (1978)?",,Gloria Gaynor,"Who recorded ""I Will Survive"" (1978)?",,,,
 "¿Quién grabó ""Get Lucky"" (2013)?",,Daft Punk,"Who recorded ""Get Lucky"" (2013)?",,,,
 "¿Quién grabó ""Livin' la Vida Loca"" (1999)?",,Ricky Martin,"Who recorded ""Livin' la Vida Loca"" (1999)?",,,,
@@ -1496,7 +1473,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué ciudad organizó los Juegos Olímpicos de verano de 1984?,,Los Ángeles,Which city hosted the 1984 Summer Olympics?,Los Angeles,Moscow,Seoul,Montreal
 ¿Qué ciudad organizó los Juegos Olímpicos de verano de 1980?,,Moscú,Which city hosted the 1980 Summer Olympics?,Moscow,Montreal,Los Angeles,Munich
 ¿Qué ciudad organizó los Juegos Olímpicos de verano de 1976?,,Montreal,Which city hosted the 1976 Summer Olympics?,Montreal,Munich,Moscow,Mexico City
-¿Qué ciudad organizó los Juegos Olímpicos de verano de 1972?,,Múnich,Which city hosted the 1972 Summer Olympics?,Munich,Mexico City,Montreal,Tokyo
 ¿Qué ciudad organizó los Juegos Olímpicos de verano de 1968?,,Ciudad de México,Which city hosted the 1968 Summer Olympics?,Mexico City,Tokyo,Munich,Rome
 ¿Qué ciudad organizó los Juegos Olímpicos de verano de 1960?,,Roma,Which city hosted the 1960 Summer Olympics?,Rome,Tokyo,Melbourne,London
 ¿Qué ciudad organizará los Juegos Olímpicos de verano de 2028?,,Los Ángeles,Which city will host the 2028 Summer Olympics?,Los Angeles,Brisbane,Madrid,Istanbul
@@ -2346,7 +2322,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿En qué laboratorios se creó el sistema operativo Unix a finales de los años sesenta?,,Bell Labs,In which laboratories was the Unix operating system created in the late 1960s?,Bell Labs,Xerox PARC,IBM Research,MIT Media Lab
 ¿Qué inventor escocés desarrolló en 1888 el primer neumático con cámara de aire práctico?,,John Boyd Dunlop,Which Scottish inventor developed the first practical pneumatic tyre in 1888?,John Boyd Dunlop,Charles Goodyear,André Michelin,John Kemp Starley
 "¿Qué sistema de inteligencia artificial de IBM ganó el concurso ""Jeopardy!"" en 2011?",,Watson,"Which IBM artificial intelligence system won the quiz show ""Jeopardy!"" in 2011?",Watson,Deep Blue,AlphaGo,Siri
-¿Qué inventor estadounidense presentó en 1854 el ascensor con freno de seguridad?,,Elisha Otis,Which American inventor demonstrated the safety elevator in 1854?,Elisha Otis,Thomas Edison,George Westinghouse,Samuel Morse
 ¿Cómo se llama la cría del perro?,,Cachorro,What is a young dog called?,Puppy,Cub,Foal,Kit
 ¿Qué fruto produce el roble?,,Bellota,Which fruit does the oak tree produce?,Acorn,Chestnut,Walnut,Hazelnut
 ¿Qué árbol da las aceitunas?,,Olivo,Which tree produces olives?,Olive tree,Almond tree,Holm oak,Carob tree
@@ -2960,3 +2935,38 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué criatura egipcia devoraba el corazón de los difuntos que no superaban el juicio de Osiris?,,Ammit,Which Egyptian creature devoured the hearts of the dead who failed the judgement of Osiris?,Ammit,Apophis,Sobek,Taweret
 ¿Qué serpiente del caos intentaba cada noche detener la barca del dios Ra?,,Apofis,Which serpent of chaos tried every night to stop the barque of the god Ra?,Apophis,Wadjet,Mehen,Renenutet
 ¿Qué dios del trueno encabezaba el panteón precristiano de la Rus de Kiev?,,Perún,Which thunder god headed the pre-Christian pantheon of Kievan Rus'?,Perun,Veles,Svarog,Dazhbog
+¿Qué desierto ocupa gran parte del sur de Mongolia y el norte de China?,,Gobi,Which desert covers much of southern Mongolia and northern China?,Gobi,Taklamakan,Karakum,Thar
+¿Qué río atraviesa la ciudad de Praga?,,Moldava,Which river flows through the city of Prague?,Vltava,Elbe,Danube,Oder
+¿Cuál es la capital de Bután?,,Timbu,What is the capital of Bhutan?,Thimphu,Kathmandu,Dhaka,Colombo
+¿Qué reina escocesa fue ejecutada en 1587 por orden de Isabel I de Inglaterra?,,María Estuardo,Which Scottish queen was executed in 1587 on the orders of Elizabeth I of England?,"Mary, Queen of Scots",Anne Boleyn,Lady Jane Grey,Catherine Howard
+"¿Qué pueblo, con capital en Petra, dominó el comercio de caravanas en el actual sur de Jordania?",,Nabateos,"Which people, with their capital at Petra, dominated the caravan trade in what is now southern Jordan?",Nabataeans,Phoenicians,Hittites,Assyrians
+¿Qué rey francés fue guillotinado en 1793?,,Luis XVI,Which French king was guillotined in 1793?,Louis XVI,Louis XIV,Charles X,Henry IV
+¿Qué rey visigodo se convirtió al catolicismo y selló la conversión de su reino en el III Concilio de Toledo (589)?,,Recaredo,Which Visigothic king converted to Catholicism and sealed his kingdom's conversion at the Third Council of Toledo (589)?,Reccared,Leovigild,Recceswinth,Wamba
+"¿Cómo se llama la constante que indica el número de partículas en un mol, aproximadamente 6,022 × 10²³?",,Número de Avogadro,"What is the constant that gives the number of particles in one mole, approximately 6.022 × 10²³, called?",Avogadro constant,Planck constant,Boltzmann constant,Faraday constant
+"¿Qué escala, con valores del 1 al 10, se utiliza para medir la dureza de los minerales?",,Escala de Mohs,"Which scale, with values from 1 to 10, is used to measure the hardness of minerals?",Mohs scale,Richter scale,Kelvin scale,Beaufort scale
+"¿Qué escritor valenciano publicó la novela ""Cañas y barro"" en 1902?",,Vicente Blasco Ibáñez,"Which Valencian writer published the novel ""Reeds and Mud"" (""Cañas y barro"") in 1902?",Vicente Blasco Ibáñez,Azorín,Gabriel Miró,Joan Fuster
+"¿Qué novela de Manuel de Pedrolo, publicada en 1974, narra la supervivencia de una joven y un niño tras una invasión extraterrestre?",,Mecanoscrit del segon origen,"Which novel by Manuel de Pedrolo, published in 1974, tells of the survival of a young woman and a boy after an alien invasion?",Mecanoscrit del segon origen,La plaça del Diamant,Solitud,Incerta glòria
+¿Cuántos títulos mundiales de Fórmula 1 ganó Michael Schumacher?,,7,How many Formula 1 world titles did Michael Schumacher win?,7,5,6,8
+¿Cuántos torneos del Grand Slam hay cada temporada en el tenis?,,4,How many Grand Slam tournaments are there each season in tennis?,4,3,5,6
+"¿En qué año se celebraron los primeros Juegos Olímpicos de la era moderna, en Atenas?",,1896,"In what year were the first modern Olympic Games held, in Athens?",1896,1900,1892,1904
+¿Cuántas veces ganó el tenista suizo Roger Federer el torneo de Wimbledon?,,8,How many times did Swiss tennis player Roger Federer win Wimbledon?,8,5,7,10
+¿Qué cervatillo es el protagonista de una película de Disney de 1942?,,Bambi,Which young deer is the star of a 1942 Disney film?,Bambi,Dumbo,Simba,Pinocchio
+"¿Cómo se llama el protagonista de la saga de videojuegos ""The Legend of Zelda""?",,Link,"What is the name of the main character of the ""The Legend of Zelda"" video game series?",Link,Zelda,Ganon,Mario
+"¿En qué año se estrenó ""Titanic"", de James Cameron?",,1997,"In what year was James Cameron's ""Titanic"" released?",1997,1995,1999,2001
+¿Qué película ganó el Goya a la mejor película en 2024 y representó a España en los Óscar?,,La sociedad de la nieve,Which film won the Goya for Best Film in 2024 and represented Spain at the Oscars?,Society of the Snow,Close Your Eyes,"20,000 Species of Bees",Saben aquell
+"¿Qué cantante ganó Eurovisión 1969 para España con ""Vivo cantando""?",,Salomé,"Which singer won Eurovision 1969 for Spain with ""Vivo cantando""?",Salomé,Massiel,Karina,Remedios Amaya
+"¿Qué festival de música electrónica se celebra cada verano en Boom, Bélgica?",,Tomorrowland,"Which electronic music festival is held every summer in Boom, Belgium?",Tomorrowland,Ultra,Sónar,Awakenings
+"¿En qué ópera de Verdi se canta la famosa aria ""La donna è mobile""?",,Rigoletto,"In which Verdi opera is the famous aria ""La donna è mobile"" sung?",Rigoletto,La traviata,Aida,Il trovatore
+¿Qué festival barcelonés de música electrónica y arte digital nació en 1994?,,Sónar,Which Barcelona festival of electronic music and digital art was founded in 1994?,Sónar,Primavera Sound,Cruïlla,Mad Cool
+¿Qué ingrediente es la base principal del gazpacho andaluz?,,Tomate,Which ingredient is the main base of Andalusian gazpacho?,Tomato,Cucumber,Pepper,Onion
+"¿De qué hortaliza es una variedad el calçot, típico de Cataluña?",,Cebolla,"Which vegetable is the calçot, typical of Catalonia, a variety of?",Onion,Leek,Garlic,Asparagus
+¿Qué queso esférico de origen holandés suele cubrirse con una corteza de cera roja?,,Edam,Which spherical Dutch-origin cheese is usually coated in red wax?,Edam,Gruyère,Emmental,Parmesan
+¿En qué año se lanzó públicamente ChatGPT?,,2022,In what year was ChatGPT publicly launched?,2022,2020,2023,2021
+¿En qué año lanzó Google su servicio de correo Gmail?,,2004,In what year did Google launch its Gmail email service?,2004,2001,2007,2009
+¿Qué ave rosada es característica del Delta del Ebro?,,Flamenco,Which pink bird is characteristic of the Ebro Delta?,Flamingo,Grey heron,Stork,Pelican
+¿A qué familia de animales pertenece la orca?,,Delfines,Which family of animals does the orca belong to?,Dolphins,Baleen whales,Seals,Sharks
+"¿Qué significa la palabra portuguesa ""saudade""?",,Añoranza,"What does the Portuguese word ""saudade"" mean?",Longing,Joy,Revenge,Silence
+"¿Qué significa la palabra alemana ""Schadenfreude""?",,Alegría por el mal ajeno,"What does the German word ""Schadenfreude"" mean?",Pleasure at another's misfortune,Homesickness,Fear of the future,Love of nature
+"¿Qué significa ""arigato"" en japonés?",,Gracias,"What does ""arigato"" mean in Japanese?",Thank you,Goodbye,Please,Hello
+¿Cómo se llama el río del olvido en la mitología griega?,,Leteo,What is the river of forgetfulness called in Greek mythology?,Lethe,Styx,Acheron,Cocytus
+¿Cómo se llama el titán que devoró a sus hijos por temor a ser destronado y era padre de Zeus?,,Crono,What is the name of the Titan who devoured his children for fear of being overthrown and was the father of Zeus?,Cronus,Uranus,Oceanus,Prometheus

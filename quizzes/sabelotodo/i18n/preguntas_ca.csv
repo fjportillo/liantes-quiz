@@ -16,7 +16,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Cuál es la capital de Nueva Zelanda?,,Wellington,Quina és la capital de Nova Zelanda?,,,,
 ¿Qué río atraviesa Bagdad?,,Tigris,Quin riu travessa Bagdad?,Tigris,Eufrates,Jordà,Nil
 ¿Cuál es el país más pequeño del mundo?,,Ciudad del Vaticano,Quin és el país més petit del món?,Ciutat del Vaticà,Mònaco,San Marino,Liechtenstein
-"¿En qué país están las cataratas Victoria, en la frontera con Zimbabue?",,Zambia,Amb quin país comparteix Zimbàbue les cascades Victòria?,Zàmbia,Botswana,Namíbia,Moçambic
 ¿Cuál es la capital de Turquía?,,Ankara,Quina és la capital de Turquia?,Ankara,Istanbul,Esmirna,Antalya
 ¿Qué cordillera separa Europa de Asia en Rusia?,,Urales,Quina serralada separa Europa d'Àsia a Rússia?,Urals,Caucas,Carpats,Altai
 ¿Cuál es la isla más grande del mundo?,,Groenlandia,Quina és l'illa més gran del món?,Groenlàndia,Nova Guinea,Borneo,Madagascar
@@ -25,7 +24,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué mar baña la costa de Barcelona?,,Mediterráneo,Quin mar banya la costa de Barcelona?,Mediterrani,Cantàbric,Adriàtic,Tirrè
 ¿Cuál es el país con más habitantes del mundo desde 2023?,,India,Quin és el país amb més habitants del món des del 2023?,Índia,Xina,Estats Units,Indonèsia
 ¿En qué año cayó el Muro de Berlín?,,1989,En quin any va caure el Mur de Berlín?,,,,
-¿Quién fue el primer emperador de Roma?,,Augusto,Qui va ser el primer emperador de Roma?,August,Juli Cèsar,Neró,Trajà
 ¿En qué año llegó Cristóbal Colón a América?,,1492,En quin any va arribar Cristòfor Colom a Amèrica?,,,,
 ¿Qué civilización construyó Machu Picchu?,,Inca,Quina civilització va construir Machu Picchu?,Inca,Maia,Asteca,Olmeca
 ¿En qué año empezó la Primera Guerra Mundial?,,1914,En quin any va començar la Primera Guerra Mundial?,,,,
@@ -70,9 +68,7 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué partícula subatómica tiene carga negativa?,,Electrón,Quina partícula subatòmica té càrrega negativa?,Electró,Protó,Neutró,Positró
 ¿Cuántos cromosomas tiene normalmente una célula humana?,,46,Quants cromosomes té normalment una cèl·lula humana?,,,,
 "¿Qué planeta tiene el día más largo, más largo incluso que su año?",,Venus,"Quin planeta té el dia més llarg, més llarg fins i tot que el seu any?",Venus,Mercuri,Mart,Neptú
-¿Qué ley dice que a toda acción le corresponde una reacción igual y opuesta?,,Tercera ley de Newton,Quina llei diu que a tota acció li correspon una reacció igual i oposada?,Tercera llei de Newton,Primera llei de Newton,Llei d'Ohm,Llei de Boyle
 ¿Qué estructura del ADN describieron Watson y Crick en 1953?,,Doble hélice,Quina estructura de l'ADN van descriure Watson i Crick el 1953?,Doble hèlix,Triple hèlix,Làmina plegada,Cadena simple
-¿Cómo se llama la galaxia vecina más grande de la Vía Láctea?,,Andrómeda,Com es diu la galàxia veïna més gran de la Via Làctia?,Andròmeda,Triangle,Gran Núvol de Magallanes,Sombrero
 ¿Cuál es el pH del agua pura a 25 °C?,,7,Quin és el pH de l'aigua pura a 25 °C?,,,,
 "¿Quién escribió ""Don Quijote de la Mancha""?",,Miguel de Cervantes,"Qui va escriure ""Don Quixot de la Manxa""?",,,,
 "¿Quién pintó ""Las Meninas""?",,Diego Velázquez,"Qui va pintar ""Las Meninas""?",,,,
@@ -97,7 +93,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué escritor creó al detective Sherlock Holmes?,,Arthur Conan Doyle,Quin escriptor va crear el detectiu Sherlock Holmes?,,,,
 ¿Qué estilo arquitectónico es la catedral de Notre-Dame de París?,,Gótico,De quin estil arquitectònic és la catedral de Notre-Dame de París?,Gòtic,Romànic,Barroc,Renaixentista
 ¿Qué escritor ganó el Premio Nobel de Literatura en 2010?,,Mario Vargas Llosa,Quin escriptor va guanyar el Premi Nobel de Literatura el 2010?,,,,
-"¿Qué pintor del Renacimiento pintó ""El nacimiento de Venus""?",,Sandro Botticelli,"Quin pintor del Renaixement va pintar ""El naixement de Venus""?",Sandro Botticelli,Ticià,Rafael,Leonardo da Vinci
 "¿Quién escribió ""La casa de los espíritus""?",,Isabel Allende,"Qui va escriure ""La casa dels esperits""?",,,,
 ¿Cada cuántos años se celebran los Juegos Olímpicos de verano?,,4,Cada quants anys se celebren els Jocs Olímpics d'estiu?,,,,
 ¿Qué país ganó el Mundial de fútbol de 2010?,,España,Quin país va guanyar el Mundial de futbol del 2010?,Espanya,Països Baixos,Alemanya,Brasil
@@ -269,7 +264,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Cómo se llama el fenómeno luminoso de los cielos polares?,,Aurora boreal,Com es diu el fenomen lluminós dels cels polars?,Aurora boreal,Arc de Sant Martí,Halo solar,Foc de Sant Elm
 ¿Qué serpiente terrestre australiana tiene el veneno más tóxico?,,Taipán del interior,Quina serp terrestre australiana té el verí més tòxic?,Taipan de l'interior,Mamba negra,Cobra reial,Escurçó de Russell
 ¿Qué flor es la base del perfume de lavanda y crece en la Provenza?,,Lavanda,Quina planta dona el perfum d'espígol i creix a la Provença?,Espígol,Rosa,Gessamí,Violeta
-¿Cuál es el río más caudaloso del mundo?,,Amazonas,Quin és el riu més cabalós del món?,Amazones,Nil,Iang-Tsé,Mississipí
 ¿Qué idioma tiene más hablantes nativos en el mundo?,,Chino mandarín,Quina llengua té més parlants nadius del món?,Xinès mandarí,Anglès,Castellà,Hindi
 "¿Cómo se dice ""gracias"" en japonés?",,Arigatō,"Com es diu ""gràcies"" en japonès?",,,,
 "¿Qué significa ""Danke"" en alemán?",,Gracias,"Què vol dir ""Danke"" en alemany?",Gràcies,Hola,Adéu,Si us plau
@@ -287,7 +281,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué idioma es oficial en más países del mundo?,,Inglés,Quina llengua és oficial a més països del món?,Anglès,Francès,Castellà,Àrab
 "¿Qué significa ""merci"" en francés?",,Gracias,"Què vol dir ""merci"" en francès?",Gràcies,Si us plau,Perdó,Benvingut
 ¿En qué país se habla el afrikáans?,,Sudáfrica,A quin país es parla l'afrikaans?,Sud-àfrica,Kenya,Nigèria,Etiòpia
-¿Qué piedra permitió descifrar los jeroglíficos egipcios?,,Piedra de Rosetta,Quina pedra va permetre desxifrar els jeroglífics egipcis?,Pedra de Rosetta,Pedra de Moab,Codi d'Hammurabi,Disc de Festos
 "¿Qué palabra inglesa viene del español ""vaquero""?",,Buckaroo,"Quina paraula anglesa ve del castellà ""vaquero""?",,,,
 ¿Cuántas lenguas oficiales tiene Suiza?,,4,Quantes llengües oficials té Suïssa?,,,,
 ¿Qué idioma se escribe con el alfabeto hangul?,,Coreano,Quina llengua s'escriu amb l'alfabet hangul?,Coreà,Japonès,Xinès,Tailandès
@@ -302,7 +295,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué dios egipcio tiene cabeza de chacal?,,Anubis,Quin déu egipci té cap de xacal?,Anubis,Horus,Ra,Osiris
 ¿Qué titán fue castigado a sostener el cielo sobre sus hombros?,,Atlas,Quin tità va ser castigat a sostenir el cel sobre les espatlles?,Atles,Prometeu,Cronos,Hiperió
 ¿Qué caballo alado nació de la sangre de Medusa?,,Pegaso,Quin cavall alat va néixer de la sang de Medusa?,Pegàs,Sleipnir,Bucèfal,Arió
-¿Qué titán robó el fuego a los dioses para dárselo a los humanos?,,Prometeo,Quin tità va robar el foc als déus per donar-lo als humans?,Prometeu,Epimeteu,Atles,Oceà
 ¿Cómo se llama el salón de los guerreros muertos en la mitología nórdica?,,Valhalla,Com es diu la sala dels guerrers morts a la mitologia nòrdica?,,,,
 ¿Qué diosa griega de la sabiduría nació de la cabeza de Zeus?,,Atenea,Quina deessa grega de la saviesa va néixer del cap de Zeus?,Atena,Afrodita,Hera,Àrtemis
 ¿Qué monstruo vivía en el laberinto de Creta?,,Minotauro,Quin monstre vivia al laberint de Creta?,Minotaure,Cíclop,Cèrber,Grifó
@@ -325,7 +317,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué río atraviesa Londres?,,Támesis,Quin riu travessa Londres?,Tàmesi,Sena,Danubi,Rin
 ¿En qué país está la Torre Eiffel?,,Francia,En quin país és la Torre Eiffel?,França,Bèlgica,Itàlia,Suïssa
 ¿Cuál es la capital de Japón?,,Tokio,Quina és la capital del Japó?,Tòquio,Osaka,Kyoto,Pequín
-¿Qué país tiene como capital Berlín?,,Alemania,Quin país té Berlín com a capital?,Alemanya,Àustria,Polònia,Països Baixos
 ¿Cuál es el desierto cálido más grande del mundo?,,Sahara,Quin és el desert càlid més gran del món?,Sàhara,Gobi,Kalahari,Atacama
 ¿En qué país están las pirámides de Guiza?,,Egipto,En quin país hi ha les piràmides de Gizeh?,Egipte,Mèxic,Perú,Sudan
 ¿Cuál es la capital de Argentina?,,Buenos Aires,Quina és la capital de l'Argentina?,Buenos Aires,Córdoba,Rosario,Montevideo
@@ -398,7 +389,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué líder indio promovió la resistencia no violenta contra el dominio británico?,,Mahatma Gandhi,Quin líder indi va promoure la resistència no violenta contra el domini britànic?,Mahatma Gandhi,Jawaharlal Nehru,Indira Gandhi,Muhammad Ali Jinnah
 ¿En qué siglo vivió Leonardo da Vinci?,,XV-XVI,En quin segle va viure Leonardo da Vinci?,XV-XVI,XIII-XIV,XVII,XVIII
 ¿Qué famosa ciudad inca está en los Andes de Perú?,,Machu Picchu,Quina famosa ciutat inca és als Andes del Perú?,Machu Picchu,Tikal,Teotihuacán,Chichén Itzá
-¿Qué cosmonauta soviético fue el primer ser humano en viajar al espacio?,,Yuri Gagarin,Quin cosmonauta soviètic va ser el primer ésser humà a viatjar a l'espai?,Iuri Gagarin,Valentina Tereixkova,Aleksei Leónov,Serguei Koroliov
 ¿Qué reina de Egipto se alió con Julio César y Marco Antonio?,,Cleopatra,Quina reina d'Egipte es va aliar amb Juli Cèsar i Marc Antoni?,Cleòpatra,Nefertiti,Hatshepsut,Nefertari
 ¿En qué año se produjo el atentado contra las Torres Gemelas de Nueva York?,,2001,En quin any es va produir l'atemptat contra les Torres Bessones de Nova York?,2001,1999,2003,1993
 ¿Qué rey español abdicó en 2014 en favor de su hijo Felipe?,,Juan Carlos I,Quin rei espanyol va abdicar el 2014 a favor del seu fill Felip?,Joan Carles I,Alfons XIII,Felip V,Ferran VII
@@ -477,11 +467,9 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué elemento químico tiene el símbolo K?,,Potasio,Quin element químic té el símbol K?,Potassi,Criptó,Calci,Carboni
 ¿Qué astrónomo da nombre a un telescopio espacial lanzado en 1990?,,Edwin Hubble,Quin astrònom dona nom a un telescopi espacial llançat el 1990?,Edwin Hubble,Carl Sagan,James Webb,Johannes Kepler
 ¿Qué tipo de energía tiene un cuerpo por estar en movimiento?,,Cinética,Quin tipus d'energia té un cos pel fet d'estar en moviment?,Cinètica,Potencial,Química,Tèrmica
-¿Qué célula sanguínea transporta el oxígeno?,,Glóbulo rojo,Quina cèl·lula sanguínia transporta l'oxigen?,Glòbul vermell,Glòbul blanc,Plaqueta,Limfòcit
 "¿Qué planeta tiene la gran mancha roja, una tormenta gigante?",,Júpiter,"Quin planeta té la gran taca vermella, una tempesta gegant?",Júpiter,Saturn,Marte,Neptú
 ¿Qué químico ruso creó la tabla periódica de los elementos?,,Dmitri Mendeléiev,Quin químic rus va crear la taula periòdica dels elements?,Dmitri Mendeléiev,Antoine Lavoisier,John Dalton,Niels Bohr
 ¿Cuántos litros de sangre tiene aproximadamente un adulto?,,5,Quants litres de sang té aproximadament un adult?,5,2,8,12
-¿Qué gas noble se usa en los letreros luminosos rojos?,,Neón,Quin gas noble s'utilitza als rètols lluminosos vermells?,Neó,Argó,Heli,Xenó
 ¿Qué parte del cerebro controla principalmente el equilibrio y la coordinación?,,Cerebelo,Quina part de l'encèfal controla principalment l'equilibri i la coordinació?,Cerebel,Hipotàlem,Bulb raquidi,Lòbul frontal
 "¿Qué escala mide la magnitud de los terremotos según la energía liberada, usada hoy en lugar de la de Richter?",,Escala de magnitud de momento,"Quina escala mesura la magnitud dels terratrèmols segons l'energia alliberada, usada avui en lloc de la de Richter?",Escala de magnitud de moment,Escala de Beaufort,Escala de Mohs,Escala Kelvin
 ¿Cuál es el mineral más duro de la escala de Mohs?,,Diamante,Quin és el mineral més dur de l'escala de Mohs?,Diamant,Corindó,Topazi,Quars
@@ -493,7 +481,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué científico enunció el principio de que un cuerpo sumergido recibe un empuje igual al peso del fluido desalojado?,,Arquímedes,Quin científic va enunciar el principi que un cos submergit rep una empenta igual al pes del fluid desallotjat?,Arquimedes,Pascal,Torricelli,Bernoulli
 "¿Qué planeta enano, antes considerado el noveno planeta, fue reclasificado en 2006?",,Plutón,"Quin planeta nan, abans considerat el novè planeta, va ser reclassificat el 2006?",Plutó,Ceres,Eris,Makemake
 ¿Cuál es el número atómico del oxígeno?,,8,Quin és el nombre atòmic de l'oxigen?,8,6,16,12
-¿Qué elemento químico tiene el símbolo W?,,Wolframio,Quin element químic té el símbol W?,Wolframi,Vanadi,Xenó,Osmi
 ¿Qué hermanos españoles aislaron por primera vez el wolframio en 1783?,,Hermanos Elhuyar,Quins germans van aïllar per primera vegada el wolframi el 1783?,Germans Elhuyar,Germans Ulloa,Germans Pinzón,Germans Machado
 ¿Qué científico español ganó el Nobel de Medicina en 1906 por sus estudios de la neurona?,,Santiago Ramón y Cajal,Quin científic espanyol va guanyar el Nobel de Medicina el 1906 pels seus estudis de la neurona?,Santiago Ramón y Cajal,Severo Ochoa,Gregorio Marañón,Isaac Peral
 ¿Cuál es la luna más grande del sistema solar?,,Ganimedes,Quina és la lluna més gran del sistema solar?,Ganimedes,Tità,Calisto,Ío
@@ -515,7 +502,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué misión espacial europea aterrizó un módulo en un cometa en 2014?,,Rosetta,Quina missió espacial europea va fer aterrar un mòdul en un cometa el 2014?,Rosetta,Giotto,Huygens,Mars Express
 "¿Quién pintó ""La Gioconda""?",,Leonardo da Vinci,"Qui va pintar ""La Gioconda""?",Leonardo da Vinci,Miquel Àngel,Rafael,Botticelli
 "¿Quién escribió ""Hamlet""?",,William Shakespeare,"Qui va escriure ""Hamlet""?",William Shakespeare,Christopher Marlowe,Charles Dickens,Oscar Wilde
-¿Qué escritor creó a Drácula?,,Bram Stoker,Quin escriptor va crear Dràcula?,Bram Stoker,Mary Shelley,Edgar Allan Poe,H. P. Lovecraft
 ¿Qué pintor español es famoso por sus relojes blandos?,,Salvador Dalí,Quin pintor és famós pels seus rellotges tous?,Salvador Dalí,Joan Miró,Pablo Picasso,Antoni Tàpies
 "¿Quién escribió ""Las aventuras de Tom Sawyer""?",,Mark Twain,"Qui va escriure ""Les aventures de Tom Sawyer""?",Mark Twain,Jack London,Herman Melville,Charles Dickens
 ¿Qué escultura de Miguel Ángel representa a un joven bíblico desnudo?,,David,Quina escultura de Miquel Àngel representa un jove bíblic nu?,David,Moisès,La Pietat,Bacus
@@ -541,7 +527,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 "¿Qué poeta catalán escribió ""Canigó"" y ""L'Atlàntida""?",,Jacint Verdaguer,"Quin poeta va escriure ""Canigó"" i ""L'Atlàntida""?",Jacint Verdaguer,Joan Maragall,Salvador Espriu,Josep Carner
 "¿Qué escritor estadounidense escribió ""El viejo y el mar""?",,Ernest Hemingway,"Quin escriptor nord-americà va escriure ""El vell i el mar""?",Ernest Hemingway,John Steinbeck,William Faulkner,F. Scott Fitzgerald
 "¿Qué pintor pintó ""La noche estrellada""?",,Vincent van Gogh,"Qui va pintar ""La nit estelada""?",Vincent van Gogh,Claude Monet,Paul Gauguin,Edvard Munch
-"¿Qué autor escribió ""Frankenstein""?",,Mary Shelley,"Qui va escriure ""Frankenstein""?",Mary Shelley,Bram Stoker,Percy Shelley,Lord Byron
 "¿Qué escritor ruso escribió ""Guerra y paz""?",,León Tolstói,"Quin escriptor rus va escriure ""Guerra i pau""?",Lev Tolstoi,Fiódor Dostoievski,Anton Txékhov,Nikolai Gógol
 "¿Qué edificio de Gaudí es conocido como ""La Pedrera""?",,Casa Milà,"Quin edifici de Gaudí és conegut com ""La Pedrera""?",Casa Milà,Casa Batlló,Palau Güell,Casa Vicens
 "¿Qué escritor escribió ""Cinco horas con Mario""?",,Miguel Delibes,"Quin escriptor va escriure ""Cinco horas con Mario""?",Miguel Delibes,Camilo José Cela,Carmen Martín Gaite,Juan Goytisolo
@@ -725,7 +710,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué serie de HBO sigue a una familia rica que lucha por el control de un imperio mediático?,,Succession,Quina sèrie d'HBO segueix una família rica que lluita pel control d'un imperi mediàtic?,Succession,Billions,Dallas,Mad Men
 "¿Qué director español dirigió ""Mar adentro"", ganadora del Óscar?",,Alejandro Amenábar,"Quin director espanyol va dirigir ""Mar adentro"", guanyadora de l'Oscar?",Alejandro Amenábar,Pedro Almodóvar,Juan Antonio Bayona,Fernando Trueba
 ¿Qué película de 1994 cuenta la amistad de dos presos en la cárcel de Shawshank?,,Cadena perpetua,Quina pel·lícula del 1994 explica l'amistat de dos presos a la presó de Shawshank?,Cadena perpètua,La milla verda,Fuga d'Alcatraz,L'exprés de mitjanit
-"¿Qué actor interpretó al Joker en ""El caballero oscuro"" (2008)?",,Heath Ledger,"Quin actor va interpretar el Joker a ""El cavaller fosc"" (2008)?",Heath Ledger,Joaquin Phoenix,Jack Nicholson,Jared Leto
 "¿Qué estudio japonés creó ""El viaje de Chihiro""?",,Studio Ghibli,"Quin estudi japonès va crear ""El viatge de Chihiro""?",Studio Ghibli,Toei Animation,Madhouse,Sunrise
 "¿Qué director dirigió ""2001: una odisea del espacio""?",,Stanley Kubrick,"Qui va dirigir ""2001: una odissea de l'espai""?",Stanley Kubrick,Ridley Scott,Steven Spielberg,Andrei Tarkovski
 "¿En qué ciudad transcurre la serie ""The Wire""?",,Baltimore,"A quina ciutat transcorre la sèrie ""The Wire""?",Baltimore,Chicago,Nova York,Detroit
@@ -800,7 +784,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Cómo se llama la voz femenina más aguda?,,Soprano,Com s'anomena la veu femenina més aguda?,Soprano,Contralto,Mezzosoprano,Tenor
 "¿Qué cantante británico compuso ""Your Song"" y ""Rocket Man""?",,Elton John,"Quin cantant britànic va compondre ""Your Song"" i ""Rocket Man""?",Elton John,Rod Stewart,Phil Collins,George Michael
 ¿Qué banda de Seattle lideró Kurt Cobain?,,Nirvana,Quina banda de Seattle va liderar Kurt Cobain?,Nirvana,Pearl Jam,Soundgarden,Alice in Chains
-"¿Qué compositor ruso escribió ""El cascanueces""?",,Piotr Ilich Chaikovski,"Quin compositor rus va escriure ""El trencanous""?",Piotr Ilitx Txaikovski,Ígor Stravinski,Serguei Prokófiev,Nikolai Rimski-Kórsakov
 "¿Qué cantante española de copla y flamenco era conocida como ""la Faraona""?",,Lola Flores,"Quina cantant de copla i flamenc era coneguda com ""la Faraona""?",Lola Flores,Rocío Jurado,Isabel Pantoja,Marifé de Triana
 "¿Qué cantante grabó ""Like a Rolling Stone"" en 1965?",,Bob Dylan,"Quin cantant va gravar ""Like a Rolling Stone"" el 1965?",Bob Dylan,Bruce Springsteen,Neil Young,Johnny Cash
 "¿Qué músico de jazz era apodado ""Satchmo""?",,Louis Armstrong,"Quin músic de jazz era conegut com ""Satchmo""?",Louis Armstrong,Duke Ellington,Miles Davis,Dizzy Gillespie
@@ -832,7 +815,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿De qué país es típico el croissant?,,Francia,De quin país és típic el croissant?,França,Àustria,Bèlgica,Suïssa
 ¿De qué fruta se obtiene el vino?,,Uva,De quina fruita s'obté el vi?,Raïm,Poma,Pera,Pruna
 "¿Qué plato japonés consiste en pescado crudo cortado en láminas, sin arroz?",,Sashimi,"Quin plat japonès consisteix en peix cru tallat a làmines, sense arròs?",Sashimi,Sushi,Tempura,Ramen
-¿Qué bebida se obtiene de la fermentación de la cebada y el lúpulo?,,Cerveza,Quina beguda s'obté de la fermentació de l'ordi i el llúpol?,Cervesa,Vi,Sidra,Whisky
 ¿De qué país son típicos los tacos?,,México,De quin país són típics els tacos?,Mèxic,Espanya,Argentina,Perú
 ¿Qué alimento producen las abejas?,,Miel,Quin aliment produeixen les abelles?,Mel,Melmelada,Sucre,Codonyat
 ¿Qué ingrediente se tuesta y muele para hacer café?,,Granos de café,Quin ingredient es torra i es mol per fer cafè?,Grans de cafè,Fulles de te,Llavors de cacau,Glans
@@ -1111,7 +1093,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué barquero transportaba las almas a través del río Estigia?,,Caronte,Quin barquer transportava les ànimes a través del riu Estix?,Caront,Hermes,Tànatos,Hipnos
 ¿Qué criatura con cuerpo de león y cabeza humana planteaba enigmas en Tebas?,,Esfinge,Quina criatura amb cos de lleó i cap humà plantejava enigmes a Tebes?,Esfinx,Quimera,Griu,Mantícora
 ¿Qué gigantes precedieron a los dioses olímpicos según la mitología griega?,,Titanes,Quins gegants van precedir els déus olímpics segons la mitologia grega?,Titans,Ciclops,Hecatonquirs,Gegants de Flegra
-"¿Qué espada legendaria sacó el rey Arturo de una piedra, según algunas versiones?",,Excalibur,"Quina espasa llegendària va treure el rei Artús d'una pedra, segons algunes versions?",Excalibur,Durandal,Tizona,Joiosa
 ¿Qué mago aconsejaba al rey Arturo?,,Merlín,Quin mag aconsellava el rei Artús?,Merlí,Gandalf,Morgana,Lancelot
 ¿Qué dios hindú tiene cabeza de elefante?,,Ganesha,Quin déu hindú té cap d'elefant?,Ganesha,Xiva,Vixnu,Brahma
 "¿Qué criatura de la mitología griega tenía cuerpo de león, cabeza de cabra y cola de serpiente?",,Quimera,"Quina criatura de la mitologia grega tenia cos de lleó, cap de cabra i cua de serp?",Quimera,Esfinx,Mantícora,Griu
@@ -1132,7 +1113,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué rey fue castigado con hambre y sed eternas teniendo agua y frutas a su alcance?,,Tántalo,Quin rei va ser castigat amb fam i set eternes tenint aigua i fruita a l'abast?,Tàntal,Sísif,Ixíon,Licàon
 ¿Qué ser mitológico cántabro es un cíclope de un solo ojo?,,Ojáncano,Quin ésser mitològic càntabre és un ciclop d'un sol ull?,Ojáncano,Nuberu,Cuélebre,Trasgu
 ¿Qué ser mitológico asturiano es una serpiente alada que guarda tesoros?,,Cuélebre,Quin ésser mitològic asturià és una serp alada que guarda tresors?,Cuélebre,Nuberu,Trasgu,Xana
-¿Qué tres hermanas tejen el destino de los hombres en la mitología griega?,,Moiras,Quines tres germanes teixeixen el destí dels homes a la mitologia grega?,Moires,Gràcies,Fúries,Muses
 ¿Cuántas musas había en la mitología griega?,,9,Quantes muses hi havia a la mitologia grega?,9,7,3,12
 ¿Qué musa griega presidía la historia?,,Clío,Quina musa grega presidia la història?,Clio,Cal·líope,Talia,Urània
 ¿Qué dios hindú es el destructor en la trimurti?,,Shiva,Quin déu hindú és el destructor a la trimurti?,Xiva,Brahma,Vixnu,Krixna
@@ -1142,7 +1122,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué rey de los francos fue coronado emperador en el año 800?,,Carlomagno,Quin rei dels francs va ser coronat emperador l'any 800?,Carlemany,Clodoveu,Pipí el Breu,Carles Martell
 ¿Qué muralla mandó construir un emperador romano en el norte de Britania?,,Muro de Adriano,Quin mur va fer construir un emperador romà al nord de Britània?,Mur d'Adrià,Mur de Trajà,Mur d'August,Mur de Neró
 ¿Qué famoso explorador veneciano viajó a la corte de Kublai Kan?,,Marco Polo,Quin famós explorador venecià va viatjar a la cort de Kublai Khan?,Marco Polo,Cristòfor Colom,Amerigo Vespucci,Joan Cabot
-¿Qué navegante dio nombre al continente americano?,,Américo Vespucio,Quin navegant va donar nom al continent americà?,Amerigo Vespucci,Cristòfor Colom,Ferran de Magalhães,Juan de la Cosa
 "¿Qué guerra entre Inglaterra y Francia duró, con pausas, de 1337 a 1453?",,Guerra de los Cien Años,"Quina guerra entre Anglaterra i França va durar, amb pauses, del 1337 al 1453?",Guerra dels Cent Anys,Guerra de les Dues Roses,Guerra dels Trenta Anys,Guerra dels Set Anys
 ¿Qué heroína francesa fue quemada en Ruan en 1431?,,Juana de Arco,Quina heroïna francesa va ser cremada a Rouen el 1431?,Joana d'Arc,Elionor d'Aquitània,Caterina de Mèdici,Maria Antonieta
 ¿Qué rey de Aragón conquistó el reino de Valencia en 1238?,,Jaime I,Quin rei d'Aragó va conquerir el regne de València el 1238?,Jaume I,Pere III,Alfons V,Pere IV
@@ -1161,7 +1140,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué químico francés es considerado el padre de la química moderna y formuló la conservación de la masa?,,Antoine Lavoisier,Quin químic francès és considerat el pare de la química moderna i va formular la conservació de la massa?,Antoine Lavoisier,Louis Pasteur,Joseph Proust,Pierre Curie
 ¿Cuál es la capital de Hungría?,,Budapest,Quina és la capital de Hongria?,Budapest,Debrecen,Szeged,Viena
 ¿Cuál es la capital de Austria?,,Viena,Quina és la capital de Àustria?,Viena,Salzburg,Graz,Innsbruck
-¿Cuál es la capital de Bélgica?,,Bruselas,Quina és la capital de Bèlgica?,Brussel·les,Anvers,Bruges,Lieja
 ¿Cuál es la capital de Eslovaquia?,,Bratislava,Quina és la capital de Eslovàquia?,Bratislava,Košice,Budapest,Viena
 ¿Cuál es la capital de Croacia?,,Zagreb,Quina és la capital de Croàcia?,Zagreb,Split,Dubrovnik,Belgrad
 ¿Cuál es la capital de Serbia?,,Belgrado,Quina és la capital de Sèrbia?,Belgrad,Novi Sad,Zagreb,Sofia
@@ -1356,7 +1334,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 "¿Quién grabó ""The Sound of Silence"" (1964)?",,Simon & Garfunkel,"Qui va gravar ""The Sound of Silence"" (1964)?",,,,
 "¿Quién grabó ""Superstition"" (1972)?",,Stevie Wonder,"Qui va gravar ""Superstition"" (1972)?",,,,
 "¿Quién grabó ""What's Going On"" (1971)?",,Marvin Gaye,"Qui va gravar ""What's Going On"" (1971)?",,,,
-"¿Quién grabó ""Respect"" (1967)?",,Aretha Franklin,"Qui va gravar ""Respect"" (1967)?",,,,
 "¿Quién grabó ""I Will Survive"" (1978)?",,Gloria Gaynor,"Qui va gravar ""I Will Survive"" (1978)?",,,,
 "¿Quién grabó ""Get Lucky"" (2013)?",,Daft Punk,"Qui va gravar ""Get Lucky"" (2013)?",,,,
 "¿Quién grabó ""Livin' la Vida Loca"" (1999)?",,Ricky Martin,"Qui va gravar ""Livin' la Vida Loca"" (1999)?",,,,
@@ -1496,7 +1473,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué ciudad organizó los Juegos Olímpicos de verano de 1984?,,Los Ángeles,Quina ciutat va organitzar els Jocs Olímpics d'estiu del 1984?,Los Angeles,Moscou,Seül,Mont-real
 ¿Qué ciudad organizó los Juegos Olímpicos de verano de 1980?,,Moscú,Quina ciutat va organitzar els Jocs Olímpics d'estiu del 1980?,Moscou,Mont-real,Los Angeles,Munic
 ¿Qué ciudad organizó los Juegos Olímpicos de verano de 1976?,,Montreal,Quina ciutat va organitzar els Jocs Olímpics d'estiu del 1976?,Mont-real,Munic,Moscou,Ciutat de Mèxic
-¿Qué ciudad organizó los Juegos Olímpicos de verano de 1972?,,Múnich,Quina ciutat va organitzar els Jocs Olímpics d'estiu del 1972?,Munic,Ciutat de Mèxic,Mont-real,Tòquio
 ¿Qué ciudad organizó los Juegos Olímpicos de verano de 1968?,,Ciudad de México,Quina ciutat va organitzar els Jocs Olímpics d'estiu del 1968?,Ciutat de Mèxic,Tòquio,Munic,Roma
 ¿Qué ciudad organizó los Juegos Olímpicos de verano de 1960?,,Roma,Quina ciutat va organitzar els Jocs Olímpics d'estiu del 1960?,Roma,Tòquio,Melbourne,Londres
 ¿Qué ciudad organizará los Juegos Olímpicos de verano de 2028?,,Los Ángeles,Quina ciutat organitzarà els Jocs Olímpics d'estiu del 2028?,Los Angeles,Brisbane,Madrid,Istanbul
@@ -2346,7 +2322,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿En qué laboratorios se creó el sistema operativo Unix a finales de los años sesenta?,,Bell Labs,En quins laboratoris es va crear el sistema operatiu Unix a finals dels anys seixanta?,Bell Labs,Xerox PARC,IBM Research,MIT Media Lab
 ¿Qué inventor escocés desarrolló en 1888 el primer neumático con cámara de aire práctico?,,John Boyd Dunlop,Quin inventor escocès va desenvolupar el 1888 el primer pneumàtic amb cambra d'aire pràctic?,John Boyd Dunlop,Charles Goodyear,André Michelin,John Kemp Starley
 "¿Qué sistema de inteligencia artificial de IBM ganó el concurso ""Jeopardy!"" en 2011?",,Watson,"Quin sistema d'intel·ligència artificial d'IBM va guanyar el concurs ""Jeopardy!"" el 2011?",Watson,Deep Blue,AlphaGo,Siri
-¿Qué inventor estadounidense presentó en 1854 el ascensor con freno de seguridad?,,Elisha Otis,Quin inventor nord-americà va presentar el 1854 l'ascensor amb fre de seguretat?,Elisha Otis,Thomas Edison,George Westinghouse,Samuel Morse
 ¿Cómo se llama la cría del perro?,,Cachorro,Com s'anomena la cria del gos?,Cadell,Llobató,Poltre,Llorigó
 ¿Qué fruto produce el roble?,,Bellota,Quin fruit fa el roure?,Gla,Castanya,Nou,Avellana
 ¿Qué árbol da las aceitunas?,,Olivo,Quin arbre fa les olives?,Olivera,Ametller,Alzina,Garrofer
@@ -2960,3 +2935,38 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué criatura egipcia devoraba el corazón de los difuntos que no superaban el juicio de Osiris?,,Ammit,Quina criatura egípcia devorava el cor dels difunts que no superaven el judici d'Osiris?,Ammit,Apofis,Sobek,Tueris
 ¿Qué serpiente del caos intentaba cada noche detener la barca del dios Ra?,,Apofis,Quina serp del caos intentava cada nit aturar la barca del déu Ra?,Apofis,Wadjet,Mehen,Renenutet
 ¿Qué dios del trueno encabezaba el panteón precristiano de la Rus de Kiev?,,Perún,Quin déu del tro encapçalava el panteó precristià de la Rus de Kíiv?,Perun,Veles,Svarog,Dajbog
+¿Qué desierto ocupa gran parte del sur de Mongolia y el norte de China?,,Gobi,Quin desert ocupa gran part del sud de Mongòlia i el nord de la Xina?,Gobi,Taklamakan,Karakum,Thar
+¿Qué río atraviesa la ciudad de Praga?,,Moldava,Quin riu travessa la ciutat de Praga?,Moldava,Elba,Danubi,Oder
+¿Cuál es la capital de Bután?,,Timbu,Quina és la capital de Bhutan?,Thimphu,Katmandú,Dhaka,Colombo
+¿Qué reina escocesa fue ejecutada en 1587 por orden de Isabel I de Inglaterra?,,María Estuardo,Quina reina escocesa va ser executada el 1587 per ordre d'Isabel I d'Anglaterra?,Maria Estuard,Anna Bolena,Jane Grey,Caterina Howard
+"¿Qué pueblo, con capital en Petra, dominó el comercio de caravanas en el actual sur de Jordania?",,Nabateos,"Quin poble, amb capital a Petra, va dominar el comerç de caravanes a l'actual sud de Jordània?",Nabateus,Fenicis,Hitites,Assiris
+¿Qué rey francés fue guillotinado en 1793?,,Luis XVI,Quin rei francès va ser guillotinat el 1793?,Lluís XVI,Lluís XIV,Carles X,Enric IV
+¿Qué rey visigodo se convirtió al catolicismo y selló la conversión de su reino en el III Concilio de Toledo (589)?,,Recaredo,Quin rei visigot es va convertir al catolicisme i va segellar la conversió del seu regne al III Concili de Toledo (589)?,Recared,Leovigild,Recesvint,Wamba
+"¿Cómo se llama la constante que indica el número de partículas en un mol, aproximadamente 6,022 × 10²³?",,Número de Avogadro,"Com es diu la constant que indica el nombre de partícules en un mol, aproximadament 6,022 × 10²³?",Nombre d'Avogadro,Constant de Planck,Constant de Boltzmann,Constant de Faraday
+"¿Qué escala, con valores del 1 al 10, se utiliza para medir la dureza de los minerales?",,Escala de Mohs,"Quina escala, amb valors de l'1 al 10, s'utilitza per mesurar la duresa dels minerals?",Escala de Mohs,Escala de Richter,Escala de Kelvin,Escala de Beaufort
+"¿Qué escritor valenciano publicó la novela ""Cañas y barro"" en 1902?",,Vicente Blasco Ibáñez,"Quin escriptor valencià va publicar la novel·la ""Canyes i fang"" el 1902?",Vicente Blasco Ibáñez,Azorín,Gabriel Miró,Joan Fuster
+"¿Qué novela de Manuel de Pedrolo, publicada en 1974, narra la supervivencia de una joven y un niño tras una invasión extraterrestre?",,Mecanoscrit del segon origen,"Quina novel·la de Manuel de Pedrolo, publicada el 1974, narra la supervivència d'una jove i un nen després d'una invasió extraterrestre?",Mecanoscrit del segon origen,La plaça del Diamant,Solitud,Incerta glòria
+¿Cuántos títulos mundiales de Fórmula 1 ganó Michael Schumacher?,,7,Quants títols mundials de Fórmula 1 va guanyar Michael Schumacher?,7,5,6,8
+¿Cuántos torneos del Grand Slam hay cada temporada en el tenis?,,4,Quants torneigs del Grand Slam hi ha cada temporada al tennis?,4,3,5,6
+"¿En qué año se celebraron los primeros Juegos Olímpicos de la era moderna, en Atenas?",,1896,"En quin any es van celebrar els primers Jocs Olímpics de l'era moderna, a Atenes?",1896,1900,1892,1904
+¿Cuántas veces ganó el tenista suizo Roger Federer el torneo de Wimbledon?,,8,Quantes vegades va guanyar el tennista suís Roger Federer el torneig de Wimbledon?,8,5,7,10
+¿Qué cervatillo es el protagonista de una película de Disney de 1942?,,Bambi,Quin cérvol petit és el protagonista d'una pel·lícula de Disney del 1942?,Bambi,Dumbo,Simba,Pinotxo
+"¿Cómo se llama el protagonista de la saga de videojuegos ""The Legend of Zelda""?",,Link,"Com es diu el protagonista de la saga de videojocs ""The Legend of Zelda""?",Link,Zelda,Ganon,Mario
+"¿En qué año se estrenó ""Titanic"", de James Cameron?",,1997,"En quin any es va estrenar ""Titanic"", de James Cameron?",1997,1995,1999,2001
+¿Qué película ganó el Goya a la mejor película en 2024 y representó a España en los Óscar?,,La sociedad de la nieve,Quina pel·lícula va guanyar el Goya a la millor pel·lícula el 2024 i va representar Espanya als Oscar?,La sociedad de la nieve,Cerrar los ojos,20.000 especies de abejas,Saben aquell
+"¿Qué cantante ganó Eurovisión 1969 para España con ""Vivo cantando""?",,Salomé,"Quina cantant va guanyar Eurovisió 1969 per a Espanya amb ""Vivo cantando""?",Salomé,Massiel,Karina,Remedios Amaya
+"¿Qué festival de música electrónica se celebra cada verano en Boom, Bélgica?",,Tomorrowland,"Quin festival de música electrònica se celebra cada estiu a Boom, Bèlgica?",Tomorrowland,Ultra,Sónar,Awakenings
+"¿En qué ópera de Verdi se canta la famosa aria ""La donna è mobile""?",,Rigoletto,"En quina òpera de Verdi es canta la famosa ària ""La donna è mobile""?",Rigoletto,La traviata,Aida,Il trovatore
+¿Qué festival barcelonés de música electrónica y arte digital nació en 1994?,,Sónar,Quin festival barceloní de música electrònica i art digital va néixer el 1994?,Sónar,Primavera Sound,Cruïlla,Mad Cool
+¿Qué ingrediente es la base principal del gazpacho andaluz?,,Tomate,Quin ingredient és la base principal del gaspatxo andalús?,Tomàquet,Cogombre,Pebrot,Ceba
+"¿De qué hortaliza es una variedad el calçot, típico de Cataluña?",,Cebolla,"De quina hortalissa és una varietat el calçot, típic de Catalunya?",Ceba,Porro,All,Espàrrec
+¿Qué queso esférico de origen holandés suele cubrirse con una corteza de cera roja?,,Edam,Quin formatge esfèric d'origen holandès sol cobrir-se amb una crosta de cera vermella?,Edam,Gruyère,Emmental,Parmesà
+¿En qué año se lanzó públicamente ChatGPT?,,2022,En quin any es va llançar públicament ChatGPT?,2022,2020,2023,2021
+¿En qué año lanzó Google su servicio de correo Gmail?,,2004,En quin any va llançar Google el seu servei de correu Gmail?,2004,2001,2007,2009
+¿Qué ave rosada es característica del Delta del Ebro?,,Flamenco,Quin ocell rosat és característic del Delta de l'Ebre?,Flamenc,Agró blanc,Cigonya,Pelicà
+¿A qué familia de animales pertenece la orca?,,Delfines,A quina família d'animals pertany l'orca?,Dofins,Balenes barbudes,Foques,Taurons
+"¿Qué significa la palabra portuguesa ""saudade""?",,Añoranza,"Què significa la paraula portuguesa ""saudade""?",Enyorança,Alegria,Venjança,Silenci
+"¿Qué significa la palabra alemana ""Schadenfreude""?",,Alegría por el mal ajeno,"Què significa la paraula alemanya ""Schadenfreude""?",Alegria pel mal aliè,Nostàlgia de la llar,Por del futur,Amor a la natura
+"¿Qué significa ""arigato"" en japonés?",,Gracias,"Què significa ""arigato"" en japonès?",Gràcies,Adéu,Si us plau,Hola
+¿Cómo se llama el río del olvido en la mitología griega?,,Leteo,Com es diu el riu de l'oblit en la mitologia grega?,Leteu,Estigia,Aqueront,Cocit
+¿Cómo se llama el titán que devoró a sus hijos por temor a ser destronado y era padre de Zeus?,,Crono,Com es diu el titan que va devorar els seus fills per por de ser destronat i era pare de Zeus?,Cronos,Urà,Oceà,Prometeu
