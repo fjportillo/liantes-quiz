@@ -998,19 +998,17 @@ function showNews(){
   $("news-modal").classList.remove("hidden"); document.body.classList.add("modal-open");
 }
 $("news-ok").addEventListener("click", () => { store("rmq-news-2026-12", 1); $("news-modal").classList.add("hidden"); document.body.classList.remove("modal-open"); });
-/* Invitación a suscribirse al canal de YouTube: al terminar una partida (a partir de la 2ª), una vez; si dice "ahora no", vuelve a preguntar a los 14 días */
+/* Invitación a suscribirse al canal de YouTube: al abrir la app, una vez; si dice "ahora no", vuelve a preguntar a los 14 días */
 const YT_URL = "https://www.youtube.com/@PORTIQUIZ";
 const YT = {
   maybe(){
     if (!YT_URL || store("rmq-yt-done")) return;
-    const n = (store("rmq-yt-games") || 0) + 1; store("rmq-yt-games", n);
-    if (n < 2) return;
     const last = store("rmq-yt-later"); if (last && Date.now() - last < 14*864e5) return;
     setTimeout(() => {
-      if ($("scr-end").classList.contains("hidden") || !$("news-modal").classList.contains("hidden")) return;
+      if (!$("news-modal").classList.contains("hidden") || !$("scr-game").classList.contains("hidden")) return;
       $("yt-go").href = YT_URL;
       $("yt-modal").classList.remove("hidden"); document.body.classList.add("modal-open");
-    }, 1800);
+    }, 1500);
   },
   close(){ $("yt-modal").classList.add("hidden"); document.body.classList.remove("modal-open"); }
 };
@@ -1569,7 +1567,6 @@ function finish(){
     `<div class="rv"><div class="q">${esc(m.q)}</div>${m.vis && !/\.(png|jpe?g|webp|gif|avif)$|^(https?:|img\/)/i.test(m.vis) ? `<div class="vis">${esc(m.vis)}</div>` : ""}<div class="a">✔ ${esc(m.c)}</div><div class="y">✘ ${esc(m.y)}</div><button class="report-link sm" data-rep="${game.misses.indexOf(m)}" type="button">${T("⚠️ Reportar error")}</button></div>`).join("");
   $("review").querySelectorAll("[data-rep]").forEach(b => b.addEventListener("click", () => Report.open(game.misses[+b.dataset.rep].qref)));
   show("scr-end");
-  YT.maybe();
 }
 
 /* ---------- Hall of Fame ---------- */
@@ -2703,7 +2700,7 @@ const ANUNCIOS = [{id: "vi-aniversario-2027", desde: "2026-12-03", hasta: "2027-
     if (o){ $("name").value = !o.name || o.name === "Anónimo" ? "" : o.name;
             if ([...$("count").options].some(x => x.value === String(o.n))) $("count").value = String(o.n);
             $("diff").value = (o.diff === "" && !o.v && NEW_RULES) ? "auto" : (o.diff || ""); if ([...$("cat").options].some(x => x.value === o.cat)) $("cat").value = o.cat; }
-    refreshLogin(); Reto.refresh(); countHint(); setTimeout(showNews, 700);
+    refreshLogin(); Reto.refresh(); countHint(); setTimeout(showNews, 700); YT.maybe();
     show("scr-start");                                   // sin sesión válida, show() lleva a la pantalla de acceso
     const k = norm($("name").value.trim()), pin = pins()[k];
     if (HOF.online && k && pin) rpcCall("pin_comprobar", {p_clave: k, p_pin: pin}).then(r => {   // PIN cambiado o restablecido: volver a entrar
