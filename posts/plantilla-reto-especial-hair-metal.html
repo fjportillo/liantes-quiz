@@ -1,0 +1,55 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1350px;background:#0d0d10;color:#ecebe6;font-family:"Inter Display","Inter",sans-serif;overflow:hidden;position:relative}
+#pat{position:absolute;inset:0;width:1080px;height:1350px}
+.shade{position:absolute;inset:0;background:radial-gradient(760px 560px at 50% 40%,rgba(8,8,12,.86),rgba(8,8,12,.55) 70%,rgba(8,8,12,.2)),linear-gradient(rgba(8,8,12,.55),transparent 22%,transparent 70%,rgba(8,8,12,.7))}
+.wrap{position:absolute;inset:0;padding:60px 72px 0;display:flex;flex-direction:column;align-items:center;text-align:center}
+header{display:flex;align-items:center;gap:26px;align-self:flex-start;background:rgba(8,8,12,.82);padding:12px 30px 12px 12px;border-radius:70px}
+header img{width:118px;height:118px;border-radius:50%;box-shadow:0 0 0 4px #2b2c30}
+.pre{font-weight:700;letter-spacing:6px;font-size:21px;color:#b4b4ae;text-transform:uppercase;text-align:left}
+.sub{font-weight:900;font-size:44px;text-transform:uppercase;text-align:left;margin-top:4px;line-height:1}
+.sub span{color:#e0362f}
+.hm{margin-top:54px;font-weight:900;text-transform:uppercase;line-height:.84;letter-spacing:-4px;font-size:262px;color:#39ff14;
+ text-shadow:0 0 6px #b6ffa6,0 0 22px #39ff14,0 0 54px #39ff14,0 0 110px rgba(57,255,20,.75)}
+.hm div:nth-child(2){font-size:238px;letter-spacing:-2px}
+.date{margin-top:40px;background:#1d1e20;border:2px solid #313236;padding:12px 30px;font-weight:800;font-size:32px;letter-spacing:1px}
+.date b{color:#39ff14}
+.hard{margin-top:26px;font-weight:900;font-size:58px;text-transform:uppercase;color:#fff;background:#d6372f;padding:8px 34px;transform:rotate(-2deg);box-shadow:0 8px 0 #7d1612;letter-spacing:2px}
+.hard-s{margin-top:22px;font-size:30px;font-weight:700;color:#ecebe6;background:rgba(8,8,12,.88);padding:8px 24px}
+.master{position:absolute;left:72px;right:72px;bottom:150px;border:3px solid #39ff14;background:rgba(8,10,8,.93);padding:20px 28px 22px;text-align:center;box-shadow:0 0 28px rgba(57,255,20,.35),inset 0 0 28px rgba(57,255,20,.08)}
+.master .k{font-weight:800;font-size:28px;letter-spacing:2px;color:#d8d8d2;text-transform:uppercase}
+.master .t{font-weight:900;font-size:76px;text-transform:uppercase;line-height:1;margin-top:4px;color:#39ff14;text-shadow:0 0 18px rgba(57,255,20,.8)}
+.master .s{font-weight:600;font-size:27px;color:#d8d8d2;margin-top:6px}
+footer{position:absolute;left:0;right:0;bottom:0;background:#e0362f;color:#fff;padding:30px 72px;display:flex;justify-content:space-between;align-items:center}
+footer .c{font-weight:900;font-size:36px;text-transform:uppercase;letter-spacing:1px}
+footer .u{font-weight:700;font-size:26px}
+</style></head><body>
+<svg id="pat" viewBox="0 0 1080 1350" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="can" viewBox="0 0 100 220">
+ <path d="M60 4h-20v12h20z" fill="#d9d9d9"/><path d="M36 16h28v14H36z" fill="var(--cap,#111)"/>
+ <path d="M30 30h40l8 22v152a10 10 0 0 1-10 10H32a10 10 0 0 1-10-10V52z" fill="var(--c,#ff3fa4)"/>
+ <path d="M30 30h40l8 22H22z" fill="rgba(255,255,255,.28)"/>
+ <rect x="22" y="90" width="56" height="70" fill="rgba(255,255,255,.92)"/>
+ <text x="50" y="118" font-family="Inter,sans-serif" font-weight="900" font-size="15" text-anchor="middle" fill="var(--c,#ff3fa4)">EXTRA</text>
+ <text x="50" y="142" font-family="Inter,sans-serif" font-weight="900" font-size="22" text-anchor="middle" fill="#111">LACA</text>
+ <rect x="30" y="52" width="8" height="150" fill="rgba(255,255,255,.3)"/>
+ <ellipse cx="50" cy="206" rx="26" ry="3" fill="rgba(0,0,0,.25)"/>
+</symbol></defs><g id="g"></g></svg>
+<div class="shade"></div>
+<div class="wrap">
+<header><img src="logo.png"><div><div class="pre">Liantes Quiz Metalero</div><div class="sub">Reto especial <span>#31</span></div></div></header>
+<div class="hm"><div>Hair</div><div>Metal</div></div>
+<div class="date">Sábado <b>19 de diciembre</b></div>
+<div class="hard">🔥 Muy difícil 🔥</div>
+<div class="hard-s">10 preguntas, casi todas de nivel experto</div>
+</div>
+<div class="master"><div class="k">Si sacas el 100 % consigues el título de</div><div class="t">⚡ Laka Master ⚡</div><div class="s">Solo para los que sobrevivieron a los 80</div></div>
+<footer><div class="c">¿Te atreves?</div><div class="u">fjportillo.github.io/liantes-quiz</div></footer>
+<script>
+const cols=["#ff3fa4","#27e0ff","#a855ff","#ffd23f","#ff7a1a","#39ff14"];
+let s="",i=0,seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+for(let y=-60;y<1420;y+=190){for(let x=(Math.round(y/190)%2?-10:70);x<1140;x+=150){
+ const c=cols[i++%cols.length],r=(rnd()*60-30).toFixed(1),sc=(0.9+rnd()*0.5).toFixed(2);
+ s+=`<g transform="translate(${x+rnd()*20} ${y+rnd()*20}) rotate(${r} 50 110) scale(${sc})"><use href="#can" width="100" height="220" style="--c:${c}"/></g>`;}}
+document.getElementById("g").innerHTML=s;
+</script></body></html>
