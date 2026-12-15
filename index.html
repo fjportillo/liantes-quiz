@@ -2110,7 +2110,7 @@ const Reto = (() => {
   /* Retos especiales (monográficos): se configuran en retos_especiales.csv (fecha,tema,palabras,reparto).
      Ese día las 10 preguntas del reto salen de las que mencionan alguna de las palabras (en la pregunta o en la respuesta).
      La lista viene incluida al generar index.html y además se vuelve a leer del servidor al abrir la web. */
-  const ESP_EMBED = "fecha,tema,palabras,reparto\n2026-11-21,Metallica,metallica|cliff burton|hetfield|lars ulrich|kirk hammett|jason newsted|robert trujillo|lloyd grant|ron mcgovney,1-2-7\n2026-11-28,Punk,cat:Punk internacional|cat:Punk rock español|alta:2026-11-27,1-3-6\n";
+  const ESP_EMBED = "fecha,tema,palabras,reparto\n2026-11-21,Metallica,metallica|cliff burton|hetfield|lars ulrich|kirk hammett|jason newsted|robert trujillo|lloyd grant|ron mcgovney,1-2-7\n2026-11-28,Punk,cat:Punk internacional|cat:Punk rock español|alta:2026-11-27,1-3-6\n2026-12-19,Hair Metal,cat:Hair metal 80's|alta:2026-12-15,0-1-9\n";
   const nrm = t => String(t || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
   let ESPECIALES = {};
   function parseEspeciales(txt){
