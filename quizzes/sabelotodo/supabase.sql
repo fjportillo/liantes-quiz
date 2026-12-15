@@ -1195,7 +1195,8 @@ begin
           select clave, rank() over (partition by fecha order by puntos desc, creado) as pos from retos
           where fecha in (select fecha from retos where clave = p_clave) and fecha < hoy) x
         where x.clave = p_clave and x.pos <= 3),
-      'fechas_reto', coalesce((select jsonb_agg(fecha order by fecha desc) from (select fecha from retos where clave = p_clave order by fecha desc limit 400) z), '[]'::jsonb))
+      'fechas_reto', coalesce((select jsonb_agg(fecha order by fecha desc) from (select fecha from retos where clave = p_clave order by fecha desc limit 400) z), '[]'::jsonb),
+      'fechas_reto_perfectas', coalesce((select jsonb_agg(fecha order by fecha desc) from retos where clave = p_clave and total >= 10 and aciertos = total), '[]'::jsonb))
     into extra;
 
   return r || extra || jsonb_build_object(

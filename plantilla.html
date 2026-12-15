@@ -2473,6 +2473,7 @@ const Profile = (() => {
     ["🥇", "Liante del día", "Gana un reto diario", p => p.retos_ganados >= 1, G_RETO],
     ["🎖", "Rey del reto", "Gana 5 retos diarios", p => p.retos_ganados >= 5, G_RETO],
     ["🎤", "Monográfico", "Juega un reto especial", p => espJugados(p) >= 1, G_RETO],
+    ["🎓", "Maestro del monográfico", "10 de 10 en un reto especial", p => (p.fechas_reto_perfectas || []).some(f => typeof Reto === "object" && Reto.especial(f)), G_RETO],
     ["🏁", "Campeonato", "Juega tu primera partida de campeonato", p => (p.campeonato || 0) >= 1, G_COMP],
     ["🏆", "Aspirante", "Más de 3.000 puntos en una partida de campeonato", p => (p.campeonato_mejor || 0) >= 3000, G_COMP],
     ["🏅", "Podio", "Top 3 de un mes", p => p.podios >= 1, G_COMP],
@@ -2492,6 +2493,9 @@ const Profile = (() => {
     return {n: i + 1, nombre: T(nombre), base, next: next ? next[0] : null, nextNombre: next ? T(next[1]) : null,
             pct: next ? Math.min(100, Math.round((pts - base) / (next[0] - base) * 100)) : 100};
   }
+  /* Títulos propios de cada reto especial: fecha → [icono, título, descripción]. Se dan solos a quien saca 10 de 10 ese día. */
+  const TITULOS_ESPECIALES = /*#cfg:TITULOS_ESPECIALES*/{"2026-12-19": ["🧴", "Laka Master", "10 de 10 en el reto especial Hair Metal"]};
+  Object.entries(TITULOS_ESPECIALES).forEach(([f, [ic, t, d]]) => BADGES_ES.push([ic, t, d, p => (p.fechas_reto_perfectas || []).includes(f), G_RETO]));
   BADGES_ES.forEach(b => { if (ICONOS_LOGROS[b[1]]) b[0] = ICONOS_LOGROS[b[1]]; });   // iconos propios de cada quiz
   const BADGES = BADGES_ES.map(([ic, t, d, f, g]) => [ic, T(t), T(d), f, g]);
   const n = v => Number(v || 0).toLocaleString(LOCALE);
