@@ -2273,6 +2273,15 @@ const Reto = (() => {
     const left = 1440 - (+p.hour * 60 + +p.minute);
     $("reto-cd").textContent = T("Nuevo reto en {h} h {m} min", {h: Math.floor(left / 60), m: left % 60});
   }
+  let srvAt = 0;                            // el resultado de hoy puede estar en el servidor (jugado desde otro dispositivo): se trae y se muestra como jugado
+  async function syncServer(key){
+    if (!HOF.online || !key || key === "anonimo" || Date.now() - srvAt < 30000) return;
+    srvAt = Date.now(); const d = day();
+    try{
+      const rows = await HOF.api(`retos?select=puntos,aciertos,total,cuadro&fecha=eq.${d}&clave=eq.${encodeURIComponent(key)}`, {cache: "no-store"});
+      if (rows && rows.length && !mine(d, key) && d === day()){ const r = rows[0]; put(d, key, {score: r.puntos, ok: r.aciertos, total: r.total, grid: [...(r.cuadro || "")]}); refresh(); }
+    }catch(e){}
+  }
   function refresh(){
     shownDay = day();
     $("reto-prize").textContent = NEW_RULES ? T("🏅 El podio del día suma +500, +300 y +150 puntos al ranking del mes (mínimo 3 jugadores).")
@@ -2286,6 +2295,7 @@ const Reto = (() => {
     fitEsp();
     countdown();
     const key = norm($("name").value.trim()), r = mine(shownDay, key), pr = store("rmq-reto-prog");
+    if (!r && isLogged()) syncServer(key);
     $("reto-todo").classList.toggle("hidden", !!r);
     $("reto-done").classList.toggle("hidden", !r);
     $("btn-reto").textContent = key && pr && pr.day === shownDay && pr.key === key ? T("Continuar el reto de hoy") : T("Jugar el reto de hoy");
