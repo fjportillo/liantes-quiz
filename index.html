@@ -826,7 +826,7 @@
   <p class="small muted" style="font-size:11px;opacity:.7" data-t>Esta web recoge estadísticas anónimas de uso, sin cookies ni datos personales.</p>
 </footer>
 
-<script src="i18n/ui.js?v=cc29a453"></script>
+<script src="i18n/ui.js?v=984013d1"></script>
 <script>
 /* =====================================================================
    CONFIGURACIÓN
@@ -2221,15 +2221,19 @@ const Reto = (() => {
     const d = day();
     if (mine(d, key)){ refresh(); toast(T("Ya has jugado el reto de hoy. ¡Vuelve mañana! 🤘")); return true; }
     if (!HOF.online) return false;
-    try{
-      const rows = await HOF.api(`retos?select=puntos,aciertos,total,cuadro&fecha=eq.${d}&clave=eq.${encodeURIComponent(key)}`);
-      if (rows && rows.length){
-        const r = rows[0];
-        put(d, key, {score: r.puntos, ok: r.aciertos, total: r.total, grid: [...(r.cuadro || "")]});
-        refresh(); toast(T("«{name}» ya jugó hoy el reto. ¡Vuelve mañana! 🤘", {name})); return true;
-      }
-    }catch(e){}
-    return false;
+    for (let n = 0; n < 3; n++){                    // con conexión, no se empieza sin comprobar en el servidor si ya jugó (otro dispositivo)
+      try{
+        const rows = await HOF.api(`retos?select=puntos,aciertos,total,cuadro&fecha=eq.${d}&clave=eq.${encodeURIComponent(key)}`, {cache: "no-store"});
+        if (rows && rows.length){
+          const r = rows[0];
+          put(d, key, {score: r.puntos, ok: r.aciertos, total: r.total, grid: [...(r.cuadro || "")]});
+          refresh(); toast(T("«{name}» ya jugó hoy el reto. ¡Vuelve mañana! 🤘", {name})); return true;
+        }
+        return false;
+      }catch(e){ if (navigator.onLine === false) return false; await new Promise(r => setTimeout(r, 600)); }
+    }
+    toast(T("No se pudo comprobar si ya has jugado hoy. Inténtalo de nuevo."));
+    return true;
   }
   function start(){
     const name = $("name").value.trim(), key = norm(name), d = day();
