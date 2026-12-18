@@ -1,5 +1,4 @@
 pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorrecta3
-¿Cuál es el río más largo de Europa?,,Volga,What is the longest river in Europe?,Volga,Danube,Rhine,Dnieper
 ¿Cuál es la capital de Australia?,,Canberra,What is the capital of Australia?,Canberra,Sydney,Melbourne,Perth
 ¿Cuál es el país más grande del mundo por superficie?,,Rusia,Which is the largest country in the world by area?,Russia,Canada,China,United States
 ¿En qué continente está el desierto de Atacama?,,América del Sur,On which continent is the Atacama Desert?,South America,Africa,Asia,Oceania
@@ -17,9 +16,7 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué río atraviesa Bagdad?,,Tigris,Which river flows through Baghdad?,Tigris,Euphrates,Jordan,Nile
 ¿Cuál es el país más pequeño del mundo?,,Ciudad del Vaticano,What is the smallest country in the world?,Vatican City,Monaco,San Marino,Liechtenstein
 ¿Cuál es la capital de Turquía?,,Ankara,What is the capital of Turkey?,Ankara,Istanbul,Izmir,Antalya
-¿Qué cordillera separa Europa de Asia en Rusia?,,Urales,Which mountain range separates Europe from Asia in Russia?,Urals,Caucasus,Carpathians,Altai
 ¿Cuál es la isla más grande del mundo?,,Groenlandia,What is the largest island in the world?,Greenland,New Guinea,Borneo,Madagascar
-¿Qué país tiene forma de bota?,,Italia,Which country is shaped like a boot?,Italy,Greece,Portugal,Croatia
 ¿Cuál es la capital de Kazajistán desde 1997?,,Astaná,What has been the capital of Kazakhstan since 1997?,Astana,Almaty,Tashkent,Bishkek
 ¿Qué mar baña la costa de Barcelona?,,Mediterráneo,Which sea washes the coast of Barcelona?,Mediterranean,Cantabrian,Adriatic,Tyrrhenian
 ¿Cuál es el país con más habitantes del mundo desde 2023?,,India,Which country has had the largest population in the world since 2023?,India,China,United States,Indonesia
@@ -43,7 +40,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué dinastía china construyó la mayor parte de la Gran Muralla que se conserva hoy?,,Ming,Which Chinese dynasty built most of the Great Wall that survives today?,,,,
 ¿Qué tratado de 1494 repartió el Nuevo Mundo entre Castilla y Portugal?,,Tratado de Tordesillas,Which 1494 treaty divided the New World between Castile and Portugal?,Treaty of Tordesillas,Treaty of Utrecht,Peace of Westphalia,Treaty of Alcáçovas
 ¿Quién pintó la Capilla Sixtina por encargo del papa Julio II?,,Miguel Ángel,Who painted the Sistine Chapel ceiling for Pope Julius II?,Michelangelo,Raphael,Leonardo da Vinci,Botticelli
-¿En qué año se disolvió la Unión Soviética?,,1991,In which year was the Soviet Union dissolved?,,,,
 ¿Qué rey de Aragón conquistó Mallorca en 1229?,,Jaime I,Which King of Aragon conquered Majorca in 1229?,James I,Peter III,Alfonso V,Ferdinand II
 ¿Qué ciudad romana quedó sepultada por el Vesubio en el año 79?,,Pompeya,Which Roman city was buried by Vesuvius in AD 79?,Pompeii,Ostia,Paestum,Cumae
 ¿Qué presidente de EE. UU. abolió la esclavitud con la Proclamación de Emancipación?,,Abraham Lincoln,Which US president issued the Emancipation Proclamation?,,,,
@@ -57,11 +53,9 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué orgánulo de la célula produce la mayor parte de su energía?,,Mitocondria,Which cell organelle produces most of its energy?,Mitochondrion,Ribosome,Nucleus,Golgi apparatus
 ¿Quién propuso la teoría de la evolución por selección natural?,,Charles Darwin,Who proposed the theory of evolution by natural selection?,,,,
 ¿Cuál es el planeta más grande del sistema solar?,,Júpiter,What is the largest planet in the solar system?,Jupiter,Saturn,Neptune,Uranus
-¿A cuántos grados Celsius hierve el agua a nivel del mar?,,100,At how many degrees Celsius does water boil at sea level?,,,,
 "¿Qué científica ganó dos premios Nobel, en Física y en Química?",,Marie Curie,"Which scientist won two Nobel Prizes, in Physics and Chemistry?",,,,
 ¿Cuál es el elemento químico más abundante del universo?,,Hidrógeno,What is the most abundant chemical element in the universe?,Hydrogen,Helium,Oxygen,Carbon
 ¿Qué parte del ojo controla la cantidad de luz que entra?,,Iris,Which part of the eye controls the amount of light that enters?,Iris,Retina,Cornea,Lens
-¿Cuál es el número atómico del carbono?,,6,What is the atomic number of carbon?,,,,
 ¿Qué unidad mide la resistencia eléctrica?,,Ohmio,Which unit measures electrical resistance?,Ohm,Volt,Ampere,Watt
 ¿Qué científico descubrió la penicilina en 1928?,,Alexander Fleming,Which scientist discovered penicillin in 1928?,,,,
 ¿Cuál es el hueso más largo del cuerpo humano?,,Fémur,What is the longest bone in the human body?,Femur,Tibia,Humerus,Fibula
@@ -181,7 +175,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿En qué país nació el tango?,,Argentina,In which country was the tango born?,Argentina,Spain,Cuba,Brazil
 "¿Qué cantante de Puerto Rico popularizó ""Despacito"" junto a Daddy Yankee?",,Luis Fonsi,"Which Puerto Rican singer popularised ""Despacito"" with Daddy Yankee?",,,,
 "¿Qué compositor austriaco escribió ""La flauta mágica""?",,Wolfgang Amadeus Mozart,"Which Austrian composer wrote ""The Magic Flute""?",,,,
-"¿Qué tenor catalán formó parte de ""Los tres tenores"" junto a Pavarotti y Plácido Domingo?",,Josep Carreras,"Which Catalan tenor was one of ""The Three Tenors"" with Pavarotti and Plácido Domingo?",,,,
 "¿Qué festival de canción internacional ganó España en 1968 con ""La, la, la""?",,Eurovisión,"Which international song contest did Spain win in 1968 with ""La, la, la""?",Eurovision,Sanremo,OTI,Viña del Mar
 "¿Qué cantante británica grabó el disco ""21"" (2011)?",,Adele,"Which British singer recorded the album ""21"" (2011)?",,,,
 ¿Qué instrumento de viento es típico de Escocia?,,Gaita,Which wind instrument is typical of Scotland?,Bagpipes,Oboe,Clarinet,Bassoon
@@ -233,7 +226,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué tecnología inalámbrica de corto alcance lleva el nombre de un rey vikingo?,,Bluetooth,Which short-range wireless technology is named after a Viking king?,,,,
 ¿Qué unidad equivale a 1.024 megabytes?,,Gigabyte,"Which unit equals 1,024 megabytes?",,,,
 ¿Qué inventor alemán creó la imprenta de tipos móviles hacia 1450?,,Johannes Gutenberg,Which German inventor created the movable-type printing press around 1450?,Johannes Gutenberg,Martin Luther,Johannes Kepler,Gottfried Leibniz
-"¿Qué empresa fabricó el primer microprocesador comercial, el 4004?",,Intel,"Which company made the first commercial microprocessor, the 4004?",,,,
 ¿Qué inventor español diseñó el autogiro?,,Juan de la Cierva,Which Spanish inventor designed the autogyro?,,,,
 "¿Qué inventor catalán creó uno de los primeros submarinos, el Ictíneo?",,Narcís Monturiol,"Which Catalan inventor created one of the first submarines, the Ictíneo?",,,,
 "¿Qué significan las siglas ""IA""?",,Inteligencia artificial,"What does ""AI"" stand for?",Artificial intelligence,Advanced internet,Automatic interface,Analogue information
@@ -244,15 +236,12 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Cuál es el mamífero más grande del planeta?,,Ballena azul,What is the largest mammal on the planet?,Blue whale,African elephant,Sperm whale,Orca
 ¿Cuántas patas tiene una araña?,,8,How many legs does a spider have?,,,,
 ¿Qué árbol produce bellotas?,,Encina,Which tree produces acorns?,Holm oak,Pine,Elm,Chestnut
-¿Qué ave no puede volar y es la más grande del mundo?,,Avestruz,Which flightless bird is the largest in the world?,Ostrich,Emu,Cassowary,Rhea
 ¿Cómo se llama el proceso por el que las plantas transforman la luz en energía?,,Fotosíntesis,What is the process by which plants turn light into energy called?,Photosynthesis,Respiration,Transpiration,Germination
 ¿Qué animal es el símbolo del WWF?,,Panda gigante,Which animal is the WWF's symbol?,Giant panda,Tiger,Koala,Elephant
 ¿Cuántos corazones tiene un pulpo?,,3,How many hearts does an octopus have?,,,,
 ¿Qué animal es un marsupial?,,Canguro,Which animal is a marsupial?,Kangaroo,Beaver,Raccoon,Armadillo
 ¿Cuál es el árbol más alto del mundo?,,Secuoya roja,What is the tallest tree species in the world?,Coast redwood,Eucalyptus,Baobab,Douglas fir
 ¿Qué insecto produce la miel?,,Abeja,Which insect produces honey?,Bee,Wasp,Bumblebee,Fly
-¿En qué continente viven los pingüinos emperador?,,Antártida,On which continent do emperor penguins live?,Antarctica,Arctic,Oceania,South America
-¿Qué felino es el más grande del mundo?,,Tigre,What is the largest feline in the world?,Tiger,Lion,Jaguar,Leopard
 ¿Cómo se llama la cría de la vaca?,,Ternero,What is a baby cow called?,Calf,Foal,Lamb,Kid
 ¿Qué animal puede cambiar de color para camuflarse y mueve los ojos por separado?,,Camaleón,Which animal changes colour to camouflage itself and moves its eyes independently?,Chameleon,Iguana,Gecko,Salamander
 ¿Cuál es el único mamífero capaz de volar?,,Murciélago,What is the only mammal capable of true flight?,Bat,Flying squirrel,Colugo,Sugar glider
@@ -267,7 +256,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué idioma tiene más hablantes nativos en el mundo?,,Chino mandarín,Which language has the most native speakers in the world?,Mandarin Chinese,English,Spanish,Hindi
 "¿Cómo se dice ""gracias"" en japonés?",,Arigatō,"How do you say ""thank you"" in Japanese?",,,,
 "¿Qué significa ""Danke"" en alemán?",,Gracias,"What does ""Danke"" mean in German?",Thank you,Hello,Goodbye,Please
-¿Cuántas letras tiene el alfabeto español?,,27,How many letters does the Spanish alphabet have?,,,,
 ¿Qué lengua se habla en Andorra como oficial?,,Catalán,What is Andorra's official language?,Catalan,French,Spanish,Occitan
 "¿En qué país es oficial el neerlandés además de los Países Bajos, en Europa?",,Bélgica,In which European country besides the Netherlands is Dutch an official language?,Belgium,Luxembourg,Switzerland,Denmark
 ¿Qué alfabeto usa el idioma ruso?,,Cirílico,Which alphabet does Russian use?,Cyrillic,Latin,Greek,Glagolitic
@@ -296,7 +284,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué titán fue castigado a sostener el cielo sobre sus hombros?,,Atlas,Which Titan was condemned to hold up the sky on his shoulders?,Atlas,Prometheus,Cronus,Hyperion
 ¿Qué caballo alado nació de la sangre de Medusa?,,Pegaso,Which winged horse sprang from Medusa's blood?,Pegasus,Sleipnir,Bucephalus,Arion
 ¿Cómo se llama el salón de los guerreros muertos en la mitología nórdica?,,Valhalla,What is the hall of slain warriors called in Norse mythology?,,,,
-¿Qué diosa griega de la sabiduría nació de la cabeza de Zeus?,,Atenea,Which Greek goddess of wisdom was born from the head of Zeus?,Athena,Aphrodite,Hera,Artemis
 ¿Qué monstruo vivía en el laberinto de Creta?,,Minotauro,Which monster lived in the labyrinth of Crete?,Minotaur,Cyclops,Cerberus,Griffin
 "¿Cuántas cabezas tiene Cerbero, el perro guardián del inframundo?",,3,"How many heads does Cerberus, guardian of the underworld, have?",,,,
 ¿Qué dios nórdico es el padre de todos y sacrificó un ojo por la sabiduría?,,Odín,Which Norse god is the all-father and sacrificed an eye for wisdom?,Odin,Thor,Tyr,Baldr
@@ -306,13 +293,10 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué dios azteca tenía forma de serpiente emplumada?,,Quetzalcóatl,Which Aztec god took the form of a feathered serpent?,,,,
 ¿Qué ninfa fue condenada a repetir solo las últimas palabras de los demás?,,Eco,Which nymph was condemned to repeat only the last words of others?,Echo,Daphne,Calypso,Arethusa
 ¿Qué joven se enamoró de su propio reflejo en el agua?,,Narciso,Which youth fell in love with his own reflection in the water?,Narcissus,Adonis,Ganymede,Hyacinth
-¿Qué dios egipcio del sol suele representarse con cabeza de halcón?,,Ra,Which Egyptian sun god is usually shown with a falcon's head?,,,,
 ¿Cómo se llama el árbol que une los nueve mundos de la mitología nórdica?,,Yggdrasil,What is the tree that connects the nine worlds of Norse mythology called?,,,,
 ¿Qué guerra mítica empezó por el rapto de Helena?,,Guerra de Troya,Which mythical war began with the abduction of Helen?,Trojan War,Titanomachy,Peloponnesian War,Persian Wars
-¿Qué criatura de la mitología asturiana es un espíritu femenino que vive en fuentes y ríos?,,Xana,Which mythological creature of Asturias is a female water spirit?,,,,
 "Según la leyenda catalana, ¿qué criatura mató Sant Jordi?",,El dragón,"In Catalan legend, which creature did Saint George slay?",The dragon,The víbria,The Cuca Fera,The Mulassa
 ¿Cuál es la capital de Portugal?,,Lisboa,What is the capital of Portugal?,Lisbon,Porto,Coimbra,Braga
-¿En qué continente está Egipto?,,África,On which continent is Egypt?,Africa,Asia,Europe,Oceania
 ¿Cuál es la capital de Italia?,,Roma,What is the capital of Italy?,Rome,Milan,Naples,Florence
 ¿Qué río atraviesa Londres?,,Támesis,Which river flows through London?,Thames,Seine,Danube,Rhine
 ¿En qué país está la Torre Eiffel?,,Francia,In which country is the Eiffel Tower?,France,Belgium,Italy,Switzerland
@@ -661,11 +645,9 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 "¿Qué juego de cartas vasco tiene lances como ""grande"", ""chica"", ""pares"" y ""juego""?",,Mus,"Which Basque card game has rounds called ""grande"", ""chica"", ""pares"" and ""juego""?",Mus,Tute,Chinchón,Brisca
 ¿Qué superheroína amazona usa un lazo de la verdad?,,Wonder Woman,Which Amazon superheroine uses a lasso of truth?,Wonder Woman,Catwoman,Batgirl,Supergirl
 ¿Cómo se llama el erizo azul de Sega?,,Sonic,What is the name of Sega's blue hedgehog?,Sonic,Tails,Knuckles,Shadow
-¿Qué videojuego consiste en gestionar la vida de personas virtuales?,,Los Sims,Which video game is about managing the lives of virtual people?,The Sims,SimCity,Animal Crossing,Second Life
 ¿Qué tebeo español nació en 1917 y dio nombre a las historietas en España?,,TBO,"Which Spanish comic magazine, founded in 1917, gave comics their Spanish name ""tebeos""?",TBO,Pulgarcito,DDT,Jaimito
 ¿Cuántos cuadrados tiene cada lado de un cubo de Rubik clásico?,,9,How many squares are there on each face of a classic Rubik's Cube?,9,4,16,6
 ¿Qué juego de mesa consiste en hundir la flota del rival?,,Hundir la flota,Which game is about sinking your opponent's fleet?,Battleship,Stratego,Risk,Mastermind
-¿Qué superhéroe de Marvel es el doctor Bruce Banner?,,Hulk,Which Marvel superhero is Dr Bruce Banner?,Hulk,Ant-Man,Doctor Strange,The Thing
 ¿Qué ajedrecista estadounidense ganó el título mundial a Borís Spaski en 1972?,,Bobby Fischer,Which American chess player took the world title from Boris Spassky in 1972?,Bobby Fischer,Garry Kasparov,Paul Morphy,Hikaru Nakamura
 ¿Qué superordenador de IBM derrotó a Kaspárov al ajedrez en 1997?,,Deep Blue,Which IBM supercomputer beat Kasparov at chess in 1997?,Deep Blue,Watson,AlphaZero,Big Blue
 ¿Qué programa de DeepMind venció al campeón de go Lee Sedol en 2016?,,AlphaGo,Which DeepMind program beat the go champion Lee Sedol in 2016?,AlphaGo,Deep Blue,Stockfish,Watson
@@ -768,7 +750,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 "¿Qué compositor alemán escribió los ""Conciertos de Brandeburgo""?",,Johann Sebastian Bach,"Which German composer wrote the ""Brandenburg Concertos""?",Johann Sebastian Bach,Georg Friedrich Händel,Ludwig van Beethoven,Johannes Brahms
 "¿Qué banda de rock británica grabó ""The Dark Side of the Moon""?",,Pink Floyd,"Which British rock band recorded ""The Dark Side of the Moon""?",Pink Floyd,Led Zeppelin,Genesis,Deep Purple
 "¿Qué compositor italiano escribió la ópera ""La Traviata""?",,Giuseppe Verdi,"Which Italian composer wrote the opera ""La Traviata""?",Giuseppe Verdi,Giacomo Puccini,Gioachino Rossini,Vincenzo Bellini
-¿Qué cantante de Jamaica popularizó el reggae en todo el mundo?,,Bob Marley,Which Jamaican singer popularised reggae worldwide?,Bob Marley,Peter Tosh,Jimmy Cliff,Desmond Dekker
 "¿Qué grupo sueco ganó Eurovisión en 1974 con ""Waterloo""?",,ABBA,"Which Swedish group won Eurovision in 1974 with ""Waterloo""?",ABBA,Roxette,Europe,Ace of Base
 ¿Qué compositor polaco es famoso por sus nocturnos y polonesas para piano?,,Frédéric Chopin,Which Polish composer is famous for his piano nocturnes and polonaises?,Frédéric Chopin,Franz Liszt,Robert Schumann,Ignacy Paderewski
 "¿Qué cantante grabó el disco ""Purple Rain""?",,Prince,"Which singer recorded the album ""Purple Rain""?",Prince,Michael Jackson,Stevie Wonder,Lionel Richie
@@ -808,7 +789,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 "¿Qué compositor escribió la ópera ""Madama Butterfly""?",,Giacomo Puccini,"Which composer wrote the opera ""Madama Butterfly""?",Giacomo Puccini,Giuseppe Verdi,Pietro Mascagni,Ruggero Leoncavallo
 ¿En qué ciudad se celebra cada año el Festival Internacional de Benicàssim?,,Benicàssim,In which town is the Benicàssim International Festival held every year?,Benicàssim,Benidorm,Castellón de la Plana,Valencia
 ¿Qué cantante portuguesa es la gran figura del fado?,,Amália Rodrigues,Which Portuguese singer is the great icon of fado?,Amália Rodrigues,Mariza,Dulce Pontes,Cesária Évora
-"¿Qué país ganó Eurovisión tres años seguidos, de 1992 a 1994?",,Irlanda,"Which country won Eurovision three years in a row, from 1992 to 1994?",Ireland,Sweden,United Kingdom,Norway
 "¿Qué compositor alemán es autor del ""Himno a la alegría"", himno de la Unión Europea?",,Ludwig van Beethoven,"Which German composer wrote the ""Ode to Joy"", the anthem of the European Union?",Ludwig van Beethoven,Johannes Brahms,Robert Schumann,Felix Mendelssohn
 ¿De qué país es típica la paella?,,España,Which country is paella typical of?,Spain,Italy,Portugal,Mexico
 ¿Qué ingrediente principal tiene la tortilla de patatas además del huevo?,,Patata,What is the main ingredient of a Spanish omelette besides egg?,Potato,Onion,Pepper,Chorizo
@@ -1071,7 +1051,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué dios griego es el dios del vino y la fiesta?,,Dioniso,Which Greek god is the god of wine and revelry?,Dionysus,Apollo,Hephaestus,Hermes
 ¿Qué criatura legendaria del lago Ness es famosa en Escocia?,,Nessie,Which legendary creature of Loch Ness is famous in Scotland?,Nessie,Kraken,Leviathan,Yeti
 "¿Qué ser legendario del Himalaya se conoce también como ""abominable hombre de las nieves""?",,Yeti,"Which legendary Himalayan being is also known as the ""abominable snowman""?",Yeti,Bigfoot,Wendigo,Sasquatch
-¿Qué caballo de madera usaron los griegos para entrar en una ciudad?,,Caballo de Troya,Which wooden horse did the Greeks use to enter a city?,Trojan Horse,Spartan Horse,Athenian Horse,Cretan Horse
 ¿Qué dios griego es el herrero de los dioses?,,Hefesto,Which Greek god is the blacksmith of the gods?,Hephaestus,Ares,Apollo,Hermes
 ¿Qué esposa de Zeus es la reina de los dioses olímpicos?,,Hera,Which wife of Zeus is queen of the Olympian gods?,Hera,Demeter,Leto,Metis
 ¿Qué diosa egipcia es esposa de Osiris y madre de Horus?,,Isis,Which Egyptian goddess is the wife of Osiris and mother of Horus?,Isis,Hathor,Bastet,Sekhmet
@@ -1092,7 +1071,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué diosa andina representa a la Madre Tierra?,,Pachamama,Which Andean goddess represents Mother Earth?,Pachamama,Mama Quilla,Mama Cocha,Inti
 ¿Qué barquero transportaba las almas a través del río Estigia?,,Caronte,Which ferryman carried souls across the river Styx?,Charon,Hermes,Thanatos,Hypnos
 ¿Qué criatura con cuerpo de león y cabeza humana planteaba enigmas en Tebas?,,Esfinge,Which creature with a lion's body and human head posed riddles at Thebes?,Sphinx,Chimera,Griffin,Manticore
-¿Qué gigantes precedieron a los dioses olímpicos según la mitología griega?,,Titanes,Which giants preceded the Olympian gods in Greek mythology?,Titans,Cyclopes,Hecatoncheires,Giants of Phlegra
 ¿Qué mago aconsejaba al rey Arturo?,,Merlín,Which wizard advised King Arthur?,Merlin,Gandalf,Morgan le Fay,Lancelot
 ¿Qué dios hindú tiene cabeza de elefante?,,Ganesha,Which Hindu god has an elephant's head?,Ganesha,Shiva,Vishnu,Brahma
 "¿Qué criatura de la mitología griega tenía cuerpo de león, cabeza de cabra y cola de serpiente?",,Quimera,"Which Greek mythological creature had a lion's body, a goat's head and a serpent's tail?",Chimera,Sphinx,Manticore,Griffin
@@ -1462,7 +1440,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué empresa fabrica las tarjetas gráficas GeForce?,,Nvidia,Which company makes GeForce graphics cards?,,,,
 ¿Qué red social se llamó Twitter hasta 2023?,,X,Which social network was called Twitter until 2023?,,,,
 ¿Qué ciudad organizó los Juegos Olímpicos de verano de 1996?,,Atlanta,Which city hosted the 1996 Summer Olympics?,Atlanta,Sydney,Athens,Barcelona
-¿Qué ciudad organizó los Juegos Olímpicos de verano de 2000?,,Sídney,Which city hosted the 2000 Summer Olympics?,Sydney,Athens,Atlanta,Beijing
 ¿Qué ciudad organizó los Juegos Olímpicos de verano de 2004?,,Atenas,Which city hosted the 2004 Summer Olympics?,Athens,Beijing,Sydney,Rome
 ¿Qué ciudad organizó los Juegos Olímpicos de verano de 2008?,,Pekín,Which city hosted the 2008 Summer Olympics?,Beijing,London,Athens,Tokyo
 ¿Qué ciudad organizó los Juegos Olímpicos de verano de 2012?,,Londres,Which city hosted the 2012 Summer Olympics?,London,Beijing,Madrid,Paris
@@ -1690,7 +1667,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 "¿En qué país están las cataratas de Iguazú, junto a Brasil?",,Argentina,"Which country is the Iguazu Falls, together with Brazil in?",Argentina,Paraguay,Uruguay,Bolivia
 ¿En qué país están los fiordos de Geiranger?,,Noruega,Which country is the Geiranger fjords in?,Norway,Sweden,Iceland,Finland
 "¿Qué reina inglesa, hija de Enrique VIII, reinó durante el siglo de oro isabelino?",,Isabel I,"Which English queen, daughter of Henry VIII, reigned during the Elizabethan golden age?",Elizabeth I,Victoria,"Mary, Queen of Scots",Anne Boleyn
-¿Qué monarca británico reinó durante casi todo el siglo XIX?,,Victoria,Which British monarch reigned for most of the 19th century?,Victoria,Elizabeth I,"Mary, Queen of Scots",Anne Boleyn
 "¿Qué reina de Francia, esposa de Luis XVI, nació en Austria?",,María Antonieta,"Which queen of France, wife of Louis XVI, was born in Austria?",Marie Antoinette,Joan of Arc,Catherine the Great,Elizabeth I
 ¿Qué zar fundó San Petersburgo en 1703?,,Pedro el Grande,Which tsar founded Saint Petersburg in 1703?,Peter the Great,Ivan the Terrible,Catherine the Great,Nicholas II
 ¿Quién fue el último zar de Rusia?,,Nicolás II,Who was the last tsar of Russia?,Nicholas II,Peter the Great,Ivan the Terrible,Catherine the Great
@@ -2535,7 +2511,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 "¿En qué ciudad escocesa se celebra el Fringe, el mayor festival de artes escénicas del mundo?",,Edimburgo,"In which Scottish city is the Fringe, the world's largest performing arts festival, held?",Edinburgh,Glasgow,Aberdeen,Dundee
 "¿Qué empresario circense estadounidense del siglo XIX inspiró la película ""El gran showman""?",,P. T. Barnum,"Which 19th-century American circus showman inspired the film ""The Greatest Showman""?",P. T. Barnum,Buffalo Bill,John Ringling,Harry Houdini
 ¿Cuántos Pokémon había en la primera generación de videojuegos de Pokémon?,,151,How many Pokémon were there in the first generation of Pokémon video games?,151,150,100,251
-¿Qué plataforma de retransmisión de videojuegos en directo compró Amazon en 2014?,,Twitch,Which live video game streaming platform did Amazon buy in 2014?,Twitch,Kick,Mixer,Discord
 "¿Qué streamer español organiza ""La Velada del Año"", con combates de boxeo entre creadores de contenido?",,Ibai Llanos,"Which Spanish streamer organises ""La Velada del Año"", a boxing event between content creators?",Ibai Llanos,AuronPlay,El Rubius,TheGrefg
 "¿Qué juego web de 2021, en el que hay que adivinar una palabra de cinco letras en seis intentos, compró The New York Times?",,Wordle,"Which 2021 web game, in which you guess a five-letter word in six tries, was bought by The New York Times?",Wordle,Heardle,Globle,Semantle
 "¿Cómo se llama el capitán, inseparable amigo de Tintín?",,Haddock,What is the name of the captain who is Tintin's inseparable friend?,Haddock,Nemo,Hook,Ahab
@@ -3120,3 +3095,38 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué ciudad catalana fue sede de los Juegos Olímpicos de 1992?,,Barcelona,Which Catalan city hosted the 1992 Olympic Games?,Barcelona,Tarragona,Girona,Lleida
 ¿Qué reina de Egipto fue la última de la dinastía ptolemaica?,,Cleopatra VII,Which queen of Egypt was the last of the Ptolemaic dynasty?,Cleopatra VII,Nefertiti,Hatshepsut,Arsinoe II
 "¿Qué país lanzó el primer ser humano al espacio, Yuri Gagarin, en 1961?",,La Unión Soviética,"Which country launched the first human into space, Yuri Gagarin, in 1961?",The Soviet Union,United States,China,United Kingdom
+¿A qué país pertenece el archipiélago de las islas Galápagos?,,Ecuador,Which country do the Galápagos Islands belong to?,Ecuador,Peru,Chile,Colombia
+¿Cuál es el único país del mundo que ocupa por sí solo un continente entero?,,Australia,Which is the only country in the world that occupies an entire continent by itself?,Australia,Iceland,New Zealand,Madagascar
+¿Cuál es la capital de Burkina Faso?,,Uagadugú,What is the capital of Burkina Faso?,Ouagadougou,Bamako,Niamey,N'Djamena
+¿Cuál es el desierto más grande del mundo si se cuentan los desiertos polares?,,El desierto Antártico,What is the largest desert in the world if polar deserts are counted?,The Antarctic Desert,The Sahara,The Gobi,The Arabian Desert
+¿Qué imperio tenía su capital en Tenochtitlan?,,El imperio azteca,Which empire had its capital at Tenochtitlan?,The Aztec Empire,The Inca Empire,The Mayan Empire,The Olmec Empire
+¿Qué emperador chino ordenó construir el ejército de terracota?,,Qin Shi Huang,Which Chinese emperor ordered the construction of the Terracotta Army?,Qin Shi Huang,Kublai Khan,Emperor Wu of Han,Kangxi
+"¿Qué emperador romano estableció la tetrarquía, dividiendo el gobierno del Imperio entre cuatro gobernantes?",,Diocleciano,"Which Roman emperor established the tetrarchy, dividing rule of the Empire among four rulers?",Diocletian,Constantine,Hadrian,Trajan
+¿Qué vitamina sintetiza el cuerpo con la exposición al sol?,,La vitamina D,Which vitamin does the body produce through exposure to sunlight?,Vitamin D,Vitamin C,Vitamin A,Vitamin K
+¿Qué órgano del cuerpo humano produce la insulina?,,El páncreas,Which organ of the human body produces insulin?,The pancreas,The liver,The kidney,The spleen
+¿Qué principio de la física enuncia la tercera ley de Newton?,,Acción y reacción,Which principle of physics does Newton's third law state?,Action and reaction,Inertia,Force equals mass times acceleration,Universal gravitation
+"¿Quién es el autor de ""Rimas y leyendas""?",,Gustavo Adolfo Bécquer,"Who is the author of ""Rimas y leyendas"" (Rhymes and Legends)?",Gustavo Adolfo Bécquer,Rosalía de Castro,José de Espronceda,Federico García Lorca
+"¿Quién escribió la novela ""Mi nombre es Rojo""?",,Orhan Pamuk,"Who wrote the novel ""My Name Is Red""?",Orhan Pamuk,Naguib Mahfouz,Salman Rushdie,Elif Shafak
+"¿En qué deporte se usa la figura del ""caddie""?",,Golf,"In which sport is there a person known as a ""caddie""?",Golf,Tennis,Baseball,Skiing
+¿Qué selección ha ganado más Eurocopas de fútbol masculino?,,España,Which national team has won the most men's European Championships in football?,Spain,Germany,France,Italy
+"¿Qué selección ganó el Mundial de fútbol de 2026, tras vencer a Argentina en la final?",,España,"Which national team won the 2026 football World Cup, beating Argentina in the final?",Spain,France,Brazil,Germany
+"¿Cómo se llama el reino donde transcurren los juegos de la saga ""The Legend of Zelda""?",,Hyrule,"What is the name of the kingdom where the ""The Legend of Zelda"" games take place?",Hyrule,Mordor,Narnia,Eorzea
+¿Cómo se llama el parque temático que Disney inauguró en Florida en 1971?,,Magic Kingdom,What is the name of the theme park Disney opened in Florida in 1971?,Magic Kingdom,Epcot,Animal Kingdom,Hollywood Studios
+¿En qué saga cinematográfica aparece el planeta desértico Tatooine?,,Star Wars,In which film saga does the desert planet Tatooine appear?,Star Wars,Star Trek,Dune,Avatar
+¿Qué miniserie de HBO de 2019 narra el desastre nuclear de 1986 en Ucrania?,,Chernóbil,Which 2019 HBO miniseries recounts the 1986 nuclear disaster in Ukraine?,Chernobyl,The Last of Us,Black Mirror,Fargo
+"¿Qué cantante estadounidense es apodada ""la Reina del Soul""?",,Aretha Franklin,"Which American singer is nicknamed ""the Queen of Soul""?",Aretha Franklin,Diana Ross,Whitney Houston,Tina Turner
+¿Cómo se llama la voz masculina más grave en el canto?,,Bajo,What is the lowest male singing voice called?,Bass,Tenor,Baritone,Countertenor
+¿Qué ingrediente lácteo es la base de la salsa tzatziki?,,Yogur,Which dairy ingredient is the base of tzatziki sauce?,Yogurt,Cream,Feta cheese,Butter
+¿De qué leche se elabora el queso Roquefort?,,De oveja,What kind of milk is Roquefort cheese made from?,Sheep's milk,Cow's milk,Goat's milk,Buffalo milk
+"¿Qué ciudad italiana es famosa por el plato ""ossobuco""?",,Milán,"Which Italian city is famous for the dish ""ossobuco""?",Milan,Rome,Naples,Florence
+¿Qué sistema operativo utilizan los iPhone?,,iOS,Which operating system do iPhones use?,iOS,Android,Windows Phone,Symbian
+¿Qué empresa estadounidense fabrica los teléfonos Pixel?,,Google,Which American company makes the Pixel phones?,Google,Samsung,Huawei,Motorola
+¿Cuál es el tiburón más grande del mundo?,,El tiburón ballena,What is the largest shark in the world?,The whale shark,The great white shark,The hammerhead shark,The tiger shark
+¿Qué insecto comunica la ubicación del néctar mediante una danza?,,La abeja,Which insect communicates the location of nectar through a dance?,The bee,The ant,The butterfly,The wasp
+¿Cuál es el animal más grande que ha existido jamás?,,La ballena azul,What is the largest animal that has ever existed?,The blue whale,The megalodon,Diplodocus,The African elephant
+"¿Qué significa ""schön"" en alemán?",,Bonito,"What does ""schön"" mean in German?",Beautiful,Fast,Small,Cold
+"¿Qué significa ""namaste"" en hindi?",,"Saludo de respeto, como ""te saludo""","What does ""namaste"" mean in Hindi?","A respectful greeting, like ""I greet you""",Thank you,Sorry,See you tomorrow
+"¿Qué significa ""tak"" en danés?",,Gracias,"What does ""tak"" mean in Danish?",Thank you,Yes,Hello,Goodbye
+¿Qué titán robó el fuego a los dioses para dárselo a los humanos?,,Prometeo,Which Titan stole fire from the gods to give it to humans?,Prometheus,Atlas,Epimetheus,Cronus
+¿Quién era el rey de los dioses en la mitología romana?,,Júpiter,Who was the king of the gods in Roman mythology?,Jupiter,Mars,Neptune,Saturn
+¿Qué gigantesco monstruo marino de la leyenda escandinava arrastraba barcos al fondo del mar?,,El Kraken,Which giant sea monster of Scandinavian legend dragged ships to the bottom of the sea?,The Kraken,Leviathan,Scylla,Charybdis

@@ -1,5 +1,4 @@
 pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorrecta3
-¿Cuál es el río más largo de Europa?,,Volga,Quin és el riu més llarg d'Europa?,Volga,Danubi,Rin,Dnièper
 ¿Cuál es la capital de Australia?,,Canberra,Quina és la capital d'Austràlia?,Canberra,Sydney,Melbourne,Perth
 ¿Cuál es el país más grande del mundo por superficie?,,Rusia,Quin és el país més gran del món per superfície?,Rússia,Canadà,Xina,Estats Units
 ¿En qué continente está el desierto de Atacama?,,América del Sur,A quin continent és el desert d'Atacama?,Amèrica del Sud,Àfrica,Àsia,Oceania
@@ -17,9 +16,7 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué río atraviesa Bagdad?,,Tigris,Quin riu travessa Bagdad?,Tigris,Eufrates,Jordà,Nil
 ¿Cuál es el país más pequeño del mundo?,,Ciudad del Vaticano,Quin és el país més petit del món?,Ciutat del Vaticà,Mònaco,San Marino,Liechtenstein
 ¿Cuál es la capital de Turquía?,,Ankara,Quina és la capital de Turquia?,Ankara,Istanbul,Esmirna,Antalya
-¿Qué cordillera separa Europa de Asia en Rusia?,,Urales,Quina serralada separa Europa d'Àsia a Rússia?,Urals,Caucas,Carpats,Altai
 ¿Cuál es la isla más grande del mundo?,,Groenlandia,Quina és l'illa més gran del món?,Groenlàndia,Nova Guinea,Borneo,Madagascar
-¿Qué país tiene forma de bota?,,Italia,Quin país té forma de bota?,Itàlia,Grècia,Portugal,Croàcia
 ¿Cuál es la capital de Kazajistán desde 1997?,,Astaná,Quina és la capital del Kazakhstan des del 1997?,Astanà,Almati,Taixkent,Bixkek
 ¿Qué mar baña la costa de Barcelona?,,Mediterráneo,Quin mar banya la costa de Barcelona?,Mediterrani,Cantàbric,Adriàtic,Tirrè
 ¿Cuál es el país con más habitantes del mundo desde 2023?,,India,Quin és el país amb més habitants del món des del 2023?,Índia,Xina,Estats Units,Indonèsia
@@ -43,7 +40,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué dinastía china construyó la mayor parte de la Gran Muralla que se conserva hoy?,,Ming,Quina dinastia xinesa va construir la major part de la Gran Muralla que es conserva avui?,,,,
 ¿Qué tratado de 1494 repartió el Nuevo Mundo entre Castilla y Portugal?,,Tratado de Tordesillas,Quin tractat del 1494 va repartir el Nou Món entre Castella i Portugal?,Tractat de Tordesillas,Tractat d'Utrecht,Pau de Westfàlia,Tractat d'Alcáçovas
 ¿Quién pintó la Capilla Sixtina por encargo del papa Julio II?,,Miguel Ángel,Qui va pintar la Capella Sixtina per encàrrec del papa Juli II?,Miquel Àngel,Rafael,Leonardo da Vinci,Botticelli
-¿En qué año se disolvió la Unión Soviética?,,1991,En quin any es va dissoldre la Unió Soviètica?,,,,
 ¿Qué rey de Aragón conquistó Mallorca en 1229?,,Jaime I,Quin rei d'Aragó va conquerir Mallorca el 1229?,Jaume I,Pere III,Alfons V,Ferran II
 ¿Qué ciudad romana quedó sepultada por el Vesubio en el año 79?,,Pompeya,Quina ciutat romana va quedar sepultada pel Vesuvi l'any 79?,Pompeia,Òstia,Paestum,Cumes
 ¿Qué presidente de EE. UU. abolió la esclavitud con la Proclamación de Emancipación?,,Abraham Lincoln,Quin president dels EUA va signar la Proclamació d'Emancipació?,,,,
@@ -57,11 +53,9 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué orgánulo de la célula produce la mayor parte de su energía?,,Mitocondria,Quin orgànul de la cèl·lula produeix la major part de la seva energia?,Mitocondri,Ribosoma,Nucli,Aparell de Golgi
 ¿Quién propuso la teoría de la evolución por selección natural?,,Charles Darwin,Qui va proposar la teoria de l'evolució per selecció natural?,,,,
 ¿Cuál es el planeta más grande del sistema solar?,,Júpiter,Quin és el planeta més gran del sistema solar?,Júpiter,Saturn,Neptú,Urà
-¿A cuántos grados Celsius hierve el agua a nivel del mar?,,100,A quants graus Celsius bull l'aigua al nivell del mar?,,,,
 "¿Qué científica ganó dos premios Nobel, en Física y en Química?",,Marie Curie,"Quina científica va guanyar dos premis Nobel, de Física i de Química?",,,,
 ¿Cuál es el elemento químico más abundante del universo?,,Hidrógeno,Quin és l'element químic més abundant de l'univers?,Hidrogen,Heli,Oxigen,Carboni
 ¿Qué parte del ojo controla la cantidad de luz que entra?,,Iris,Quina part de l'ull controla la quantitat de llum que hi entra?,Iris,Retina,Còrnia,Cristal·lí
-¿Cuál es el número atómico del carbono?,,6,Quin és el nombre atòmic del carboni?,,,,
 ¿Qué unidad mide la resistencia eléctrica?,,Ohmio,Quina unitat mesura la resistència elèctrica?,Ohm,Volt,Ampere,Watt
 ¿Qué científico descubrió la penicilina en 1928?,,Alexander Fleming,Quin científic va descobrir la penicil·lina el 1928?,,,,
 ¿Cuál es el hueso más largo del cuerpo humano?,,Fémur,Quin és l'os més llarg del cos humà?,Fèmur,Tíbia,Húmer,Peroné
@@ -181,7 +175,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿En qué país nació el tango?,,Argentina,A quin país va néixer el tango?,Argentina,Espanya,Cuba,Brasil
 "¿Qué cantante de Puerto Rico popularizó ""Despacito"" junto a Daddy Yankee?",,Luis Fonsi,"Quin cantant porto-riqueny va popularitzar ""Despacito"" amb Daddy Yankee?",,,,
 "¿Qué compositor austriaco escribió ""La flauta mágica""?",,Wolfgang Amadeus Mozart,"Quin compositor austríac va escriure ""La flauta màgica""?",,,,
-"¿Qué tenor catalán formó parte de ""Los tres tenores"" junto a Pavarotti y Plácido Domingo?",,Josep Carreras,"Quin tenor català va formar part de ""Els tres tenors"" amb Pavarotti i Plácido Domingo?",,,,
 "¿Qué festival de canción internacional ganó España en 1968 con ""La, la, la""?",,Eurovisión,"Quin festival internacional de la cançó va guanyar Espanya el 1968 amb ""La, la, la""?",Eurovisió,Sanremo,OTI,Viña del Mar
 "¿Qué cantante británica grabó el disco ""21"" (2011)?",,Adele,"Quina cantant britànica va gravar el disc ""21"" (2011)?",,,,
 ¿Qué instrumento de viento es típico de Escocia?,,Gaita,Quin instrument de vent és típic d'Escòcia?,Gaita,Oboè,Clarinet,Fagot
@@ -233,7 +226,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué tecnología inalámbrica de corto alcance lleva el nombre de un rey vikingo?,,Bluetooth,Quina tecnologia sense fils de curt abast porta el nom d'un rei víking?,,,,
 ¿Qué unidad equivale a 1.024 megabytes?,,Gigabyte,Quina unitat equival a 1.024 megabytes?,,,,
 ¿Qué inventor alemán creó la imprenta de tipos móviles hacia 1450?,,Johannes Gutenberg,Quin inventor alemany va crear la impremta de tipus mòbils cap al 1450?,Johannes Gutenberg,Martí Luter,Johannes Kepler,Gottfried Leibniz
-"¿Qué empresa fabricó el primer microprocesador comercial, el 4004?",,Intel,"Quina empresa va fabricar el primer microprocessador comercial, el 4004?",,,,
 ¿Qué inventor español diseñó el autogiro?,,Juan de la Cierva,Quin inventor espanyol va dissenyar l'autogir?,,,,
 "¿Qué inventor catalán creó uno de los primeros submarinos, el Ictíneo?",,Narcís Monturiol,"Quin inventor català va crear un dels primers submarins, l'Ictíneo?",,,,
 "¿Qué significan las siglas ""IA""?",,Inteligencia artificial,"Què signifiquen les sigles ""IA""?",Intel·ligència artificial,Internet avançat,Interfície automàtica,Informació analògica
@@ -244,15 +236,12 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Cuál es el mamífero más grande del planeta?,,Ballena azul,Quin és el mamífer més gran del planeta?,Balena blava,Elefant africà,Catxalot,Orca
 ¿Cuántas patas tiene una araña?,,8,Quantes potes té una aranya?,,,,
 ¿Qué árbol produce bellotas?,,Encina,Quin arbre produeix glans?,Alzina,Pi,Om,Castanyer
-¿Qué ave no puede volar y es la más grande del mundo?,,Avestruz,Quin ocell no pot volar i és el més gran del món?,Estruç,Emú,Casuari,Nyandú
 ¿Cómo se llama el proceso por el que las plantas transforman la luz en energía?,,Fotosíntesis,Com s'anomena el procés pel qual les plantes transformen la llum en energia?,Fotosíntesi,Respiració,Transpiració,Germinació
 ¿Qué animal es el símbolo del WWF?,,Panda gigante,Quin animal és el símbol del WWF?,Panda gegant,Tigre,Coala,Elefant
 ¿Cuántos corazones tiene un pulpo?,,3,Quants cors té un pop?,,,,
 ¿Qué animal es un marsupial?,,Canguro,Quin animal és un marsupial?,Cangur,Castor,Os rentador,Armadillo
 ¿Cuál es el árbol más alto del mundo?,,Secuoya roja,Quin és l'arbre més alt del món?,Sequoia vermella,Eucaliptus,Baobab,Avet de Douglas
 ¿Qué insecto produce la miel?,,Abeja,Quin insecte produeix la mel?,Abella,Vespa,Borinot,Mosca
-¿En qué continente viven los pingüinos emperador?,,Antártida,A quin continent viuen els pingüins emperador?,Antàrtida,Àrtic,Oceania,Amèrica del Sud
-¿Qué felino es el más grande del mundo?,,Tigre,Quin és el fèlid més gran del món?,Tigre,Lleó,Jaguar,Lleopard
 ¿Cómo se llama la cría de la vaca?,,Ternero,Com es diu la cria de la vaca?,Vedell,Poltre,Xai,Cabrit
 ¿Qué animal puede cambiar de color para camuflarse y mueve los ojos por separado?,,Camaleón,Quin animal pot canviar de color per camuflar-se i mou els ulls per separat?,Camaleó,Iguana,Dragó,Salamandra
 ¿Cuál es el único mamífero capaz de volar?,,Murciélago,Quin és l'únic mamífer capaç de volar?,Ratpenat,Esquirol volador,Colugo,Petaure
@@ -267,7 +256,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué idioma tiene más hablantes nativos en el mundo?,,Chino mandarín,Quina llengua té més parlants nadius del món?,Xinès mandarí,Anglès,Castellà,Hindi
 "¿Cómo se dice ""gracias"" en japonés?",,Arigatō,"Com es diu ""gràcies"" en japonès?",,,,
 "¿Qué significa ""Danke"" en alemán?",,Gracias,"Què vol dir ""Danke"" en alemany?",Gràcies,Hola,Adéu,Si us plau
-¿Cuántas letras tiene el alfabeto español?,,27,Quantes lletres té l'alfabet castellà?,,,,
 ¿Qué lengua se habla en Andorra como oficial?,,Catalán,Quina llengua és oficial a Andorra?,Català,Francès,Castellà,Occità
 "¿En qué país es oficial el neerlandés además de los Países Bajos, en Europa?",,Bélgica,"A quin país d'Europa és oficial el neerlandès, a més dels Països Baixos?",Bèlgica,Luxemburg,Suïssa,Dinamarca
 ¿Qué alfabeto usa el idioma ruso?,,Cirílico,Quin alfabet fa servir el rus?,Ciríl·lic,Llatí,Grec,Glagolític
@@ -296,7 +284,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué titán fue castigado a sostener el cielo sobre sus hombros?,,Atlas,Quin tità va ser castigat a sostenir el cel sobre les espatlles?,Atles,Prometeu,Cronos,Hiperió
 ¿Qué caballo alado nació de la sangre de Medusa?,,Pegaso,Quin cavall alat va néixer de la sang de Medusa?,Pegàs,Sleipnir,Bucèfal,Arió
 ¿Cómo se llama el salón de los guerreros muertos en la mitología nórdica?,,Valhalla,Com es diu la sala dels guerrers morts a la mitologia nòrdica?,,,,
-¿Qué diosa griega de la sabiduría nació de la cabeza de Zeus?,,Atenea,Quina deessa grega de la saviesa va néixer del cap de Zeus?,Atena,Afrodita,Hera,Àrtemis
 ¿Qué monstruo vivía en el laberinto de Creta?,,Minotauro,Quin monstre vivia al laberint de Creta?,Minotaure,Cíclop,Cèrber,Grifó
 "¿Cuántas cabezas tiene Cerbero, el perro guardián del inframundo?",,3,"Quants caps té Cèrber, el gos guardià de l'inframón?",,,,
 ¿Qué dios nórdico es el padre de todos y sacrificó un ojo por la sabiduría?,,Odín,Quin déu nòrdic és el pare de tots i va sacrificar un ull per la saviesa?,Odin,Thor,Tyr,Baldr
@@ -306,13 +293,10 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué dios azteca tenía forma de serpiente emplumada?,,Quetzalcóatl,Quin déu asteca tenia forma de serp emplomallada?,,,,
 ¿Qué ninfa fue condenada a repetir solo las últimas palabras de los demás?,,Eco,Quina nimfa va ser condemnada a repetir només les últimes paraules dels altres?,Eco,Dafne,Calipso,Aretusa
 ¿Qué joven se enamoró de su propio reflejo en el agua?,,Narciso,Quin jove es va enamorar del seu propi reflex a l'aigua?,Narcís,Adonis,Ganimedes,Jacint
-¿Qué dios egipcio del sol suele representarse con cabeza de halcón?,,Ra,Quin déu egipci del sol sol representar-se amb cap de falcó?,,,,
 ¿Cómo se llama el árbol que une los nueve mundos de la mitología nórdica?,,Yggdrasil,Com es diu l'arbre que uneix els nou mons de la mitologia nòrdica?,,,,
 ¿Qué guerra mítica empezó por el rapto de Helena?,,Guerra de Troya,Quina guerra mítica va començar pel rapte d'Helena?,Guerra de Troia,Guerra dels Titans,Guerra del Peloponès,Guerres Mèdiques
-¿Qué criatura de la mitología asturiana es un espíritu femenino que vive en fuentes y ríos?,,Xana,Quina criatura mitològica asturiana és un esperit femení de les aigües?,,,,
 "Según la leyenda catalana, ¿qué criatura mató Sant Jordi?",,El dragón,"A la llegenda catalana, quina criatura va matar Sant Jordi?",El drac,La víbria,La Cuca Fera,La Mulassa
 ¿Cuál es la capital de Portugal?,,Lisboa,Quina és la capital de Portugal?,Lisboa,Porto,Coïmbra,Braga
-¿En qué continente está Egipto?,,África,En quin continent és Egipte?,Àfrica,Asia,Europa,Oceania
 ¿Cuál es la capital de Italia?,,Roma,Quina és la capital d'Itàlia?,Roma,Milà,Nàpols,Florència
 ¿Qué río atraviesa Londres?,,Támesis,Quin riu travessa Londres?,Tàmesi,Sena,Danubi,Rin
 ¿En qué país está la Torre Eiffel?,,Francia,En quin país és la Torre Eiffel?,França,Bèlgica,Itàlia,Suïssa
@@ -661,11 +645,9 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 "¿Qué juego de cartas vasco tiene lances como ""grande"", ""chica"", ""pares"" y ""juego""?",,Mus,"Quin joc de cartes basc té jugades com ""grande"", ""chica"", ""pares"" i ""juego""?",Mus,Tute,Chinchón,Brisca
 ¿Qué superheroína amazona usa un lazo de la verdad?,,Wonder Woman,Quina superheroïna amazona fa servir un llaç de la veritat?,Wonder Woman,Catwoman,Batgirl,Supergirl
 ¿Cómo se llama el erizo azul de Sega?,,Sonic,Com es diu l'eriçó blau de Sega?,Sonic,Tails,Knuckles,Shadow
-¿Qué videojuego consiste en gestionar la vida de personas virtuales?,,Los Sims,Quin videojoc consisteix a gestionar la vida de persones virtuals?,Els Sims,SimCity,Animal Crossing,Second Life
 ¿Qué tebeo español nació en 1917 y dio nombre a las historietas en España?,,TBO,"Quina revista de còmic espanyola va néixer el 1917 i va donar nom a les historietes (""tebeos"")?",TBO,Pulgarcito,DDT,Jaimito
 ¿Cuántos cuadrados tiene cada lado de un cubo de Rubik clásico?,,9,Quants quadrats té cada cara d'un cub de Rubik clàssic?,9,4,16,6
 ¿Qué juego de mesa consiste en hundir la flota del rival?,,Hundir la flota,Quin joc consisteix a enfonsar la flota del rival?,Enfonsar la flota,Stratego,Risk,Mastermind
-¿Qué superhéroe de Marvel es el doctor Bruce Banner?,,Hulk,Quin superheroi de Marvel és el doctor Bruce Banner?,Hulk,Ant-Man,Doctor Strange,La Cosa
 ¿Qué ajedrecista estadounidense ganó el título mundial a Borís Spaski en 1972?,,Bobby Fischer,Quin escaquista nord-americà va guanyar el títol mundial a Borís Spasski el 1972?,Bobby Fischer,Garri Kaspàrov,Paul Morphy,Hikaru Nakamura
 ¿Qué superordenador de IBM derrotó a Kaspárov al ajedrez en 1997?,,Deep Blue,Quin superordinador d'IBM va derrotar Kaspàrov als escacs el 1997?,Deep Blue,Watson,AlphaZero,Big Blue
 ¿Qué programa de DeepMind venció al campeón de go Lee Sedol en 2016?,,AlphaGo,Quin programa de DeepMind va vèncer el campió de go Lee Sedol el 2016?,AlphaGo,Deep Blue,Stockfish,Watson
@@ -768,7 +750,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 "¿Qué compositor alemán escribió los ""Conciertos de Brandeburgo""?",,Johann Sebastian Bach,"Quin compositor alemany va escriure els ""Concerts de Brandenburg""?",Johann Sebastian Bach,Georg Friedrich Händel,Ludwig van Beethoven,Johannes Brahms
 "¿Qué banda de rock británica grabó ""The Dark Side of the Moon""?",,Pink Floyd,"Quina banda de rock britànica va gravar ""The Dark Side of the Moon""?",Pink Floyd,Led Zeppelin,Genesis,Deep Purple
 "¿Qué compositor italiano escribió la ópera ""La Traviata""?",,Giuseppe Verdi,"Quin compositor italià va escriure l'òpera ""La Traviata""?",Giuseppe Verdi,Giacomo Puccini,Gioachino Rossini,Vincenzo Bellini
-¿Qué cantante de Jamaica popularizó el reggae en todo el mundo?,,Bob Marley,Quin cantant de Jamaica va popularitzar el reggae a tot el món?,Bob Marley,Peter Tosh,Jimmy Cliff,Desmond Dekker
 "¿Qué grupo sueco ganó Eurovisión en 1974 con ""Waterloo""?",,ABBA,"Quin grup suec va guanyar Eurovisió el 1974 amb ""Waterloo""?",ABBA,Roxette,Europe,Ace of Base
 ¿Qué compositor polaco es famoso por sus nocturnos y polonesas para piano?,,Frédéric Chopin,Quin compositor polonès és famós pels nocturns i les poloneses per a piano?,Frédéric Chopin,Franz Liszt,Robert Schumann,Ignacy Paderewski
 "¿Qué cantante grabó el disco ""Purple Rain""?",,Prince,"Quin cantant va gravar el disc ""Purple Rain""?",Prince,Michael Jackson,Stevie Wonder,Lionel Richie
@@ -808,7 +789,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 "¿Qué compositor escribió la ópera ""Madama Butterfly""?",,Giacomo Puccini,"Quin compositor va escriure l'òpera ""Madama Butterfly""?",Giacomo Puccini,Giuseppe Verdi,Pietro Mascagni,Ruggero Leoncavallo
 ¿En qué ciudad se celebra cada año el Festival Internacional de Benicàssim?,,Benicàssim,A quina ciutat se celebra cada any el Festival Internacional de Benicàssim?,Benicàssim,Benidorm,Castelló de la Plana,València
 ¿Qué cantante portuguesa es la gran figura del fado?,,Amália Rodrigues,Quina cantant portuguesa és la gran figura del fado?,Amália Rodrigues,Mariza,Dulce Pontes,Cesária Évora
-"¿Qué país ganó Eurovisión tres años seguidos, de 1992 a 1994?",,Irlanda,"Quin país va guanyar Eurovisió tres anys seguits, del 1992 al 1994?",Irlanda,Suècia,Regne Unit,Noruega
 "¿Qué compositor alemán es autor del ""Himno a la alegría"", himno de la Unión Europea?",,Ludwig van Beethoven,"Quin compositor alemany és l'autor de l'""Himne a l'alegria"", himne de la Unió Europea?",Ludwig van Beethoven,Johannes Brahms,Robert Schumann,Felix Mendelssohn
 ¿De qué país es típica la paella?,,España,De quin país és típica la paella?,Espanya,Itàlia,Portugal,Mèxic
 ¿Qué ingrediente principal tiene la tortilla de patatas además del huevo?,,Patata,Quin ingredient principal té la truita de patates a més de l'ou?,Patata,Ceba,Pebrot,Xoriço
@@ -1071,7 +1051,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué dios griego es el dios del vino y la fiesta?,,Dioniso,Quin déu grec és el déu del vi i la festa?,Dionís,Apol·lo,Hefest,Hermes
 ¿Qué criatura legendaria del lago Ness es famosa en Escocia?,,Nessie,Quina criatura llegendària del llac Ness és famosa a Escòcia?,Nessie,Kraken,Leviatan,Ieti
 "¿Qué ser legendario del Himalaya se conoce también como ""abominable hombre de las nieves""?",,Yeti,"Quin ésser llegendari de l'Himàlaia es coneix també com ""abominable home de les neus""?",Ieti,Bigfoot,Wendigo,Sasquatch
-¿Qué caballo de madera usaron los griegos para entrar en una ciudad?,,Caballo de Troya,Quin cavall de fusta van fer servir els grecs per entrar en una ciutat?,Cavall de Troia,Cavall d'Esparta,Cavall d'Atenes,Cavall de Creta
 ¿Qué dios griego es el herrero de los dioses?,,Hefesto,Quin déu grec és el ferrer dels déus?,Hefest,Ares,Apol·lo,Hermes
 ¿Qué esposa de Zeus es la reina de los dioses olímpicos?,,Hera,Quina esposa de Zeus és la reina dels déus olímpics?,Hera,Demèter,Leto,Metis
 ¿Qué diosa egipcia es esposa de Osiris y madre de Horus?,,Isis,Quina deessa egípcia és esposa d'Osiris i mare d'Horus?,Isis,Hathor,Bastet,Sekhmet
@@ -1092,7 +1071,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué diosa andina representa a la Madre Tierra?,,Pachamama,Quina deessa andina representa la Mare Terra?,Pachamama,Mama Quilla,Mama Cocha,Inti
 ¿Qué barquero transportaba las almas a través del río Estigia?,,Caronte,Quin barquer transportava les ànimes a través del riu Estix?,Caront,Hermes,Tànatos,Hipnos
 ¿Qué criatura con cuerpo de león y cabeza humana planteaba enigmas en Tebas?,,Esfinge,Quina criatura amb cos de lleó i cap humà plantejava enigmes a Tebes?,Esfinx,Quimera,Griu,Mantícora
-¿Qué gigantes precedieron a los dioses olímpicos según la mitología griega?,,Titanes,Quins gegants van precedir els déus olímpics segons la mitologia grega?,Titans,Ciclops,Hecatonquirs,Gegants de Flegra
 ¿Qué mago aconsejaba al rey Arturo?,,Merlín,Quin mag aconsellava el rei Artús?,Merlí,Gandalf,Morgana,Lancelot
 ¿Qué dios hindú tiene cabeza de elefante?,,Ganesha,Quin déu hindú té cap d'elefant?,Ganesha,Xiva,Vixnu,Brahma
 "¿Qué criatura de la mitología griega tenía cuerpo de león, cabeza de cabra y cola de serpiente?",,Quimera,"Quina criatura de la mitologia grega tenia cos de lleó, cap de cabra i cua de serp?",Quimera,Esfinx,Mantícora,Griu
@@ -1462,7 +1440,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué empresa fabrica las tarjetas gráficas GeForce?,,Nvidia,Quina empresa fabrica les targetes gràfiques GeForce?,,,,
 ¿Qué red social se llamó Twitter hasta 2023?,,X,Quina xarxa social es deia Twitter fins al 2023?,,,,
 ¿Qué ciudad organizó los Juegos Olímpicos de verano de 1996?,,Atlanta,Quina ciutat va organitzar els Jocs Olímpics d'estiu del 1996?,Atlanta,Sydney,Atenes,Barcelona
-¿Qué ciudad organizó los Juegos Olímpicos de verano de 2000?,,Sídney,Quina ciutat va organitzar els Jocs Olímpics d'estiu del 2000?,Sydney,Atenes,Atlanta,Pequín
 ¿Qué ciudad organizó los Juegos Olímpicos de verano de 2004?,,Atenas,Quina ciutat va organitzar els Jocs Olímpics d'estiu del 2004?,Atenes,Pequín,Sydney,Roma
 ¿Qué ciudad organizó los Juegos Olímpicos de verano de 2008?,,Pekín,Quina ciutat va organitzar els Jocs Olímpics d'estiu del 2008?,Pequín,Londres,Atenes,Tòquio
 ¿Qué ciudad organizó los Juegos Olímpicos de verano de 2012?,,Londres,Quina ciutat va organitzar els Jocs Olímpics d'estiu del 2012?,Londres,Pequín,Madrid,París
@@ -1690,7 +1667,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 "¿En qué país están las cataratas de Iguazú, junto a Brasil?",,Argentina,"A quin país hi ha les cascades d'Iguaçú, juntament amb el Brasil?",Argentina,Paraguai,Uruguai,Bolivia
 ¿En qué país están los fiordos de Geiranger?,,Noruega,A quin país hi ha els fiords de Geiranger?,Noruega,Suècia,Islàndia,Finlàndia
 "¿Qué reina inglesa, hija de Enrique VIII, reinó durante el siglo de oro isabelino?",,Isabel I,"Quina reina anglesa, filla d'Enric VIII, va regnar durant l'època isabelina?",Elisabet I,Victòria,Maria Estuard,Anna Bolena
-¿Qué monarca británico reinó durante casi todo el siglo XIX?,,Victoria,Quin monarca britànic va regnar durant gairebé tot el segle XIX?,Victòria,Elisabet I,Maria Estuard,Anna Bolena
 "¿Qué reina de Francia, esposa de Luis XVI, nació en Austria?",,María Antonieta,"Quina reina de França, esposa de Lluís XVI, va néixer a Àustria?",Maria Antonieta,Joana d'Arc,Caterina la Gran,Elisabet I
 ¿Qué zar fundó San Petersburgo en 1703?,,Pedro el Grande,Quin tsar va fundar Sant Petersburg el 1703?,Pere el Gran,Ivan el Terrible,Caterina la Gran,Nicolau II
 ¿Quién fue el último zar de Rusia?,,Nicolás II,Qui va ser l'últim tsar de Rússia?,Nicolau II,Pere el Gran,Ivan el Terrible,Caterina la Gran
@@ -2535,7 +2511,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 "¿En qué ciudad escocesa se celebra el Fringe, el mayor festival de artes escénicas del mundo?",,Edimburgo,"En quina ciutat escocesa se celebra el Fringe, el festival d'arts escèniques més gran del món?",Edimburg,Glasgow,Aberdeen,Dundee
 "¿Qué empresario circense estadounidense del siglo XIX inspiró la película ""El gran showman""?",,P. T. Barnum,"Quin empresari de circ nord-americà del segle XIX va inspirar la pel·lícula ""El gran showman""?",P. T. Barnum,Buffalo Bill,John Ringling,Harry Houdini
 ¿Cuántos Pokémon había en la primera generación de videojuegos de Pokémon?,,151,Quants Pokémon hi havia a la primera generació de videojocs de Pokémon?,151,150,100,251
-¿Qué plataforma de retransmisión de videojuegos en directo compró Amazon en 2014?,,Twitch,Quina plataforma de retransmissió de videojocs en directe va comprar Amazon el 2014?,Twitch,Kick,Mixer,Discord
 "¿Qué streamer español organiza ""La Velada del Año"", con combates de boxeo entre creadores de contenido?",,Ibai Llanos,"Quin streamer espanyol organitza ""La Velada del Año"", amb combats de boxa entre creadors de contingut?",Ibai Llanos,AuronPlay,El Rubius,TheGrefg
 "¿Qué juego web de 2021, en el que hay que adivinar una palabra de cinco letras en seis intentos, compró The New York Times?",,Wordle,"Quin joc web del 2021, en què cal endevinar una paraula de cinc lletres en sis intents, va comprar The New York Times?",Wordle,Heardle,Globle,Semantle
 "¿Cómo se llama el capitán, inseparable amigo de Tintín?",,Haddock,"Com es diu el capità, inseparable amic de Tintín?",Haddock,Nemo,Ganxo,Ahab
@@ -3120,3 +3095,38 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué ciudad catalana fue sede de los Juegos Olímpicos de 1992?,,Barcelona,Quina ciutat catalana va ser seu dels Jocs Olímpics del 1992?,Barcelona,Tarragona,Girona,Lleida
 ¿Qué reina de Egipto fue la última de la dinastía ptolemaica?,,Cleopatra VII,Quina reina d'Egipte va ser l'última de la dinastia ptolemaica?,Cleòpatra VII,Nefertiti,Hatshepsut,Arsinoe II
 "¿Qué país lanzó el primer ser humano al espacio, Yuri Gagarin, en 1961?",,La Unión Soviética,"Quin país va llançar el primer ésser humà a l'espai, Iuri Gagarin, el 1961?",La Unió Soviètica,Estats Units,Xina,Regne Unit
+¿A qué país pertenece el archipiélago de las islas Galápagos?,,Ecuador,A quin país pertany l'arxipèlag de les illes Galápagos?,Equador,Perú,Xile,Colòmbia
+¿Cuál es el único país del mundo que ocupa por sí solo un continente entero?,,Australia,Quin és l'únic país del món que ocupa ell sol un continent sencer?,Austràlia,Islàndia,Nova Zelanda,Madagascar
+¿Cuál es la capital de Burkina Faso?,,Uagadugú,Quina és la capital de Burkina Faso?,Ouagadougou,Bamako,Niamey,N'Djamena
+¿Cuál es el desierto más grande del mundo si se cuentan los desiertos polares?,,El desierto Antártico,Quin és el desert més gran del món si es compten els deserts polars?,El desert Antàrtic,El Sàhara,El Gobi,El desert d'Aràbia
+¿Qué imperio tenía su capital en Tenochtitlan?,,El imperio azteca,Quin imperi tenia la capital a Tenochtitlan?,L'imperi asteca,L'imperi inca,L'imperi maia,L'imperi olmeca
+¿Qué emperador chino ordenó construir el ejército de terracota?,,Qin Shi Huang,Quin emperador xinès va ordenar construir l'exèrcit de terracota?,Qin Shi Huang,Kublai Khan,Wudi de Han,Kangxi
+"¿Qué emperador romano estableció la tetrarquía, dividiendo el gobierno del Imperio entre cuatro gobernantes?",,Diocleciano,"Quin emperador romà va establir la tetrarquia, dividint el govern de l'Imperi entre quatre governants?",Dioclecià,Constantí,Adrià,Trajà
+¿Qué vitamina sintetiza el cuerpo con la exposición al sol?,,La vitamina D,Quina vitamina sintetitza el cos amb l'exposició al sol?,La vitamina D,La vitamina C,La vitamina A,La vitamina K
+¿Qué órgano del cuerpo humano produce la insulina?,,El páncreas,Quin òrgan del cos humà produeix la insulina?,El pàncrees,El fetge,El ronyó,La melsa
+¿Qué principio de la física enuncia la tercera ley de Newton?,,Acción y reacción,Quin principi de la física enuncia la tercera llei de Newton?,Acció i reacció,Inèrcia,Força igual a massa per acceleració,Gravitació universal
+"¿Quién es el autor de ""Rimas y leyendas""?",,Gustavo Adolfo Bécquer,"Qui és l'autor de ""Rimas y leyendas""?",Gustavo Adolfo Bécquer,Rosalía de Castro,José de Espronceda,Federico García Lorca
+"¿Quién escribió la novela ""Mi nombre es Rojo""?",,Orhan Pamuk,"Qui va escriure la novel·la ""Em dic Vermell""?",Orhan Pamuk,Naguib Mahfuz,Salman Rushdie,Elif Shafak
+"¿En qué deporte se usa la figura del ""caddie""?",,Golf,"En quin esport s'utilitza la figura del ""caddie""?",Golf,Tennis,Beisbol,Esquí
+¿Qué selección ha ganado más Eurocopas de fútbol masculino?,,España,Quina selecció ha guanyat més Eurocopes de futbol masculí?,Espanya,Alemanya,França,Itàlia
+"¿Qué selección ganó el Mundial de fútbol de 2026, tras vencer a Argentina en la final?",,España,"Quina selecció va guanyar el Mundial de futbol del 2026, després de vèncer l'Argentina a la final?",Espanya,França,Brasil,Alemanya
+"¿Cómo se llama el reino donde transcurren los juegos de la saga ""The Legend of Zelda""?",,Hyrule,"Com es diu el regne on transcorren els jocs de la saga ""The Legend of Zelda""?",Hyrule,Mordor,Nàrnia,Eorzea
+¿Cómo se llama el parque temático que Disney inauguró en Florida en 1971?,,Magic Kingdom,Com es diu el parc temàtic que Disney va inaugurar a Florida el 1971?,Magic Kingdom,Epcot,Animal Kingdom,Hollywood Studios
+¿En qué saga cinematográfica aparece el planeta desértico Tatooine?,,Star Wars,En quina saga cinematogràfica apareix el planeta desèrtic Tatooine?,Star Wars,Star Trek,Dune,Avatar
+¿Qué miniserie de HBO de 2019 narra el desastre nuclear de 1986 en Ucrania?,,Chernóbil,Quina minisèrie d'HBO del 2019 narra el desastre nuclear del 1986 a Ucraïna?,Txernòbil,The Last of Us,Black Mirror,Fargo
+"¿Qué cantante estadounidense es apodada ""la Reina del Soul""?",,Aretha Franklin,"Quina cantant nord-americana és anomenada ""la Reina del Soul""?",Aretha Franklin,Diana Ross,Whitney Houston,Tina Turner
+¿Cómo se llama la voz masculina más grave en el canto?,,Bajo,Com es diu la veu masculina més greu en el cant?,Baix,Tenor,Baríton,Contratenor
+¿Qué ingrediente lácteo es la base de la salsa tzatziki?,,Yogur,Quin ingredient làctic és la base de la salsa tzatziki?,Iogurt,Nata,Formatge feta,Mantega
+¿De qué leche se elabora el queso Roquefort?,,De oveja,De quina llet s'elabora el formatge Roquefort?,D'ovella,De vaca,De cabra,De búfala
+"¿Qué ciudad italiana es famosa por el plato ""ossobuco""?",,Milán,"Quina ciutat italiana és famosa pel plat ""ossobuco""?",Milà,Roma,Nàpols,Florència
+¿Qué sistema operativo utilizan los iPhone?,,iOS,Quin sistema operatiu utilitzen els iPhone?,iOS,Android,Windows Phone,Symbian
+¿Qué empresa estadounidense fabrica los teléfonos Pixel?,,Google,Quina empresa nord-americana fabrica els telèfons Pixel?,Google,Samsung,Huawei,Motorola
+¿Cuál es el tiburón más grande del mundo?,,El tiburón ballena,Quin és el tauró més gran del món?,El tauró balena,El gran tauró blanc,El tauró martell,El tauró tigre
+¿Qué insecto comunica la ubicación del néctar mediante una danza?,,La abeja,Quin insecte comunica la ubicació del nèctar mitjançant una dansa?,L'abella,La formiga,La papallona,La vespa
+¿Cuál es el animal más grande que ha existido jamás?,,La ballena azul,Quin és l'animal més gran que ha existit mai?,La balena blava,El megalodon,El diplodoc,L'elefant africà
+"¿Qué significa ""schön"" en alemán?",,Bonito,"Què significa ""schön"" en alemany?",Bonic,Ràpid,Petit,Fred
+"¿Qué significa ""namaste"" en hindi?",,"Saludo de respeto, como ""te saludo""","Què significa ""namaste"" en hindi?","Salutació de respecte, com ""et saludo""",Gràcies,Perdó,Fins demà
+"¿Qué significa ""tak"" en danés?",,Gracias,"Què significa ""tak"" en danès?",Gràcies,Sí,Hola,Adéu
+¿Qué titán robó el fuego a los dioses para dárselo a los humanos?,,Prometeo,Quin titan va robar el foc als déus per donar-lo als humans?,Prometeu,Atles,Epimeteu,Cronos
+¿Quién era el rey de los dioses en la mitología romana?,,Júpiter,Qui era el rei dels déus en la mitologia romana?,Júpiter,Mart,Neptú,Saturn
+¿Qué gigantesco monstruo marino de la leyenda escandinava arrastraba barcos al fondo del mar?,,El Kraken,Quin gegantesc monstre marí de la llegenda escandinava arrossegava vaixells al fons del mar?,El Kraken,Leviatan,Escil·la,Caribdis
