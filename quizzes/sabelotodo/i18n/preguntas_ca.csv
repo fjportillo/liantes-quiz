@@ -98,7 +98,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 "¿En qué ciudad se celebraron los primeros Juegos Olímpicos modernos, en 1896?",,Atenas,"A quina ciutat es van celebrar els primers Jocs Olímpics moderns, el 1896?",Atenes,París,Londres,Roma
 ¿Cuántos puntos vale un ensayo en rugby a XV?,,5,Quants punts val un assaig en rugbi a XV?,,,,
 ¿Qué atleta jamaicano tiene el récord mundial de los 100 metros lisos?,,Usain Bolt,Quin atleta jamaicà té el rècord mundial dels 100 metres llisos?,,,,
-¿En qué deporte destacó Michael Jordan?,,Baloncesto,En quin esport va destacar Michael Jordan?,Bàsquet,Beisbol,Golf,Futbol americà
 ¿Qué ciclista ganó cinco Tours de Francia seguidos entre 1991 y 1995?,,Miguel Induráin,Quin ciclista va guanyar cinc Tours de França seguits entre el 1991 i el 1995?,,,,
 ¿Cuántos hoyos tiene un recorrido de golf estándar?,,18,Quants forats té un recorregut de golf estàndard?,,,,
 ¿Qué selección ha ganado más Mundiales de fútbol masculino?,,Brasil,Quina selecció ha guanyat més Mundials de futbol masculí?,Brasil,Alemanya,Itàlia,Argentina
@@ -109,7 +108,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿En qué deporte compite el equipo neozelandés de los All Blacks?,,Rugby,En quin esport competeix l'equip neozelandès dels All Blacks?,Rugbi,Criquet,Hoquei herba,Futbol
 ¿Qué gimnasta rumana logró el primer 10 perfecto olímpico en 1976?,,Nadia Comăneci,Quina gimnasta romanesa va aconseguir el primer 10 perfecte olímpic el 1976?,,,,
 "¿Qué piloto logró ocho títulos de 500 cc, la categoría reina del motociclismo, entre 1966 y 1975?",,Giacomo Agostini,"Quin pilot va aconseguir vuit títols de 500 cc, la categoria reina del motociclisme, entre 1966 i 1975?",,,,
-¿Qué jugador de baloncesto español ganó dos anillos de la NBA con Los Angeles Lakers?,,Pau Gasol,Quin jugador de bàsquet espanyol va guanyar dos anells de l'NBA amb Los Angeles Lakers?,,,,
 ¿Cómo se llama el trofeo de la liga de fútbol americano (NFL)?,,Trofeo Vince Lombardi,Com es diu el trofeu de la lliga de futbol americà (NFL)?,Trofeu Vince Lombardi,Copa Stanley,Trofeu Larry O'Brien,Copa Grey
 ¿En qué ciudad se celebraron los Juegos Olímpicos de 2024?,,París,A quina ciutat es van celebrar els Jocs Olímpics del 2024?,París,Los Angeles,Tòquio,Brisbane
 ¿Cómo se llama el fontanero protagonista de los videojuegos de Nintendo?,,Mario,Com es diu el lampista protagonista dels videojocs de Nintendo?,,,,
@@ -129,7 +127,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué ficha del dominó es la más alta?,,Seis doble,Quina fitxa del dòmino és la més alta?,Doble sis,Doble cinc,Sis-cinc,Doble blanca
 ¿Qué superhéroe es picado por una araña radiactiva?,,Spider-Man,Quin superheroi és picat per una aranya radioactiva?,,,,
 ¿Qué juego de cartas coleccionables creó Richard Garfield en 1993?,,Magic: The Gathering,Quin joc de cartes col·leccionables va crear Richard Garfield el 1993?,,,,
-"¿Cómo se llama la princesa que rescata Link en ""The Legend of Zelda""?",,Zelda,"Com es diu la princesa que rescata Link a ""The Legend of Zelda""?",,,,
 ¿Qué juego de mesa consiste en resolver un asesinato en una mansión?,,Cluedo,Quin joc de taula consisteix a resoldre un assassinat en una mansió?,,,,
 ¿Qué número de Pokémon tiene Pikachu en la Pokédex nacional?,,25,Quin número té Pikachu a la Pokédex nacional?,,,,
 ¿En qué ciudad ficticia vive Batman?,,Gotham,A quina ciutat fictícia viu Batman?,Gotham,Metròpolis,Star City,Springfield
@@ -227,10 +224,7 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué unidad equivale a 1.024 megabytes?,,Gigabyte,Quina unitat equival a 1.024 megabytes?,,,,
 ¿Qué inventor alemán creó la imprenta de tipos móviles hacia 1450?,,Johannes Gutenberg,Quin inventor alemany va crear la impremta de tipus mòbils cap al 1450?,Johannes Gutenberg,Martí Luter,Johannes Kepler,Gottfried Leibniz
 ¿Qué inventor español diseñó el autogiro?,,Juan de la Cierva,Quin inventor espanyol va dissenyar l'autogir?,,,,
-"¿Qué inventor catalán creó uno de los primeros submarinos, el Ictíneo?",,Narcís Monturiol,"Quin inventor català va crear un dels primers submarins, l'Ictíneo?",,,,
 "¿Qué significan las siglas ""IA""?",,Inteligencia artificial,"Què signifiquen les sigles ""IA""?",Intel·ligència artificial,Internet avançat,Interfície automàtica,Informació analògica
-¿Qué buscador de internet fundaron Larry Page y Sergey Brin?,,Google,Quin cercador d'internet van fundar Larry Page i Sergey Brin?,,,,
-¿Qué sistema de posicionamiento por satélite desarrolló Estados Unidos?,,GPS,Quin sistema de posicionament per satèl·lit van desenvolupar els Estats Units?,,,,
 "¿Qué es un ""bug"" en informática?",,Un error en un programa,"Què és un ""bug"" en informàtica?",Un error en un programa,Un virus,Un tipus de cable,Una còpia de seguretat
 ¿Cuál es el animal terrestre más rápido?,,Guepardo,Quin és l'animal terrestre més ràpid?,Guepard,Lleó,Gasela,Cavall
 ¿Cuál es el mamífero más grande del planeta?,,Ballena azul,Quin és el mamífer més gran del planeta?,Balena blava,Elefant africà,Catxalot,Orca
@@ -276,7 +270,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué lengua romance se habla en Rumanía?,,Rumano,Quina llengua romànica es parla a Romania?,Romanès,Hongarès,Búlgar,Eslovac
 "¿En qué idioma está escrito originalmente el ""Quijote""?",,Castellano,"En quina llengua es va escriure originalment el ""Quixot""?",Castellà,Llatí,Català,Portuguès
 ¿Quién es el rey de los dioses en la mitología griega?,,Zeus,Qui és el rei dels déus a la mitologia grega?,Zeus,Posidó,Hades,Apol·lo
-¿Qué dios nórdico empuña el martillo Mjölnir?,,Thor,Quin déu nòrdic empunya el martell Mjölnir?,Thor,Odin,Loki,Freyr
 ¿Qué héroe griego tenía como único punto débil el talón?,,Aquiles,Quin heroi grec tenia com a únic punt feble el taló?,Aquil·les,Hèracles,Perseu,Teseu
 ¿Qué criatura con serpientes en lugar de pelo convertía en piedra a quien la miraba?,,Medusa,Quina criatura amb serps en lloc de cabells convertia en pedra qui la mirava?,Medusa,Esfinx,Quimera,Hidra
 ¿Cómo se llama el dios romano equivalente a Ares?,,Marte,Com es diu el déu romà equivalent a Ares?,Mart,Júpiter,Neptú,Vulcà
@@ -458,7 +451,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 "¿Qué escala mide la magnitud de los terremotos según la energía liberada, usada hoy en lugar de la de Richter?",,Escala de magnitud de momento,"Quina escala mesura la magnitud dels terratrèmols segons l'energia alliberada, usada avui en lloc de la de Richter?",Escala de magnitud de moment,Escala de Beaufort,Escala de Mohs,Escala Kelvin
 ¿Cuál es el mineral más duro de la escala de Mohs?,,Diamante,Quin és el mineral més dur de l'escala de Mohs?,Diamant,Corindó,Topazi,Quars
 ¿Qué científico descubrió las leyes de la herencia experimentando con guisantes?,,Gregor Mendel,Quin científic va descobrir les lleis de l'herència experimentant amb pèsols?,Gregor Mendel,Louis Pasteur,Charles Darwin,Robert Hooke
-¿Cuánto tarda aproximadamente la luz del Sol en llegar a la Tierra?,,8 minutos,Quant tarda aproximadament la llum del Sol a arribar a la Terra?,8 minuts,8 segons,1 hora,1 dia
 ¿Qué científico francés desarrolló la vacuna contra la rabia?,,Louis Pasteur,Quin científic francès va desenvolupar la vacuna contra la ràbia?,Louis Pasteur,Robert Koch,Edward Jenner,Claude Bernard
 ¿Qué ácido contiene el jugo gástrico del estómago?,,Ácido clorhídrico,Quin àcid conté el suc gàstric de l'estómac?,Àcid clorhídric,Àcid sulfúric,Àcid cítric,Àcid acètic
 ¿Cuál es la capa más externa de la atmósfera terrestre?,,Exosfera,Quina és la capa més externa de l'atmosfera terrestre?,Exosfera,Troposfera,Estratosfera,Mesosfera
@@ -532,14 +524,12 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué arquitecto modernista diseñó el Palau de la Música Catalana?,,Lluís Domènech i Montaner,Quin arquitecte modernista va dissenyar el Palau de la Música Catalana?,Lluís Domènech i Montaner,Antoni Gaudí,Josep Puig i Cadafalch,Enric Sagnier
 "¿Qué poeta escribió ""Cántico espiritual"" en el siglo XVI?",,San Juan de la Cruz,"Quin poeta va escriure el ""Càntic espiritual"" al segle XVI?",Sant Joan de la Creu,Santa Teresa de Jesús,Fra Lluís de León,Garcilaso de la Vega
 "¿Qué escritor irlandés escribió ""Ulises""?",,James Joyce,"Quin escriptor irlandès va escriure ""Ulisses""?",James Joyce,Samuel Beckett,Oscar Wilde,W. B. Yeats
-"¿Qué pintor neerlandés pintó ""La ronda de noche""?",,Rembrandt,"Quin pintor neerlandès va pintar ""La ronda de nit""?",Rembrandt,Frans Hals,Johannes Vermeer,Jan Steen
 "¿Qué poeta medieval valenciano escribió en catalán ""Així com cell qui en lo somni es delita""?",,Ausiàs March,"Quin poeta medieval valencià va escriure ""Així com cell qui en lo somni es delita""?",Ausiàs March,Jordi de Sant Jordi,Joan Roís de Corella,Ramon Llull
 ¿Qué novela de Marcel Proust consta de siete volúmenes?,,En busca del tiempo perdido,Quina novel·la de Marcel Proust consta de set volums?,A la recerca del temps perdut,Madame Bovary,L'educació sentimental,Germinal
 ¿Qué pintor alemán del Renacimiento es famoso por sus grabados y su autorretrato de 1500?,,Alberto Durero,Quin pintor alemany del Renaixement és famós pels gravats i l'autoretrat del 1500?,Albrecht Dürer,Hans Holbein el Jove,Lucas Cranach el Vell,Matthias Grünewald
 "¿Qué autor escribió ""La Celestina""?",,Fernando de Rojas,"Quin autor va escriure ""La Celestina""?",Fernando de Rojas,"Juan Ruiz, Arcipreste de Hita",Lope de Vega,Jorge Manrique
 "¿Qué escritor ruso escribió ""El maestro y Margarita""?",,Mijaíl Bulgákov,"Quin escriptor rus va escriure ""El mestre i Margarida""?",Mikhaïl Bulgàkov,Borís Pasternak,Ivan Turguénev,Aleksandr Soljenitsin
 "¿Qué escultor rumano creó ""La columna sin fin""?",,Constantin Brâncuși,"Quin escultor romanès va crear ""La columna sense fi""?",Constantin Brâncuși,Alberto Giacometti,Henry Moore,Jean Arp
-"¿Qué escritor español escribió ""Luces de bohemia""?",,Ramón María del Valle-Inclán,"Quin escriptor espanyol va escriure ""Luces de bohemia""?",Ramón María del Valle-Inclán,Pío Baroja,Miguel de Unamuno,Azorín
 ¿Qué pintor valenciano es célebre por sus escenas luminosas de playa?,,Joaquín Sorolla,Quin pintor valencià és cèlebre per les seves escenes lluminoses de platja?,Joaquín Sorolla,Ignacio Pinazo,Antonio Muñoz Degrain,José Benlliure
 ¿Qué arquitecta iraquí-británica fue la primera mujer en ganar el premio Pritzker?,,Zaha Hadid,Quina arquitecta iraquianobritànica va ser la primera dona a guanyar el premi Pritzker?,Zaha Hadid,Kazuyo Sejima,Carme Pinós,Denise Scott Brown
 "¿Qué autor japonés escribió ""Tokio blues (Norwegian Wood)""?",,Haruki Murakami,"Quin autor japonès va escriure ""Tòquio blues (Norwegian Wood)""?",Haruki Murakami,Yasunari Kawabata,Yukio Mishima,Kenzaburō Ōe
@@ -569,7 +559,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué piloto de MotoGP nació en Cervera (Lleida)?,,Marc Márquez,Quin pilot de MotoGP va néixer a Cervera?,Marc Márquez,Jorge Lorenzo,Dani Pedrosa,Àlex Crivillé
 ¿En qué deporte destaca la gimnasta estadounidense Simone Biles?,,Gimnasia artística,En quin esport destaca la gimnasta nord-americana Simone Biles?,Gimnàstica artística,Natació,Atletisme,Patinatge artístic
 ¿Qué selección ganó la Eurocopa de 2008 y 2012?,,España,Quina selecció va guanyar l'Eurocopa del 2008 i del 2012?,Espanya,Alemanya,Itàlia,França
-¿En qué deporte se disputa la Ryder Cup?,,Golf,En quin esport es disputa la Ryder Cup?,Golf,Tennis,Vela,Polo
 ¿Qué boxeador se llamaba Cassius Clay antes de cambiarse el nombre?,,Muhammad Ali,Quin boxejador es deia Cassius Clay abans de canviar-se el nom?,Muhammad Ali,Joe Frazier,George Foreman,Sugar Ray Leonard
 "¿Cuántos jugadores de cada equipo hay en pista en el waterpolo, incluido el portero?",,7,"Quants jugadors de cada equip hi ha a l'aigua en el waterpolo, inclòs el porter?",7,6,5,11
 "¿Qué atleta etíope, conocido por correr descalzo, ganó el maratón olímpico de Roma 1960?",,Abebe Bikila,"Quin atleta etíop, conegut per córrer descalç, va guanyar la marató olímpica de Roma 1960?",Abebe Bikila,Haile Gebrselassie,Kenenisa Bekele,Miruts Yifter
@@ -639,7 +628,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué consola portátil de Nintendo se lanzó en 1989?,,Game Boy,Quina consola portàtil de Nintendo es va llançar el 1989?,Game Boy,Nintendo DS,Game Gear,PSP
 "¿Qué personaje de Pokémon es un dragón naranja que escupe fuego, evolución final de Charmander?",,Charizard,"Quin Pokémon és un drac taronja que escup foc, evolució final de Charmander?",Charizard,Charmeleon,Dragonite,Arcanine
 "¿Qué número suma un ""blackjack"" en el juego del mismo nombre?",,21,"Quin número suma un ""blackjack"" en el joc del mateix nom?",21,20,24,17
-¿Qué ciudad ficticia es el hogar de Superman?,,Metrópolis,Quina ciutat fictícia és la llar de Superman?,Metròpolis,Gotham,Star City,Smallville
 "¿Qué juego de mesa de preguntas tiene ""quesitos"" de seis colores?",,Trivial Pursuit,"Quin joc de taula de preguntes té ""formatgets"" de sis colors?",Trivial Pursuit,Party & Co,Scattergories,Pictionary
 "¿Qué juego de cartas se juega en España con ""envido"" y ""truco""?",,Truc,"Quin joc de cartes es juga amb ""envit"" i ""truc""?",Truc,Mus,Tute,Brisca
 "¿Qué juego de cartas vasco tiene lances como ""grande"", ""chica"", ""pares"" y ""juego""?",,Mus,"Quin joc de cartes basc té jugades com ""grande"", ""chica"", ""pares"" i ""juego""?",Mus,Tute,Chinchón,Brisca
@@ -647,7 +635,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Cómo se llama el erizo azul de Sega?,,Sonic,Com es diu l'eriçó blau de Sega?,Sonic,Tails,Knuckles,Shadow
 ¿Qué tebeo español nació en 1917 y dio nombre a las historietas en España?,,TBO,"Quina revista de còmic espanyola va néixer el 1917 i va donar nom a les historietes (""tebeos"")?",TBO,Pulgarcito,DDT,Jaimito
 ¿Cuántos cuadrados tiene cada lado de un cubo de Rubik clásico?,,9,Quants quadrats té cada cara d'un cub de Rubik clàssic?,9,4,16,6
-¿Qué juego de mesa consiste en hundir la flota del rival?,,Hundir la flota,Quin joc consisteix a enfonsar la flota del rival?,Enfonsar la flota,Stratego,Risk,Mastermind
 ¿Qué ajedrecista estadounidense ganó el título mundial a Borís Spaski en 1972?,,Bobby Fischer,Quin escaquista nord-americà va guanyar el títol mundial a Borís Spasski el 1972?,Bobby Fischer,Garri Kaspàrov,Paul Morphy,Hikaru Nakamura
 ¿Qué superordenador de IBM derrotó a Kaspárov al ajedrez en 1997?,,Deep Blue,Quin superordinador d'IBM va derrotar Kaspàrov als escacs el 1997?,Deep Blue,Watson,AlphaZero,Big Blue
 ¿Qué programa de DeepMind venció al campeón de go Lee Sedol en 2016?,,AlphaGo,Quin programa de DeepMind va vèncer el campió de go Lee Sedol el 2016?,AlphaGo,Deep Blue,Stockfish,Watson
@@ -656,7 +643,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué videojuego arcade de 1978 de Taito tenía alienígenas que bajaban por la pantalla?,,Space Invaders,Quin videojoc arcade del 1978 de Taito tenia alienígenes que baixaven per la pantalla?,Space Invaders,Asteroids,Galaga,Defender
 ¿Qué empresa creó la consola Atari 2600?,,Atari,Quina empresa va crear la consola Atari 2600?,Atari,Coleco,Mattel,Magnavox
 "¿Qué dibujante creó la serie ""Watchmen"" junto a Alan Moore?",,Dave Gibbons,"Quin dibuixant va crear ""Watchmen"" amb Alan Moore?",Dave Gibbons,Frank Miller,Neil Gaiman,Jim Lee
-¿Qué famosa pareja de creadores dio vida a Superman en 1938?,,Jerry Siegel y Joe Shuster,Quina parella de creadors va donar vida a Superman el 1938?,Jerry Siegel i Joe Shuster,Stan Lee i Jack Kirby,Bob Kane i Bill Finger,Goscinny i Uderzo
 ¿Qué juego de mesa chino usa 144 fichas en su versión más habitual?,,Mahjong,Quin joc de taula xinès fa servir 144 fitxes en la versió més habitual?,Mahjong,Go,Xiangqi,Dòmino xinès
 ¿Qué saga de videojuegos de Hideo Kojima protagoniza Solid Snake?,,Metal Gear,Quina saga de videojocs d'Hideo Kojima protagonitza Solid Snake?,Metal Gear,Silent Hill,Resident Evil,Death Stranding
 ¿Cuántas líneas tiene por lado un tablero de go estándar?,,19,Quantes interseccions per costat té un tauler de go estàndard?,19,15,21,13
@@ -696,7 +682,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 "¿Qué director dirigió ""2001: una odisea del espacio""?",,Stanley Kubrick,"Qui va dirigir ""2001: una odissea de l'espai""?",Stanley Kubrick,Ridley Scott,Steven Spielberg,Andrei Tarkovski
 "¿En qué ciudad transcurre la serie ""The Wire""?",,Baltimore,"A quina ciutat transcorre la sèrie ""The Wire""?",Baltimore,Chicago,Nova York,Detroit
 ¿Qué película ganó el primer Óscar a la mejor película de animación en 2002?,,Shrek,Quina pel·lícula va guanyar el primer Oscar a la millor pel·lícula d'animació el 2002?,Shrek,"Monstres, S.A.",Toy Story 2,Ice Age
-"¿Qué actriz española ganó el Óscar por ""Vicky Cristina Barcelona""?",,Penélope Cruz,"Quina actriu espanyola va guanyar l'Oscar per ""Vicky Cristina Barcelona""?",Penélope Cruz,Carmen Maura,Maribel Verdú,Elena Anaya
 "¿Qué actor español ganó el Óscar por ""No es país para viejos""?",,Javier Bardem,"Quin actor espanyol va guanyar l'Oscar per ""No és país per a vells""?",Javier Bardem,Antonio Banderas,Eduardo Noriega,Luis Tosar
 ¿Qué saga tiene como protagonista a Marty McFly?,,Regreso al futuro,Quina saga té com a protagonista Marty McFly?,Retorn al futur,Indiana Jones,Els Goonies,Els caçafantasmes
 ¿Qué serie española transcurre en un instituto llamado Las Encinas?,,Élite,Quina sèrie espanyola transcorre en un institut anomenat Las Encinas?,Élite,Física o química,Merlí,Al salir de clase
@@ -717,7 +702,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 "¿Qué película española fue la primera en ganar el Óscar a la mejor película de habla no inglesa, en 1983?",,Volver a empezar,"Quina pel·lícula espanyola va ser la primera a guanyar l'Oscar a la millor pel·lícula de parla no anglesa, el 1983?",Volver a empezar,Belle Époque,Todo sobre mi madre,Mar adentro
 ¿Qué actriz tiene el récord de cuatro Óscar a la mejor actriz?,,Katharine Hepburn,Quina actriu té el rècord de quatre Oscars a la millor actriu?,Katharine Hepburn,Meryl Streep,Ingrid Bergman,Bette Davis
 ¿Qué película de 1927 fue la primera película sonora con diálogos sincronizados?,,El cantor de jazz,Quina pel·lícula del 1927 va ser la primera amb diàlegs sonors sincronitzats?,El cantant de jazz,Aurora,Ales,Metròpolis
-"¿Qué director dirigió ""Taxi Driver"" y ""Uno de los nuestros""?",,Martin Scorsese,"Qui va dirigir ""Taxi Driver"" i ""Un dels nostres""?",Martin Scorsese,Francis Ford Coppola,Brian De Palma,Sidney Lumet
 ¿En qué festival de cine se entrega la Palma de Oro?,,Cannes,A quin festival de cinema es lliura la Palma d'Or?,Cannes,Venècia,Berlín,Sant Sebastià
 ¿Qué premio entrega el Festival de Berlín como máximo galardón?,,Oso de Oro,Quin premi lliura el Festival de Berlín com a màxim guardó?,Os d'Or,Lleó d'Or,Conxa d'Or,Palma d'Or
 ¿Qué película catalana de Carla Simón ganó el Oso de Oro en 2022?,,Alcarràs,Quina pel·lícula de Carla Simón va guanyar l'Os d'Or el 2022?,Alcarràs,Estiu 1993,Pa negre,Mediterrani
@@ -747,7 +731,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 "¿Qué grupo de Liverpool grabó ""Yellow Submarine""?",,The Beatles,"Quin grup de Liverpool va gravar ""Yellow Submarine""?",The Beatles,The Rolling Stones,The Who,The Kinks
 ¿Qué instrumento de cuerda pulsada es típico del flamenco?,,Guitarra,Quin instrument de corda polsada és típic del flamenc?,Guitarra,Llaüt,Bandúrria,Mandolina
 ¿Cómo se llama la persona que dirige una orquesta?,,Director,Com s'anomena la persona que dirigeix una orquestra?,Director,Solista,Concertino,Compositor
-"¿Qué compositor alemán escribió los ""Conciertos de Brandeburgo""?",,Johann Sebastian Bach,"Quin compositor alemany va escriure els ""Concerts de Brandenburg""?",Johann Sebastian Bach,Georg Friedrich Händel,Ludwig van Beethoven,Johannes Brahms
 "¿Qué banda de rock británica grabó ""The Dark Side of the Moon""?",,Pink Floyd,"Quina banda de rock britànica va gravar ""The Dark Side of the Moon""?",Pink Floyd,Led Zeppelin,Genesis,Deep Purple
 "¿Qué compositor italiano escribió la ópera ""La Traviata""?",,Giuseppe Verdi,"Quin compositor italià va escriure l'òpera ""La Traviata""?",Giuseppe Verdi,Giacomo Puccini,Gioachino Rossini,Vincenzo Bellini
 "¿Qué grupo sueco ganó Eurovisión en 1974 con ""Waterloo""?",,ABBA,"Quin grup suec va guanyar Eurovisió el 1974 amb ""Waterloo""?",ABBA,Roxette,Europe,Ace of Base
@@ -815,7 +798,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 "¿De qué ciudad es típico el cocido con garbanzos servido en tres ""vuelcos""?",,Madrid,"De quina ciutat és típic el cuit amb cigrons servit en tres ""vuelcos""?",Madrid,Barcelona,Sevilla,Bilbao
 "¿Qué fruta seca es la base de la crema de ""marron glacé""?",,Castaña,"Quin fruit sec és la base del ""marron glacé""?",Castanya,Nou,Avellana,Ametlla
 ¿Qué tipo de leche se usa tradicionalmente en la mozzarella di bufala?,,Búfala,Quin tipus de llet s'utilitza tradicionalment a la mozzarella di bufala?,Búfala,Vaca,Cabra,Ovella
-¿Qué dulce catalán se rellena de crema y se quema el azúcar por encima?,,Crema catalana,Quin postre català es fa amb crema i sucre cremat per sobre?,Crema catalana,Flam,Natilles,Tocinillo de cielo
 ¿Qué región francesa da nombre a un vino espumoso?,,Champaña,Quina regió francesa dona nom a un vi escumós?,Xampanya,Borgonya,Alsàcia,Provença
 ¿Qué plato vasco se cocina con bacalao y una salsa emulsionada con aceite?,,Bacalao al pil-pil,Quin plat basc es cuina amb bacallà i una salsa emulsionada amb oli?,Bacallà al pil-pil,Marmitako,Txangurro,Kokotxas en salsa verde
 ¿Qué cereal es la base de la polenta italiana?,,Maíz,Quin cereal és la base de la polenta italiana?,Blat de moro,Blat,Arròs,Ordi
@@ -871,7 +853,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 "¿Qué consola de Nintendo puede usarse como portátil y en la tele, lanzada en 2017?",,Nintendo Switch,"Quina consola de Nintendo es pot fer servir com a portàtil i a la tele, llançada el 2017?",Nintendo Switch,Wii U,Nintendo 3DS,GameCube
 "¿Qué significan las siglas ""HTML""?",,HyperText Markup Language,"Què volen dir les sigles ""HTML""?",HyperText Markup Language,High Tech Modern Language,Home Tool Markup Language,Hyperlink Text Main Language
 ¿Qué inventor serbio-estadounidense desarrolló la corriente alterna?,,Nikola Tesla,Quin inventor serbi-nord-americà va desenvolupar el corrent altern?,Nikola Tesla,Thomas Edison,George Westinghouse,Michael Faraday
-¿Qué empresa desarrolla el navegador Chrome?,,Google,Quina empresa desenvolupa el navegador Chrome?,Google,Microsoft,Mozilla,Apple
 ¿Qué fundador de Apple presentó el iPhone en 2007?,,Steve Jobs,Quin fundador d'Apple va presentar l'iPhone el 2007?,Steve Jobs,Steve Wozniak,Tim Cook,Jony Ive
 "¿Qué significa ""PDF""?",,Portable Document Format,"Què vol dir ""PDF""?",Portable Document Format,Printable Data File,Public Digital Form,Personal Document File
 ¿Qué empresa creó ChatGPT?,,OpenAI,Quina empresa va crear ChatGPT?,OpenAI,Google,Meta,Anthropic
@@ -945,7 +926,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué fenómeno provoca las mareas?,,La atracción de la Luna,Quin fenomen provoca les marees?,L'atracció de la Lluna,El vent,Els corrents oceànics,La rotació del Sol
 ¿Qué animal tiene rayas blancas y negras y vive en la sabana africana?,,Cebra,Quin animal té ratlles blanques i negres i viu a la sabana africana?,Zebra,Okapi,Tapir,Antílop
 ¿Qué árbol es el símbolo de Gernika?,,Roble,Quin arbre és el símbol de Guernica?,Roure,Faig,Castanyer,Alzina
-¿Qué animal marino tiene cinco brazos y puede regenerarlos?,,Estrella de mar,Quin animal marí té cinc braços i els pot regenerar?,Estrella de mar,Pop,Eriçó de mar,Medusa
 ¿Qué volcán italiano sepultó Pompeya?,,Vesubio,Quin volcà italià va sepultar Pompeia?,Vesuvi,Etna,Stromboli,Vulcano
 ¿Qué tipo de nube trae normalmente tormentas?,,Cumulonimbo,Quin tipus de núvol porta normalment tempestes?,Cumulonimbus,Cirrus,Estrat,Altocúmulus
 ¿Qué ave rapaz nocturna puede girar la cabeza unos 270 grados?,,Búho,Quin ocell rapinyaire nocturn pot girar el cap uns 270 graus?,Duc,Falcó,Àguila,Voltor
@@ -1190,7 +1170,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿En qué año pisó el ser humano la Luna por primera vez?,,1969,En quin any va trepitjar l'ésser humà la Lluna per primera vegada?,,,,
 ¿En qué año se declaró la independencia de Estados Unidos?,,1776,En quin any es va declarar la independència dels Estats Units?,,,,
 ¿En qué año se aprobó la actual Constitución española?,,1978,En quin any es va aprovar l'actual Constitució espanyola?,,,,
-¿En qué año cayó Constantinopla en manos de los otomanos?,,1453,En quin any va caure Constantinoble en mans dels otomans?,,,,
 ¿En qué año se libró la batalla de Waterloo?,,1815,En quin any es va lliurar la batalla de Waterloo?,,,,
 ¿En qué año triunfó la Revolución rusa de octubre?,,1917,En quin any va triomfar la Revolució russa d'octubre?,,,,
 ¿En qué año empezaron a circular los billetes y monedas de euro?,,2002,En quin any van començar a circular els bitllets i les monedes d'euro?,,,,
@@ -2699,7 +2678,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué monumento de la antigua Roma era un anfiteatro para combates de gladiadores?,,Coliseo,Quin monument de l'antiga Roma era un amfiteatre per a combats de gladiadors?,Colosseu,Panteó,Circ Màxim,Fòrum Romà
 ¿Qué navegante portugués dio nombre al océano Pacífico?,,Fernando de Magallanes,Quin navegant portuguès va donar nom a l'oceà Pacífic?,Ferran Magallanes,Vasco da Gama,Bartolomeu Dias,Pedro Álvares Cabral
 "¿Qué liga comercial medieval unió ciudades del norte de Europa como Lübeck, Hamburgo y Bergen?",,Liga Hanseática,"Quina lliga comercial medieval va unir ciutats del nord d'Europa com Lübeck, Hamburg i Bergen?",Lliga Hanseàtica,Lliga de Delos,Lliga Llombarda,Lliga de Cambrai
-¿Cuál es el planeta más pequeño del sistema solar?,,Mercurio,Quin és el planeta més petit del sistema solar?,Mercuri,Mart,Venus,Plutó
 ¿Qué instrumento usa el médico para escuchar el corazón y los pulmones?,,Estetoscopio,Quin instrument fa servir el metge per escoltar el cor i els pulmons?,Estetoscopi,Otoscopi,Tensiòmetre,Termòmetre
 ¿Cuál es el planeta más denso del sistema solar?,,Tierra,Quin és el planeta més dens del sistema solar?,Terra,Mercuri,Venus,Júpiter
 ¿En qué ciudad está el Museo del Louvre?,,París,A quina ciutat és el Museu del Louvre?,París,Londres,Roma,Madrid
@@ -2761,7 +2739,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué diosa griega personifica la venganza y el castigo contra la soberbia de los mortales?,,Némesis,Quina deessa grega personifica la venjança i el càstig contra la supèrbia dels mortals?,Nèmesi,Iris,Hebe,Hèstia
 ¿Qué diosa nórdica custodia las manzanas que mantienen jóvenes a los dioses?,,Idunn,Quina deessa nòrdica custodia les pomes que mantenen joves els déus?,Idunn,Frigg,Sif,Skadi
 ¿Qué dispositivo reparte la conexión a internet entre los aparatos de una casa por wifi?,,Router,Quin dispositiu reparteix la connexió a internet entre els aparells d'una casa per wifi?,Encaminador (router),Escàner,Projector,Disc dur
-¿Qué red social tiene como logotipo una cámara y nació para compartir fotos?,,Instagram,Quina xarxa social té com a logotip una càmera i va néixer per compartir fotos?,Instagram,LinkedIn,Telegram,Reddit
 "¿Cómo se llama la aeronave sin piloto a bordo, dirigida por control remoto, que se usa mucho para grabar vídeos aéreos?",,Dron,"Com s'anomena l'aeronau sense pilot a bord, dirigida per control remot, que s'usa molt per gravar vídeos aeris?",Dron,Globus aerostàtic,Planador,Dirigible
 ¿Qué palabra secreta se suele pedir junto al nombre de usuario para entrar en una cuenta?,,Contraseña,Quina paraula secreta se sol demanar amb el nom d'usuari per entrar en un compte?,Contrasenya,Galeta (cookie),Navegador,Emoticona
 ¿Qué tipo de conector es el habitual para enviar imagen y sonido digitales a un televisor actual?,,HDMI,Quin tipus de connector és l'habitual per enviar imatge i so digitals a un televisor actual?,HDMI,VGA,Euroconnector,RCA
@@ -2972,7 +2949,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Quién pintó «El nacimiento de Venus»?,,Sandro Botticelli,Qui va pintar «El naixement de Venus»?,Sandro Botticelli,Leonardo da Vinci,Rafael Sanzio,Ticià
 ¿Qué obra de Claude Monet dio nombre al impresionismo?,,"Impresión, sol naciente",Quina obra de Claude Monet va donar nom a l'impressionisme?,"Impressió, sol naixent",Els nenúfars,La catedral de Rouen,Dona amb para-sol
 ¿Qué arquitecto diseñó la pirámide de cristal del Museo del Louvre?,,I. M. Pei,Quin arquitecte va dissenyar la piràmide de vidre del Museu del Louvre?,I. M. Pei,Norman Foster,Frank Gehry,Le Corbusier
-¿Quién escribió «El Principito»?,,Antoine de Saint-Exupéry,Qui va escriure «El Petit Príncep»?,Antoine de Saint-Exupéry,Jules Verne,Albert Camus,Victor Hugo
 ¿Qué rey mandó construir el Taj Mahal en memoria de su esposa?,,Shah Jahan,Quin rei va manar construir el Taj Mahal en memòria de la seva esposa?,Shah Jahan,Akbar,Aurangzeb,Babur
 ¿En qué ciudad nació el pintor Pablo Picasso?,,Málaga,En quina ciutat va néixer el pintor Pablo Picasso?,Màlaga,Barcelona,Madrid,Sevilla
 ¿En qué ciudad catalana nació Salvador Dalí?,,Figueres,En quina ciutat catalana va néixer Salvador Dalí?,Figueres,Girona,Cadaqués,Reus
@@ -3072,7 +3048,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué idioma es el oficial de Brasil?,,Portugués,Quin idioma és l'oficial del Brasil?,Portuguès,Castellà,Anglès,Francès
 ¿Cuál de estos idiomas se escribe de derecha a izquierda?,,Árabe,Quin d'aquests idiomes s'escriu de dreta a esquerra?,Àrab,Rus,Hindi,Japonès
 ¿Qué idioma es la lengua oficial federal de Etiopía?,,Amhárico,Quin idioma és la llengua oficial federal d'Etiòpia?,Amhàric,Suahili,Somali,Wòlof
-¿Qué idioma se habla en Indonesia como lengua oficial?,,Indonesio,Quin idioma es parla a Indonèsia com a llengua oficial?,Indonesi,Malai,Javanès,Tagal
 ¿Qué alfabeto se utiliza para escribir el hindi?,,Devanagari,Quin alfabet s'utilitza per escriure l'hindi?,Devanagari,Ciríl·lic,Àrab,Hangul
 ¿Qué idioma se habla en Islandia?,,Islandés,Quin idioma es parla a Islàndia?,Islandès,Danès,Noruec,Finès
 "¿A qué familia lingüística pertenecen el español, el catalán y el italiano?",,Lenguas romances,"A quina família lingüística pertanyen el castellà, el català i l'italià?",Llengües romàniques,Llengües germàniques,Llengües eslaves,Llengües celtes
@@ -3274,3 +3249,32 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué selección ganó el Mundial de rugby de 2023?,,Sudáfrica,Quina selecció va guanyar el Mundial de rugbi del 2023?,Sud-àfrica,Nova Zelanda,Anglaterra,França
 ¿Qué selección ganó la Copa América de 2024?,,Argentina,Quina selecció va guanyar la Copa Amèrica del 2024?,Argentina,Colòmbia,Brasil,Uruguai
 ¿Cuál es la capital de Suecia?,,Estocolmo,Quina és la capital de Suècia?,Estocolm,Göteborg,Malmö,Uppsala
+¿En qué año se firmó el Tratado de Tordesillas entre Castilla y Portugal?,,1494,En quin any es va signar el Tractat de Tordesillas entre Castella i Portugal?,1494,1492,1496,1500
+¿Qué novela de Gabriel García Márquez narra la historia de la familia Buendía?,,Cien años de soledad,Quina novel·la de Gabriel García Márquez narra la història de la família Buendía?,Cent anys de solitud,L'amor en temps del còlera,Crònica d'una mort anunciada,La fullaraca
+¿Cuál es la capital de Kazajistán?,,Astaná,Quina és la capital del Kazakhstan?,Astanà,Almati,Taixkent,Bixkek
+"¿Qué antigua civilización construyó la ciudad de Petra, excavada en roca?",,Nabateos,"Quina antiga civilització va construir la ciutat de Petra, excavada a la roca?",Nabateus,Fenicis,Hitites,Assiris
+¿En qué ciudad se celebrarán los Juegos Olímpicos de verano de 2028?,,Los Ángeles,En quina ciutat se celebraran els Jocs Olímpics d'estiu del 2028?,Los Angeles,París,Brisbane,Londres
+¿De qué región española es típica la fabada?,,Asturias,De quina regió espanyola és típica la fabada?,Astúries,Galícia,País Basc,Navarra
+¿Cuál es el ave más grande del mundo?,,Avestruz,Quin és l'ocell més gran del món?,Estruç,Ému,Còndor,Albatros
+"¿Qué significa ""kiitos"" en finés?",,Gracias,"Què vol dir ""kiitos"" en finès?",Gràcies,Hola,Adéu,Perdó
+"¿A cuántos kelvin hierve el agua al nivel del mar, aproximadamente?",,373,"A quants kelvin bull l'aigua a nivell del mar, aproximadament?",373,273,173,473
+"¿Qué actriz interpreta a Eleven en la serie ""Stranger Things""?",,Millie Bobby Brown,"Quina actriu interpreta Eleven a la sèrie ""Stranger Things""?",Millie Bobby Brown,Sadie Sink,Natalia Dyer,Winona Ryder
+¿Qué película de Amenábar ganó el Óscar a la mejor película de habla no inglesa en 2005?,,Mar adentro,Quina pel·lícula d'Amenábar va guanyar l'Oscar a la millor pel·lícula de parla no anglesa el 2005?,Mar endins,Els altres,Volver,Cel·la 211
+¿Cuál es la isla más grande del mar Mediterráneo?,,Sicilia,Quina és l'illa més gran de la mar Mediterrània?,Sicília,Sardenya,Xipre,Mallorca
+¿De qué país africano es capital Nairobi?,,Kenia,De quin país africà és capital Nairobi?,Kenya,Tanzània,Uganda,Etiòpia
+¿Qué país tiene por capital Ulán Bator?,,Mongolia,Quin país té per capital Ulan Bator?,Mongòlia,Kirguizistan,Turkmenistan,Nepal
+¿Quién fue el primer atleta en correr los 100 metros lisos en menos de 10 segundos con cronometraje eléctrico oficial?,,Jim Hines,Qui va ser el primer atleta a córrer els 100 metres llisos en menys de 10 segons amb cronometratge elèctric oficial?,Jim Hines,Carl Lewis,Bob Hayes,Usain Bolt
+"¿Qué álbum de Rosalía publicado en 2022 incluye el tema ""Saoko""?",,Motomami,"Quin àlbum de Rosalia publicat el 2022 inclou el tema ""Saoko""?",Motomami,El mal querer,Los Ángeles,Lux
+¿Qué país es el mayor productor mundial de aceite de oliva?,,España,Quin país és el major productor mundial d'oli d'oliva?,Espanya,Itàlia,Grècia,Tunísia
+"¿Qué cereal se usa para elaborar el plato tradicional de Escocia llamado ""haggis"" junto con las vísceras de oveja?",,Avena,"Quin cereal s'utilitza per elaborar el plat tradicional d'Escòcia anomenat ""haggis"" juntament amb les vísceres d'ovella?",Civada,Ordi,Blat,Blat de moro
+"¿Qué significa la ""R"" de ""RAM"" en la memoria de un ordenador?",,Random (acceso aleatorio),"Què significa la ""R"" de ""RAM"" a la memòria d'un ordinador?",Random (accés aleatori),Read (lectura),Rapid (ràpida),Remote (remota)
+"¿De qué país es la serie de ciencia ficción ""Dark"" de Netflix?",,Alemania,"De quin país és la sèrie de ciència-ficció ""Dark"" de Netflix?",Alemanya,Dinamarca,Suècia,Àustria
+"¿Qué significa la palabra danesa ""hygge""?",,Ambiente acogedor y reconfortante,"Què significa la paraula danesa ""hygge""?",Ambient acollidor i reconfortant,Festa d'hivern,Silenci absolut,Ordre i neteja
+¿Cómo se llama el reino de los muertos gobernado por la diosa Hel en la mitología nórdica?,,Helheim,Com es diu el regne dels morts governat per la deessa Hel en la mitologia nòrdica?,Helheim,Midgard,Jötunheim,Vanaheim
+¿Qué criatura del folclore irlandés anuncia una muerte con sus lamentos?,,Banshee,Quina criatura del folklore irlandès anuncia una mort amb els seus laments?,Banshee,Leprechaun,Kelpie,Selkie
+¿Qué bandido de la mitología griega ajustaba a sus víctimas a la medida de su cama de hierro?,,Procusto,Quin bandoler de la mitologia grega ajustava les víctimes a la mesura del seu llit de ferro?,Procust,Escirón,Sinis,Cerció
+¿Qué criatura de barro del folclore judío cobra vida mediante palabras sagradas?,,Golem,Quina criatura de fang del folklore jueu cobra vida mitjançant paraules sagrades?,Gòlem,Dibuk,Homuncle,Ghoul
+"¿Qué pintor estadounidense es el máximo representante del ""dripping"", goteando pintura sobre el lienzo?",,Jackson Pollock,"Quin pintor nord-americà és el màxim representant del ""dripping"", degotant pintura sobre el llenç?",Jackson Pollock,Mark Rothko,Edward Hopper,Andy Warhol
+"¿Qué arquitecto renacentista proyectó la cúpula de la catedral de Santa Maria del Fiore, en Florencia?",,Filippo Brunelleschi,"Quin arquitecte renaixentista va projectar la cúpula de la catedral de Santa Maria del Fiore, a Florència?",Filippo Brunelleschi,Leon Battista Alberti,Miquel Àngel,Donato Bramante
+"¿Qué matemático griego, autor de ""Los Elementos"", es considerado el padre de la geometría?",,Euclides,"Quin matemàtic grec, autor dels ""Elements"", és considerat el pare de la geometria?",Euclides,Pitàgores,Arquimedes,Tales de Milet
+"¿Qué pequeño marsupial australiano, famoso por parecer sonreír, vive en la isla de Rottnest?",,Quokka,"Quin petit marsupial australià, famós perquè sembla somriure, viu a l'illa de Rottnest?",Quokka,Wombat,Numbat,Bilby
