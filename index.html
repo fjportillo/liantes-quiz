@@ -118,6 +118,13 @@
   .ans.wrong{border-color:var(--bad);background:rgba(239,75,79,.13)}
   .ans.wrong .k{background:var(--bad);color:#1a0607}
   .ans:disabled{cursor:default}
+  .ans.hint{border-color:#ffc83d;background:rgba(255,200,61,.14);box-shadow:0 0 14px rgba(255,200,61,.45)}
+  .ans.out{display:none}
+  .coins-btn{margin-top:10px;width:100%}
+  .coins-pan{margin-top:12px;border:2px solid #ffc83d;border-radius:14px;padding:14px;background:rgba(255,200,61,.08)}
+  .coins-pan .ct{font-weight:800;margin-bottom:4px}.coins-pan .cs{font-size:13px;color:var(--muted);margin-bottom:10px}
+  .coins-pan .btn{width:100%;margin-top:8px}.coins-pan .cc{float:right;font-weight:900;color:#ffc83d;font-size:22px}
+  .coins-line{margin:8px 0;font-size:14px;color:var(--muted);text-align:center}.coins-line b{color:#ffc83d}
   .feedback{margin-top:16px;min-height:28px;font-family:"Red Hat Display";font-weight:800;font-size:18px;text-transform:uppercase;letter-spacing:1px}
   .feedback.ok{color:var(--ok)} .feedback.bad{color:var(--bad)}
   .next{display:flex;justify-content:flex-end}
@@ -587,6 +594,7 @@
       <button id="btn-champ" class="btn block cb-btn" data-t>Jugar el campeonato</button>
       <button id="btn-practica" class="cb-link" type="button" data-t>🎸 Práctica (no puntúa)</button>
     </div>
+    <div class="coins-line hidden" id="coins-line"></div>
     <input id="name" type="hidden">
     <div class="logged" id="logged"><span data-t>🔒 Jugando como</span> <b id="logged-name"></b> <span class="logged-lv" id="logged-lv"></span><button class="report-link" id="btn-logout" type="button" data-t>Cambiar de usuario</button></div>
     <div id="practice-panel">
@@ -655,6 +663,10 @@
       </div>
       <div class="visual hidden" id="visual"></div>
       <div class="answers" id="answers"></div>
+      <button id="btn-coins" class="btn ghost sm coins-btn hidden" type="button"></button>
+      <div id="coins-pan" class="coins-pan hidden"><span class="cc" id="coins-cc">10</span><div class="ct" data-t>🪙 Elige un comodín</div>
+        <div class="cs" data-t>Si se acaba el tiempo sin elegir, la pregunta cuenta como fallada.</div>
+        <button id="cx-q2" class="btn sm" type="button"></button><button id="cx-ver" class="btn sm" type="button"></button></div>
       <div class="feedback" id="feedback"></div>
       <button class="report-link hidden" id="btn-report" type="button" data-t>⚠️ ¿Ves algún error en esta pregunta? Repórtalo</button>
       <div class="next"><button id="btn-cancel" class="btn link sm" title="Abandonar (Esc)" data-t data-t-title>✕ Abandonar</button><button id="btn-next" class="btn hidden" data-t>Siguiente</button></div>
@@ -826,7 +838,7 @@
   <p class="small muted" style="font-size:11px;opacity:.7" data-t>Esta web recoge estadísticas anónimas de uso, sin cookies ni datos personales.</p>
 </footer>
 
-<script src="i18n/ui.js?v=dcc0261d"></script>
+<script src="i18n/ui.js?v=4125adf8"></script>
 <script>
 /* =====================================================================
    CONFIGURACIÓN
@@ -1176,7 +1188,7 @@ function esc(s){ return s.replace(/[&<>"']/g, m => ({"&":"&amp;","<":"&lt;",">":
 
 function show(id){ if (id === "scr-start" && typeof isLogged === "function" && !isLogged()) id = "scr-login";
   if (id === "scr-login" && typeof Login === "object") Login.reset();
-  if (id === "scr-start" && typeof refreshLogin === "function") setTimeout(() => { refreshLogin(); Reto.refresh(); }, 0); ["scr-login","scr-start","scr-game","scr-end","scr-hof","scr-profile"].forEach(s => $(s).classList.toggle("hidden", s !== id)); document.body.classList.toggle("playing", id === "scr-game"); window.scrollTo(0,0); }
+  if (id === "scr-start" && typeof refreshLogin === "function") setTimeout(() => { refreshLogin(); Reto.refresh(); if (Coins) Coins.refresh(); }, 0); ["scr-login","scr-start","scr-game","scr-end","scr-hof","scr-profile"].forEach(s => $(s).classList.toggle("hidden", s !== id)); document.body.classList.toggle("playing", id === "scr-game"); window.scrollTo(0,0); }
 
 function store(key, val){ key = STORE_PREFIX + key; try{ if (val === undefined) return JSON.parse(localStorage.getItem(key)); localStorage.setItem(key, JSON.stringify(val)); }catch(e){ return null; } }
 
@@ -1432,6 +1444,7 @@ function renderQuestion(){
   $("btn-report").classList.add("hidden");
   $("qcard").classList.remove("pop"); void $("qcard").offsetWidth; $("qcard").classList.add("pop");
   if (game.mode === "reto") Reto.saveProgress(true);
+  game.cx = null; game.cxFail = false; Coins.close(); Coins.offer();
   startTimer();
 }
 
@@ -1440,7 +1453,7 @@ function startTimer(){ resumeTimer(SECONDS_PER_QUESTION); }
 function answer(k){
   if (game.answered === game.i) return;
   game.answered = game.i;
-  clearInterval(timerId);
+  clearInterval(timerId); Coins.close(); $("btn-coins").classList.add("hidden");
   const q = game.list[game.i];
   const btns = [...$("answers").querySelectorAll(".ans")];
   btns.forEach(b => b.disabled = true);
@@ -1450,13 +1463,14 @@ function answer(k){
   const dc = game.det[q.cat || "Otras"] = game.det[q.cat || "Otras"] || [0, 0];
   dc[1]++;
   game.grid.push(k === correctK ? "🟩" : k < 0 ? "⬛" : "🟥");
-  Skill.update(norm(game.name), k === correctK);
+  if (!game.cx) Skill.update(norm(game.name), k === correctK);
   if (game.auto) game.auto.lvl = k === correctK ? Math.min(2, game.auto.lvl + 0.5) : Math.max(0, game.auto.lvl - 0.75);
   if (k === correctK){
     dc[0]++;
     game.ok++; game.streak++; game.best = Math.max(game.best, game.streak);
     let pts = basePoints(q) + Math.round(game.left) * POINTS_PER_SECOND;
     if (game.streak >= 3) pts += STREAK_BONUS;
+    if (game.cx === "q2") pts = Math.round(basePoints(q) / 2); else if (game.cx === "ver") pts = 0;      // con comodín: sin bonus de tiempo ni racha
     game.score += pts;
     fb.textContent = T("¡Correcto! +{pts}", {pts}) + (game.streak >= 3 ? "  " + T("🔥 Racha de {n}", {n: game.streak}) : "");
     fb.className = "feedback ok";
@@ -1464,7 +1478,7 @@ function answer(k){
     game.streak = 0;
     if (k >= 0) btns[k].classList.add("wrong");
     game.misses.push({qref: q, q: q.q, vis: q.vis, c: q.c, y: k >= 0 ? q.options[k] : T("Sin respuesta (tiempo agotado)")});
-    fb.textContent = k < 0 ? T("¡Se acabó el tiempo!") : T("¡Fallo!");
+    fb.textContent = game.cxFail ? T("Sin comodín a tiempo: pregunta fallada") : k < 0 ? T("¡Se acabó el tiempo!") : T("¡Fallo!");
     fb.className = "feedback bad";
     $("qcard").classList.remove("shake"); void $("qcard").offsetWidth; $("qcard").classList.add("shake");
   }
@@ -1515,7 +1529,7 @@ function finish(){
                   mode: game.mode === "reto" ? "reto" : (game.kind || game.mode), racha: game.best, det: game.det, grid: game.grid.join("")};
   game.result = {score: game.score, ok: game.ok, total, best: game.best, pct, verdict: $("verdict").textContent, name: game.name,
                  mode: game.mode, kind: game.kind, cat: game.cat, diff: game.diff, grid: game.grid.slice(), day: game.day, num: game.num, pos: null};
-  if (isReto){ Reto.saveDone(game.result); Reto.refresh(); }
+  if (isReto){ Reto.saveDone(game.result); Reto.refresh(); setTimeout(() => Coins.refresh(true), 4000); }
   $("end-grid").textContent = isReto ? game.grid.join("") : "";
   $("end-grid").classList.toggle("hidden", !isReto);
   requestAnimationFrame(() => encajar($("end-grid")));
@@ -1837,7 +1851,55 @@ $("modal-no").addEventListener("click", () => closeModal(false));
 $("modal").addEventListener("click", e => { if (e.target.id === "modal") closeModal(false); });
 
 /* ---------- Abandonar partida ---------- */
+/* Porticoins: +10 por día con reto jugado, −25 % del saldo por día sin jugarlo (se calcula en el servidor). Comodines en partidas normales. */
+var Coins = {
+  saldo: null, costes: {quitar2: 15, ver: 30}, abierto: false, iv: null,
+  cred(){ const k = norm((game && game.name) || ($("name").value || "")); return k ? {k, pin: pins()[k]} : null; },
+  async refresh(quiet){
+    const c = this.cred(); if (!c || !c.pin || !HOF.online) return;
+    try{ const r = await rpcCall("pc_estado", {p_clave: c.k, p_pin: c.pin}); if (!r || r.error) return;
+      this.saldo = r.saldo; if (r.costes) this.costes = r.costes;
+      if (r.perdido > 0 && !quiet) toast(T("🪙 Ayer no jugaste el reto: pierdes un 25 % de tus Porticoins (−{n})", {n: r.perdido}));
+      this.line(r); }catch(e){}
+  },
+  line(r){ const l = $("coins-line"); if (!l || this.saldo == null) return;
+    l.innerHTML = "🪙 <b>" + this.saldo + "</b> Porticoins · " + (r && r.hoy ? T("hoy ya has sumado · −25 % por cada día sin jugar el reto") : T("juega el reto de hoy para sumar 10 (−25 % por cada día sin jugarlo)")); l.classList.remove("hidden"); },
+  offer(){ const b = $("btn-coins"); if (!b) return;
+    const ok = game && game.mode !== "reto" && this.saldo != null && this.saldo >= this.costes.quitar2 && HOF.online;
+    b.classList.toggle("hidden", !ok); if (ok) b.textContent = T("🪙 Usar Porticoins ({n})", {n: this.saldo}); },
+  open(){
+    if (this.abierto || !game || game.answered === game.i) return;
+    this.abierto = true; clearInterval(timerId); game.pausedLeft = game.left;
+    $("btn-coins").classList.add("hidden"); $("coins-pan").classList.remove("hidden");
+    const a = $("cx-q2"), v = $("cx-ver");
+    a.textContent = T("Quitar 2 opciones ({n} 🪙)", {n: this.costes.quitar2}); v.textContent = T("Ver la respuesta correcta ({n} 🪙)", {n: this.costes.ver});
+    a.disabled = this.saldo < this.costes.quitar2; v.disabled = this.saldo < this.costes.ver;
+    let t = 10; $("coins-cc").textContent = t;
+    this.iv = setInterval(() => { t--; $("coins-cc").textContent = Math.max(0, t);
+      if (t <= 0){ this.close(); game.cxFail = true; answer(-1); } }, 1000);
+  },
+  close(){ clearInterval(this.iv); this.abierto = false; $("coins-pan").classList.add("hidden"); },
+  async use(tipo){
+    const c = this.cred(); if (!this.abierto || !c) return;
+    $("cx-q2").disabled = $("cx-ver").disabled = true;
+    let r; try{ r = await rpcCall("pc_gastar", {p_clave: c.k, p_pin: c.pin, p_tipo: tipo}); }catch(e){ r = {error: "red"}; }
+    if (!this.abierto) return;                                   // el tiempo ya se había agotado
+    if (!r || !r.ok){ toast(r && r.error === "saldo" ? T("No tienes Porticoins suficientes") : T("No se pudo usar el comodín. Inténtalo de nuevo."));
+      if (r && r.saldo != null) this.saldo = r.saldo;
+      $("cx-q2").disabled = this.saldo < this.costes.quitar2; $("cx-ver").disabled = this.saldo < this.costes.ver; return; }
+    this.saldo = r.saldo; this.line();
+    const q = game.list[game.i], btns = [...$("answers").querySelectorAll(".ans")], ck = q.options.indexOf(q.c);
+    if (tipo === "quitar2"){ shuffle(btns.map((b, i) => i).filter(i => i !== ck)).slice(0, 2).forEach(i => { btns[i].classList.add("out"); btns[i].disabled = true; }); game.cx = "q2"; }
+    else { btns[ck].classList.add("hint"); game.cx = "ver"; }
+    this.close(); resumeTimer(game.pausedLeft);
+  }
+};
+$("btn-coins").addEventListener("click", () => Coins.open());
+$("cx-q2").addEventListener("click", () => Coins.use("quitar2"));
+$("cx-ver").addEventListener("click", () => Coins.use("ver"));
+
 async function cancelGame(){
+  if (Coins.abierto) return;
   const wasRunning = game.answered !== game.i;
   if (wasRunning){ clearInterval(timerId); game.pausedLeft = game.left; }
   const ok = await askConfirm(game.mode === "reto" ? T("¿Abandonar el reto de hoy?") : T("¿Abandonar la partida?"),
