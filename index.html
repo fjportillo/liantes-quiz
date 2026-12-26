@@ -838,7 +838,7 @@
   <p class="small muted" style="font-size:11px;opacity:.7" data-t>Esta web recoge estadísticas anónimas de uso, sin cookies ni datos personales.</p>
 </footer>
 
-<script src="i18n/ui.js?v=4125adf8"></script>
+<script src="i18n/ui.js?v=532095ab"></script>
 <script>
 /* =====================================================================
    CONFIGURACIÓN
@@ -1863,7 +1863,7 @@ var Coins = {
       this.line(r); }catch(e){}
   },
   line(r){ const l = $("coins-line"); if (!l || this.saldo == null) return;
-    l.innerHTML = "🪙 <b>" + this.saldo + "</b> Porticoins · " + (r && r.hoy ? T("hoy ya has sumado · −25 % por cada día sin jugar el reto") : T("juega el reto de hoy para sumar 10 (−25 % por cada día sin jugarlo)")); l.classList.remove("hidden"); },
+    l.innerHTML = "🪙 <b>" + this.saldo + "</b> Porticoins · " + (r && r.hoy ? T("hoy ya has sumado · −25 % por cada día sin jugar el reto") : T("juega el reto de hoy para sumar 5 (−25 % por cada día sin jugarlo)")); l.classList.remove("hidden"); },
   offer(){ const b = $("btn-coins"); if (!b) return;
     const ok = game && game.mode !== "reto" && this.saldo != null && this.saldo >= this.costes.quitar2 && HOF.online;
     b.classList.toggle("hidden", !ok); if (ok) b.textContent = T("🪙 Usar Porticoins ({n})", {n: this.saldo}); },

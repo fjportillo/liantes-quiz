@@ -41,7 +41,7 @@ grant select on public.hall_of_fame to anon, authenticated;
 -- Para empezar una temporada nueva (borra TODAS las puntuaciones), ejecuta solo:
 --   truncate public.partidas;
 
--- ===== Porticoins (constancia): +10 por cada día con reto jugado; -25 % del saldo por cada día sin jugarlo =====
+-- ===== Porticoins (constancia): +5 por cada día con reto jugado; -25 % del saldo por cada día sin jugarlo =====
 -- Se calcula de forma perezosa al consultar el saldo (idempotente). Solo accesible mediante RPC con PIN.
 create table if not exists public.porticoins (
   clave text primary key,
@@ -63,7 +63,7 @@ begin
   s := r.saldo;
   for d in select generate_series(greatest(r.ref + 1, hoy - 60), hoy, interval '1 day')::date loop
     select exists(select 1 from retos where clave = p_clave and fecha = d) into jug;
-    if jug then s := s + 10; gan := gan + 10;
+    if jug then s := s + 5; gan := gan + 5;
     elsif d < hoy then per := per + (s - floor(s * 0.75)::int); s := floor(s * 0.75)::int;
     end if;
   end loop;
