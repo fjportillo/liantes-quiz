@@ -2509,7 +2509,7 @@ const Profile = (() => {
             pct: next ? Math.min(100, Math.round((pts - base) / (next[0] - base) * 100)) : 100};
   }
   /* Títulos propios de cada reto especial: fecha → [icono, título, descripción]. Se dan solos a quien saca 10 de 10 ese día. */
-  const TITULOS_ESPECIALES = /*#cfg:TITULOS_ESPECIALES*/{"2026-12-19": ["🧴", "Laka Master", "10 de 10 en el reto especial Hair Metal"]};
+  const TITULOS_ESPECIALES = /*#cfg:TITULOS_ESPECIALES*/{"2026-12-19": ["🧴", "Laka Master", "10 de 10 en el reto especial Hair Metal"], "2026-12-31": ["🔮", "Oráculo 2026", "10 de 10 en el reto especial Fin de Año 2026"]};
   Object.entries(TITULOS_ESPECIALES).forEach(([f, [ic, t, d]]) => BADGES_ES.push([ic, t, d, p => (p.fechas_reto_perfectas || []).includes(f), G_RETO]));
   BADGES_ES.forEach(b => { if (ICONOS_LOGROS[b[1]]) b[0] = ICONOS_LOGROS[b[1]]; });   // iconos propios de cada quiz
   const BADGES = BADGES_ES.map(([ic, t, d, f, g]) => [ic, T(t), T(d), f, g]);

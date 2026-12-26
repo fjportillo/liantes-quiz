@@ -1,0 +1,46 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1350px;background:#07070f;color:#ecebe6;font-family:"Inter Display","Inter",sans-serif;overflow:hidden;position:relative}
+#pat{position:absolute;inset:0;width:1080px;height:1350px}
+.shade{position:absolute;inset:0;background:radial-gradient(760px 560px at 50% 40%,rgba(8,8,12,.86),rgba(8,8,12,.55) 70%,rgba(8,8,12,.2)),linear-gradient(rgba(8,8,12,.55),transparent 22%,transparent 70%,rgba(8,8,12,.7))}
+.wrap{position:absolute;inset:0;padding:60px 72px 0;display:flex;flex-direction:column;align-items:center;text-align:center}
+header{display:flex;align-items:center;gap:26px;align-self:flex-start;background:rgba(8,8,12,.82);padding:12px 30px 12px 12px;border-radius:70px}
+header img{width:118px;height:118px;border-radius:50%;box-shadow:0 0 0 4px #2b2c30}
+.pre{font-weight:700;letter-spacing:6px;font-size:21px;color:#b4b4ae;text-transform:uppercase;text-align:left}
+.sub{font-weight:900;font-size:44px;text-transform:uppercase;text-align:left;margin-top:4px;line-height:1}
+.sub span{color:#e0362f}
+.hm{margin-top:54px;font-weight:900;text-transform:uppercase;line-height:.9;letter-spacing:2px;font-size:200px;color:#ffc83d;
+ text-shadow:0 0 6px #fff1b8,0 0 22px #ffc83d,0 0 54px #ffc83d,0 0 110px rgba(255,200,61,.75)}
+.hm div:nth-child(2){margin-top:34px;font-size:290px;letter-spacing:-2px}
+.date{margin-top:40px;background:#1d1e20;border:2px solid #313236;padding:12px 30px;font-weight:800;font-size:32px;letter-spacing:1px}
+.date b{color:#ffc83d}
+.hard{margin-top:26px;font-weight:900;font-size:58px;text-transform:uppercase;color:#fff;background:#d6372f;padding:8px 34px;transform:rotate(-2deg);box-shadow:0 8px 0 #7d1612;letter-spacing:2px}
+.hard-s{margin-top:22px;font-size:30px;font-weight:700;color:#ecebe6;background:rgba(8,8,12,.88);padding:8px 24px}
+.master{position:absolute;left:72px;right:72px;bottom:150px;border:3px solid #ffc83d;background:rgba(8,10,8,.93);padding:20px 28px 22px;text-align:center;box-shadow:0 0 28px rgba(255,200,61,.35),inset 0 0 28px rgba(255,200,61,.08)}
+.master .k{font-weight:800;font-size:28px;letter-spacing:2px;color:#d8d8d2;text-transform:uppercase}
+.master .t{font-weight:900;font-size:76px;text-transform:uppercase;line-height:1;margin-top:4px;color:#ffc83d;text-shadow:0 0 18px rgba(255,200,61,.8)}
+.master .s{font-weight:600;font-size:27px;color:#d8d8d2;margin-top:6px}
+footer{position:absolute;left:0;right:0;bottom:0;background:#e0362f;color:#fff;padding:30px 72px;display:flex;justify-content:space-between;align-items:center}
+footer .c{font-weight:900;font-size:36px;text-transform:uppercase;letter-spacing:1px}
+footer .u{font-weight:700;font-size:26px}
+</style></head><body>
+<svg id="pat" viewBox="0 0 1080 1350" xmlns="http://www.w3.org/2000/svg"><g id="g"></g></svg>
+<div class="shade"></div>
+<div class="wrap">
+<header><img src="logo.png"><div><div class="pre">Liantes Quiz Metalero</div><div class="sub">Reto especial <span>#43</span></div></div></header>
+<div class="hm"><div style="word-spacing:24px">Fin de</div><div>Año</div></div>
+<div class="date">Jueves <b>31 de diciembre</b></div>
+<div class="hard">🎆 Solo 2026 🎆</div>
+<div class="hard-s">10 preguntas: todo lo que pasó este año en el rock y el metal</div>
+</div>
+<div class="master"><div class="k">Si sacas el 100 % consigues el título de</div><div class="t">🔮 Oráculo 2026 🔮</div><div class="s">Para los que no se perdieron nada de 2026</div></div>
+<footer><div class="c">¿Te atreves?</div><div class="u">fjportillo.github.io/liantes-quiz</div></footer>
+<script>
+const cols=["#ffc83d","#ff3fa4","#27e0ff","#a855ff","#ff7a1a","#ffffff"];
+let seed=11;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;let o="";
+for(let k=0;k<7;k++){const cx=100+rnd()*880,cy=80+rnd()*1150,R=70+rnd()*90,c=cols[k%cols.length],n=22;
+ for(let a=0;a<n;a++){const t=a/n*Math.PI*2,x1=cx+Math.cos(t)*R*.35,y1=cy+Math.sin(t)*R*.35,x2=cx+Math.cos(t)*R,y2=cy+Math.sin(t)*R;
+  o+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="5" stroke-linecap="round" opacity=".85"/><circle cx="${x2+Math.cos(t)*14}" cy="${y2+Math.sin(t)*14}" r="5" fill="${c}"/>`;}}
+for(let k=0;k<160;k++){o+=`<circle cx="${rnd()*1080}" cy="${rnd()*1350}" r="${2+rnd()*4}" fill="${cols[k%6]}" opacity=".7"/>`;}
+document.getElementById("g").innerHTML=o;
+</script></body></html>
