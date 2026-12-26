@@ -995,7 +995,25 @@ $("count").addEventListener("change", countHint);
 /* Novedades de diciembre: se muestran una vez en cada dispositivo */
 const NOVEDADES_DIC = /*#cfg:NOVEDADES_DIC*/true;   // aviso de las reglas nuevas del 1-12-2026
 function showNews(){
-  if (!NOVEDADES_DIC || !NEW_RULES || store("rmq-news-2026-12")) return;
+  const dic = NOVEDADES_DIC && NEW_RULES && !store("rmq-news-2026-12");
+  if (!dic){
+    if (store("rmq-news-porti")) return;                      // aviso de los Porticoins (26-12-2026), una vez por dispositivo
+    $("news-modal").dataset.k = "rmq-news-porti";
+    $("news-title").textContent = T("🪙 ¡Llegan los Porticoins!");
+    $("news-sub").textContent = T("Premiamos la constancia:");
+    const c = Coins.costes;
+    $("news-list").innerHTML = [
+      ["🪙", "<b>" + T("Suma") + "</b>: " + T("ganas 5 Porticoins por cada día que juegas el reto diario.")],
+      ["📉", "<b>" + T("Resta") + "</b>: " + T("cada día sin jugar el reto pierdes el 25 % de tu saldo.")],
+      ["🛒", "<b>" + T("Comodines") + "</b>: " + T("en campeonato y práctica puedes quitar 2 opciones ({a} 🪙) o ver la respuesta correcta ({b} 🪙).", {a: c.quitar2, b: c.ver})],
+      ["⏱️", "<b>" + T("10 segundos") + "</b>: " + T("al pulsar «Usar Porticoins» la pregunta se pausa; si no eliges un comodín a tiempo, cuenta como fallada.")],
+      ["⚖️", "<b>" + T("Ojo") + "</b>: " + T("con comodín ganas menos puntos (sin bonus de tiempo ni racha). No se pueden usar en el reto diario.")],
+    ].map(([ic, t]) => `<li><span class="ic">${ic}</span><span>${t}</span></li>`).join("");
+    $("news-ok").textContent = T("¡Vamos!");
+    $("news-modal").classList.remove("hidden"); document.body.classList.add("modal-open");
+    return;
+  }
+  $("news-modal").dataset.k = "rmq-news-2026-12";
   $("news-title").textContent = T("🤘 ¡Novedades en Liantes Quiz!");
   $("news-sub").textContent = T("Desde el 1 de diciembre cambian las reglas del ranking:");
   const items = [
@@ -1009,7 +1027,7 @@ function showNews(){
   $("news-ok").textContent = T("¡A liarla!");
   $("news-modal").classList.remove("hidden"); document.body.classList.add("modal-open");
 }
-$("news-ok").addEventListener("click", () => { store("rmq-news-2026-12", 1); $("news-modal").classList.add("hidden"); document.body.classList.remove("modal-open"); });
+$("news-ok").addEventListener("click", () => { const k = $("news-modal").dataset.k || "rmq-news-2026-12"; store(k, 1); $("news-modal").classList.add("hidden"); document.body.classList.remove("modal-open"); if (k !== "rmq-news-porti") setTimeout(showNews, 400); });
 /* Invitación a suscribirse al canal de YouTube: al abrir la app, una vez; si dice "ahora no", vuelve a preguntar a los 14 días */
 const YT_URL = /*#cfg:YT_URL*/"https://www.youtube.com/@PORTIQUIZ";
 const YT = {
