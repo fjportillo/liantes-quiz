@@ -124,7 +124,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué personaje de Nintendo es una bola rosa que absorbe enemigos?,,Kirby,Which Nintendo character is a pink ball who inhales enemies?,,,,
 ¿Qué dibujante belga creó a Tintín?,,Hergé,Which Belgian cartoonist created Tintin?,,,,
 ¿Qué toma Astérix para tener una fuerza sobrehumana?,,Poción mágica,What does Asterix drink to get superhuman strength?,Magic potion,Mead,Boar juice,Getafix's elixir
-¿Qué ficha del dominó es la más alta?,,Seis doble,Which domino is the highest?,Double six,Double five,Six-five,Double blank
 ¿Qué superhéroe es picado por una araña radiactiva?,,Spider-Man,Which superhero is bitten by a radioactive spider?,,,,
 ¿Qué juego de cartas coleccionables creó Richard Garfield en 1993?,,Magic: The Gathering,Which collectible card game did Richard Garfield create in 1993?,,,,
 ¿Qué juego de mesa consiste en resolver un asesinato en una mansión?,,Cluedo,Which board game is about solving a murder in a mansion?,,,,
@@ -338,7 +337,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Cuál es el lago más grande de África?,,Lago Victoria,What is the largest lake in Africa?,Lake Victoria,Lake Tanganyika,Lake Malawi,Lake Chad
 ¿Qué país tiene como capital Uagadugú?,,Burkina Faso,Which country has Ouagadougou as its capital?,Burkina Faso,Mali,Níger,Senegal
 ¿Cuál es el país sin salida al mar más grande del mundo?,,Kazajistán,What is the largest landlocked country in the world?,Kazakhstan,Mongolia,Chad,Bolivia
-¿Qué ciudad es la capital de Bolivia sede del Gobierno?,,La Paz,Which city is the seat of government of Bolivia?,La Paz,Sucre,Santa Cruz de la Sierra,Cochabamba
 ¿Cuál es el punto más bajo de la superficie terrestre emergida?,,Orillas del mar Muerto,What is the lowest point on dry land on Earth?,Shores of the Dead Sea,Death Valley,Qattara Depression,Afar Depression
 ¿Qué río es el más largo de Asia?,,Yangtsé,What is the longest river in Asia?,Yangtze,Mekong,Ganges,Yellow River
 ¿Cuál es la capital de Myanmar desde 2005?,,Naipyidó,What has been the capital of Myanmar since 2005?,Naypyidaw,Yangon,Mandalay,Bangkok
@@ -494,7 +492,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué arquitecto diseñó el Museo Guggenheim de Bilbao?,,Frank Gehry,Which architect designed the Guggenheim Museum in Bilbao?,Frank Gehry,Santiago Calatrava,Norman Foster,Rafael Moneo
 "¿Qué poeta escribió ""Campos de Castilla""?",,Antonio Machado,"Which poet wrote ""Campos de Castilla""?",Antonio Machado,Juan Ramón Jiménez,Miguel Hernández,Gustavo Adolfo Bécquer
 "¿Qué escritor francés escribió ""Los miserables""?",,Victor Hugo,"Which French writer wrote ""Les Misérables""?",Victor Hugo,Émile Zola,Gustave Flaubert,Honoré de Balzac
-"¿Qué pintor catalán es conocido por sus estrellas, lunas y colores primarios?",,Joan Miró,"Which Catalan painter is known for his stars, moons and primary colours?",Joan Miró,Ramon Casas,Antoni Tàpies,Santiago Rusiñol
 "¿Quién escribió ""La Divina Comedia""?",,Dante Alighieri,"Who wrote ""The Divine Comedy""?",Dante Alighieri,Petrarch,Boccaccio,Virgil
 "¿Qué escritor checo escribió ""La metamorfosis""?",,Franz Kafka,"Which Czech writer wrote ""The Metamorphosis""?",Franz Kafka,Milan Kundera,Bohumil Hrabal,Jaroslav Hašek
 "¿Qué pintor flamenco pintó ""El jardín de las delicias""?",,El Bosco,"Which Flemish painter painted ""The Garden of Earthly Delights""?",Hieronymus Bosch,Pieter Bruegel the Elder,Jan van Eyck,Rubens
@@ -567,11 +564,9 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué tenista estadounidense ganó 23 títulos individuales de Grand Slam?,,Serena Williams,Which American tennis player won 23 Grand Slam singles titles?,Serena Williams,Venus Williams,Martina Navratilova,Chris Evert
 "¿Qué deporte combina natación, ciclismo y carrera a pie?",,Triatlón,"Which sport combines swimming, cycling and running?",Triathlon,Modern pentathlon,Duathlon,Heptathlon
 ¿En qué ciudad se celebraron los Juegos Olímpicos de 2008?,,Pekín,In which city were the 2008 Olympic Games held?,Beijing,Athens,London,Sydney
-"¿Qué país ganó el primer Mundial de fútbol, en 1930?",,Uruguay,"Which country won the first football World Cup, in 1930?",Uruguay,Argentina,Brazil,Italy
 "¿Qué deporte practicaba la española Carolina Marín, campeona olímpica en 2016?",,Bádminton,"Which sport does Spain's Carolina Marín, 2016 Olympic champion, play?",Badminton,Table tennis,Judo,Taekwondo
 ¿Cuál es el Grand Slam de tenis que se juega sobre tierra batida?,,Roland Garros,Which tennis Grand Slam is played on clay?,Roland Garros,Wimbledon,Australian Open,US Open
 ¿En qué deporte compiten los equipos en la Copa América de vela?,,Vela,In which sport do teams compete for the America's Cup?,Sailing,Rowing,Canoeing,Surfing
-¿Qué futbolista portugués ha ganado cinco Balones de Oro?,,Cristiano Ronaldo,Which Portuguese footballer has won five Ballon d'Or awards?,Cristiano Ronaldo,Luís Figo,Eusébio,Deco
 ¿Qué piloto alemán ganó siete títulos de Fórmula 1 con Benetton y Ferrari?,,Michael Schumacher,Which German driver won seven Formula 1 titles with Benetton and Ferrari?,Michael Schumacher,Sebastian Vettel,Nico Rosberg,Ralf Schumacher
 "¿En qué deporte se realiza un ""slam dunk"" o mate?",,Baloncesto,In which sport do you perform a slam dunk?,Basketball,Volleyball,Handball,Baseball
 "¿Qué equipo de la NBA tiene como mascota y apodo a los ""Celtics""?",,Boston,"Which NBA team is nicknamed the ""Celtics""?",Boston,New York,Chicago,Philadelphia
@@ -702,11 +697,9 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 "¿Qué película española fue la primera en ganar el Óscar a la mejor película de habla no inglesa, en 1983?",,Volver a empezar,"Which Spanish film was the first to win the Oscar for Best Foreign Language Film, in 1983?",Begin the Beguine,Belle Époque,All About My Mother,The Sea Inside
 ¿Qué actriz tiene el récord de cuatro Óscar a la mejor actriz?,,Katharine Hepburn,Which actress holds the record of four Best Actress Oscars?,Katharine Hepburn,Meryl Streep,Ingrid Bergman,Bette Davis
 ¿Qué película de 1927 fue la primera película sonora con diálogos sincronizados?,,El cantor de jazz,Which 1927 film was the first feature with synchronised spoken dialogue?,The Jazz Singer,Sunrise,Wings,Metropolis
-¿En qué festival de cine se entrega la Palma de Oro?,,Cannes,At which film festival is the Palme d'Or awarded?,Cannes,Venice,Berlín,San Sebastián
 ¿Qué premio entrega el Festival de Berlín como máximo galardón?,,Oso de Oro,What is the top prize awarded at the Berlin Film Festival?,Golden Bear,Golden Lion,Golden Shell,Palme d'Or
 ¿Qué película catalana de Carla Simón ganó el Oso de Oro en 2022?,,Alcarràs,Which Carla Simón film won the Golden Bear in 2022?,Alcarràs,Summer 1993,Black Bread,Mediterraneo
 "¿Qué director catalán dirigió ""Pa negre"", ganadora de nueve premios Goya?",,Agustí Villaronga,"Which Catalan director made ""Black Bread"", winner of nine Goya awards?",Agustí Villaronga,Cesc Gay,Isabel Coixet,Ventura Pons
-¿Qué serie de David Lynch de 1990 gira en torno al asesinato de Laura Palmer?,,Twin Peaks,Which 1990 David Lynch series revolves around the murder of Laura Palmer?,Twin Peaks,The X-Files,Picket Fences,Northern Exposure
 "¿Qué director dirigió ""El séptimo sello"" (1957)?",,Ingmar Bergman,"Who directed ""The Seventh Seal"" (1957)?",Ingmar Bergman,Carl Theodor Dreyer,Federico Fellini,Michelangelo Antonioni
 ¿Qué película de Fellini muestra a Anita Ekberg en la Fontana de Trevi?,,La dolce vita,Which Fellini film shows Anita Ekberg in the Trevi Fountain?,La dolce vita,8½,La strada,Amarcord
 ¿Qué director dirigió la trilogía del dólar con Clint Eastwood?,,Sergio Leone,Who directed the Dollars Trilogy starring Clint Eastwood?,Sergio Leone,Sergio Corbucci,Don Siegel,John Ford
@@ -734,7 +727,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 "¿Qué banda de rock británica grabó ""The Dark Side of the Moon""?",,Pink Floyd,"Which British rock band recorded ""The Dark Side of the Moon""?",Pink Floyd,Led Zeppelin,Genesis,Deep Purple
 "¿Qué compositor italiano escribió la ópera ""La Traviata""?",,Giuseppe Verdi,"Which Italian composer wrote the opera ""La Traviata""?",Giuseppe Verdi,Giacomo Puccini,Gioachino Rossini,Vincenzo Bellini
 "¿Qué grupo sueco ganó Eurovisión en 1974 con ""Waterloo""?",,ABBA,"Which Swedish group won Eurovision in 1974 with ""Waterloo""?",ABBA,Roxette,Europe,Ace of Base
-¿Qué compositor polaco es famoso por sus nocturnos y polonesas para piano?,,Frédéric Chopin,Which Polish composer is famous for his piano nocturnes and polonaises?,Frédéric Chopin,Franz Liszt,Robert Schumann,Ignacy Paderewski
 "¿Qué cantante grabó el disco ""Purple Rain""?",,Prince,"Which singer recorded the album ""Purple Rain""?",Prince,Michael Jackson,Stevie Wonder,Lionel Richie
 ¿Cuántas sinfonías completó Beethoven?,,9,How many symphonies did Beethoven complete?,9,5,7,12
 "¿Qué cantante catalán es autor de ""Mediterráneo""?",,Joan Manuel Serrat,"Which Catalan singer wrote ""Mediterráneo""?",Joan Manuel Serrat,Lluís Llach,Raimon,Sisa
@@ -861,8 +853,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué tipo de memoria se borra al apagar el ordenador?,,RAM,Which type of memory is wiped when the computer is switched off?,RAM,ROM,Hard disk,SSD
 ¿Qué lenguaje de programación debe su nombre a un grupo de humor británico?,,Python,Which programming language is named after a British comedy group?,Python,Ruby,Perl,Java
 ¿Qué sistema operativo libre creó Linus Torvalds en 1991?,,Linux,Which free operating system did Linus Torvalds create in 1991?,Linux,Unix,MS-DOS,FreeBSD
-¿Qué compañía japonesa creó el Walkman en 1979?,,Sony,Which Japanese company created the Walkman in 1979?,Sony,Panasonic,Toshiba,JVC
-¿Qué tecnología usan los pagos con el móvil acercándolo al datáfono?,,NFC,Which technology do phone payments use when you tap the card reader?,NFC,Bluetooth,Infrared,GPS
 ¿Qué sonda de la NASA lanzada en 1977 es el objeto humano más lejano de la Tierra?,,Voyager 1,Which NASA probe launched in 1977 is the most distant human-made object from Earth?,Voyager 1,Pioneer 10,New Horizons,Voyager 2
 "¿Qué significan las siglas ""URL""?",,Uniform Resource Locator,"What does ""URL"" stand for?",Uniform Resource Locator,Universal Remote Link,Unified Routing Language,User Registration Log
 ¿Qué unidad equivale a 1.024 gigabytes?,,Terabyte,"Which unit is equal to 1,024 gigabytes?",Terabyte,Petabyte,Megabyte,Exabyte
@@ -920,7 +910,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Cómo se llama el proceso por el que una serpiente cambia de piel?,,Muda,What is the process of a snake shedding its skin called?,Moulting,Hibernation,Migration,Metamorphosis
 ¿Qué ave migratoria es símbolo de la llegada de la primavera y anida en campanarios?,,Cigüeña blanca,Which migratory bird heralds spring and nests on church towers?,White stork,Swallow,Crane,Flamingo
 ¿Cuántos corazones tiene una lombriz de tierra (arcos aórticos)?,,5,"How many ""hearts"" (aortic arches) does an earthworm have?",5,1,2,8
-¿Qué animal produce la seda?,,Gusano de seda,Which animal produces the silk used in textiles?,Silkworm,Orb-weaver spider,Clothes moth,Beetle
 ¿Qué parque nacional de Cataluña tiene el lago de Sant Maurici?,,Aigüestortes i Estany de Sant Maurici,Which national park in Catalonia contains Sant Maurici lake?,Aigüestortes i Estany de Sant Maurici,Ordesa y Monte Perdido,Picos de Europa,Montseny
 ¿Qué animal es el mayor reptil vivo del mundo?,,Cocodrilo marino,What is the largest living reptile in the world?,Saltwater crocodile,Komodo dragon,Green anaconda,Leatherback turtle
 ¿Qué fenómeno provoca las mareas?,,La atracción de la Luna,What causes the tides?,The Moon's pull,The wind,Ocean currents,The Sun's rotation
@@ -979,7 +968,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué idioma se habla en Quebec además del inglés?,,Francés,Which language is spoken in Quebec besides English?,French,English only,Italian,Spanish
 "¿Qué significa la expresión latina ""in vino veritas""?",,En el vino está la verdad,"What does the Latin expression ""in vino veritas"" mean?",In wine there is truth,Wine is life,Let us toast to truth,Truth intoxicates
 "¿Qué idioma tiene la palabra ""hygge"", sobre el bienestar acogedor?",,Danés,"Which language has the word ""hygge"", about cosy wellbeing?",Danish,Swedish,Finnish,Icelandic
-¿Qué lengua oficial comparte Bélgica con Francia?,,Francés,Which official language does Belgium share with France?,French,Dutch,German,Luxembourgish
 "¿Qué significa ""Gesundheit"", lo que dicen los alemanes tras un estornudo?",,Salud,"What does ""Gesundheit"", said by Germans after a sneeze, mean?",Health,Jesus,Blessing,Take care
 "¿Qué significa ""ubuntu"" en lenguas bantúes como el zulú?",,Humanidad hacia los demás,"What does ""ubuntu"" mean in Bantu languages such as Zulu?",Humanity towards others,Freedom,Mother earth,Closed community
 ¿Qué idioma es oficial en Filipinas junto con el inglés?,,Filipino,Which language is official in the Philippines alongside English?,Filipino,Spanish,Malay,Indonesian
@@ -1119,7 +1107,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Cuál es la capital de Irán?,,Teherán,What is the capital of Iran?,Tehran,Isfahan,Shiraz,Baghdad
 ¿Cuál es la capital de Irak?,,Bagdad,What is the capital of Iraq?,Baghdad,Basra,Mosul,Damascus
 ¿Cuál es la capital de Siria?,,Damasco,What is the capital of Syria?,Damascus,Aleppo,Homs,Beirut
-¿Cuál es la capital de Jordania?,,Amán,What is the capital of Jordan?,Amman,Aqaba,Zarqa,Damascus
 ¿Cuál es la capital de Líbano?,,Beirut,What is the capital of Lebanon?,Beirut,Tripoli (Lebanon),Sidon,Damascus
 ¿Cuál es la capital de Arabia Saudí?,,Riad,What is the capital of Saudi Arabia?,Riyadh,Jeddah,Mecca,Doha
 ¿Cuál es la capital de Emiratos Árabes Unidos?,,Abu Dabi,What is the capital of United Arab Emirates?,Abu Dhabi,Dubai,Sharjah,Doha
@@ -1134,7 +1121,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Cuál es la capital de Laos?,,Vientián,What is the capital of Laos?,Vientiane,Luang Prabang,Pakse,Phnom Penh
 ¿Cuál es la capital de Malasia?,,Kuala Lumpur,What is the capital of Malaysia?,Kuala Lumpur,George Town,Johor Bahru,Manila
 ¿Cuál es la capital de Filipinas?,,Manila,What is the capital of Philippines?,Manila,Cebu,Davao,Kuala Lumpur
-¿Cuál es la capital de Corea del Sur?,,Seúl,What is the capital of South Korea?,Seoul,Busan,Incheon,Pyongyang
 ¿Cuál es la capital de Corea del Norte?,,Pionyang,What is the capital of North Korea?,Pyongyang,Kaesong,Hamhung,Seoul
 ¿Cuál es la capital de China?,,Pekín,What is the capital of China?,Beijing,Shanghai,Hong Kong,Seoul
 ¿Cuál es la capital de Uzbekistán?,,Taskent,What is the capital of Uzbekistan?,Tashkent,Samarkand,Bukhara,Baku
@@ -1291,7 +1277,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 "¿Quién grabó ""The Sound of Silence"" (1964)?",,Simon & Garfunkel,"Who recorded ""The Sound of Silence"" (1964)?",,,,
 "¿Quién grabó ""Superstition"" (1972)?",,Stevie Wonder,"Who recorded ""Superstition"" (1972)?",,,,
 "¿Quién grabó ""What's Going On"" (1971)?",,Marvin Gaye,"Who recorded ""What's Going On"" (1971)?",,,,
-"¿Quién grabó ""I Will Survive"" (1978)?",,Gloria Gaynor,"Who recorded ""I Will Survive"" (1978)?",,,,
 "¿Quién grabó ""Get Lucky"" (2013)?",,Daft Punk,"Who recorded ""Get Lucky"" (2013)?",,,,
 "¿Quién grabó ""Livin' la Vida Loca"" (1999)?",,Ricky Martin,"Who recorded ""Livin' la Vida Loca"" (1999)?",,,,
 "¿Quién grabó ""Macarena"" (1993)?",,Los del Río,"Who recorded ""Macarena"" (1993)?",,,,
@@ -1415,7 +1400,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿A quién se atribuye la patente del teléfono en 1876?,,Alexander Graham Bell,Who is credited with patenting the telephone in 1876?,,,,
 "¿Qué ingeniero español inventó una máquina que jugaba finales de ajedrez, El Ajedrecista?",,Leonardo Torres Quevedo,"Which Spanish engineer invented a chess-endgame-playing machine, El Ajedrecista?",,,,
 ¿Qué empresa japonesa creó la PlayStation?,,Sony,Which Japanese company created the PlayStation?,,,,
-"¿Qué significan las siglas ""GPS""?",,Sistema de Posicionamiento Global,"What does ""GPS"" stand for?",Global Positioning System,Satellite Position Manager,Personal Satellite Guide,Synchronised Positioning Group
 ¿Qué empresa fabrica las tarjetas gráficas GeForce?,,Nvidia,Which company makes GeForce graphics cards?,,,,
 ¿Qué red social se llamó Twitter hasta 2023?,,X,Which social network was called Twitter until 2023?,,,,
 ¿Qué ciudad organizó los Juegos Olímpicos de verano de 1996?,,Atlanta,Which city hosted the 1996 Summer Olympics?,Atlanta,Sydney,Athens,Barcelona
@@ -1572,7 +1556,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué príncipe troyano raptó a Helena?,,Paris,Which Trojan prince abducted Helen?,Paris,Hector,Aeneas,Menelaus
 ¿Qué rey de Micenas dirigió a los griegos en la guerra de Troya?,,Agamenón,Which king of Mycenae led the Greeks in the Trojan War?,Agamemnon,Menelaus,Priam,Achilles
 ¿Qué esposa de Ulises tejía y destejía un sudario para entretener a sus pretendientes?,,Penélope,Which wife of Odysseus wove and unwove a shroud to put off her suitors?,Penelope,Helen,Circe,Calypso
-¿Qué hechicera convirtió en cerdos a los hombres de Ulises?,,Circe,Which sorceress turned Odysseus's men into pigs?,Circe,Calypso,Medea,Penelope
 ¿Cómo se llamaba el cíclope al que cegó Ulises?,,Polifemo,What was the name of the Cyclops blinded by Odysseus?,Polyphemus,Argos,Telemachus,Triton
 ¿Qué héroe montó a Pegaso para matar a la Quimera?,,Belerofonte,Which hero rode Pegasus to kill the Chimera?,Bellerophon,Perseus,Theseus,Jason
 "¿Qué escultor se enamoró de la estatua que había creado, a la que Afrodita dio vida?",,Pigmalión,"Which sculptor fell in love with the statue he had made, which Aphrodite brought to life?",Pygmalion,Narcissus,Orpheus,Theseus
@@ -1691,7 +1674,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué premio entrega la Academia de cine española?,,Los Goya,Which award does the Spanish Film Academy present?,The Goyas,The Gaudí Awards,The Feroz Awards,The Ondas
 ¿Qué premios entrega la Acadèmia del Cinema Català?,,Los Gaudí,Which awards does the Catalan Film Academy present?,The Gaudí Awards,The Goyas,The Max Awards,The Butaca Awards
 ¿En qué año envió Ray Tomlinson el primer correo electrónico entre ordenadores?,,1971,In what year did Ray Tomlinson send the first email between computers?,,,,
-¿Qué empresa creó el lenguaje de programación Java?,,Sun Microsystems,Which company created the Java programming language?,,,,
 ¿Quién creó el lenguaje de programación C?,,Dennis Ritchie,Who created the C programming language?,,,,
 ¿Qué ordenador de 1946 fue uno de los primeros ordenadores electrónicos de propósito general?,,ENIAC,Which 1946 computer was one of the first general-purpose electronic computers?,,,,
 ¿A qué rey vikingo debe su nombre la tecnología Bluetooth?,,Harald Diente Azul,Which Viking king is Bluetooth technology named after?,Harald Bluetooth,Erik the Red,Ragnar Lothbrok,Cnut the Great
@@ -1803,7 +1785,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 "¿Qué árbol emblemático de Canarias puede vivir siglos y tiene una savia roja llamada ""sangre de drago""?",,Drago,"Which emblematic Canary Islands tree can live for centuries and has red sap called ""dragon's blood""?",Dragon tree,Kapok,Canary Island date palm,Canary Island pine
 ¿Qué fenómeno de calentamiento del Pacífico ecuatorial altera el clima de todo el mundo?,,El Niño,Which warming phenomenon in the equatorial Pacific disrupts weather worldwide?,El Niño,Monsoon,Humboldt Current,Cut-off low
 ¿Qué corriente oceánica suaviza el clima de Europa occidental?,,Corriente del Golfo,Which ocean current gives western Europe a milder climate?,Gulf Stream,Humboldt Current,Canary Current,Kuroshio Current
-"¿Qué parque nacional de Lanzarote es famoso por sus ""montañas de fuego""?",,Timanfaya,"Which national park on Lanzarote is famous for its ""fire mountains""?",Timanfaya,Garajonay,Teide,Caldera de Taburiente
 ¿Qué animal es en realidad el delfín más grande?,,Orca,Which animal is actually the largest member of the dolphin family?,Orca,Sperm whale,Beluga,Pilot whale
 "¿Qué ave realiza la migración más larga conocida, entre el Ártico y la Antártida?",,Charrán ártico,"Which bird makes the longest known migration, between the Arctic and Antarctica?",Arctic tern,Albatross,Swallow,White stork
 ¿Qué mamífero tiene la piel negra bajo un pelaje que parece blanco?,,Oso polar,Which mammal has black skin under fur that looks white?,Polar bear,Arctic fox,Arctic hare,Stoat
@@ -1964,7 +1945,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué película de Roberto Benigni ganó tres Óscar en 1999?,,La vida es bella,Which Roberto Benigni film won three Oscars in 1999?,Life Is Beautiful,Cinema Paradiso,Il Postino,Mediterraneo
 ¿Qué película de terror de Stanley Kubrick está basada en una novela de Stephen King?,,El resplandor,Which Stanley Kubrick horror film is based on a Stephen King novel?,The Shining,It,Carrie,Misery
 "¿Qué actor interpreta a Batman en ""The Batman"" (2022)?",,Robert Pattinson,"Which actor plays Batman in ""The Batman"" (2022)?",Robert Pattinson,Christian Bale,Ben Affleck,George Clooney
-"¿Qué actor ganó el Óscar al mejor actor protagonista por ""Oppenheimer""?",,Cillian Murphy,"Which actor won the Oscar for Best Actor for ""Oppenheimer""?",Cillian Murphy,Matt Damon,Bradley Cooper,Paul Giamatti
 ¿Qué película de Paul Thomas Anderson ganó el Óscar a la mejor película en 2026?,,Una batalla tras otra,Which Paul Thomas Anderson film won the Oscar for Best Picture in 2026?,One Battle After Another,Sinners,Hamnet,Frankenstein
 ¿Qué comedia de TV3 de 1999 protagonizaban Joel Joan y Jordi Sánchez?,,Plats bruts,Which 1999 TV3 comedy starred Joel Joan and Jordi Sánchez?,Plats bruts,Majoria absoluta,Polònia,Merlí
 "¿En qué localidad malagueña se rodó la serie ""Verano azul""?",,Nerja,"In which town in Málaga province was the series ""Verano azul"" filmed?",Nerja,Marbella,Torremolinos,Estepona
@@ -1988,7 +1968,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 "¿Cómo se llama el mayordomo de Bruce Wayne, Batman?",,Alfred,What is the name of Bruce Wayne's (Batman's) butler?,Alfred,Jarvis,Lucius,Gordon
 ¿En qué concurso de talentos los coaches giran sus sillas al oír una voz que les gusta?,,La Voz,In which talent show do the coaches turn their chairs when they hear a voice they like?,The Voice,The X Factor,Got Talent,Operación Triunfo
 ¿Qué compañía de circo sin animales tiene su sede en Montreal?,,Cirque du Soleil,Which animal-free circus company is based in Montreal?,Cirque du Soleil,Ringling Bros.,Circo Price,Circus Roncalli
-¿Qué juego de mesa de losetas debe su nombre a una ciudad amurallada francesa?,,Carcassonne,Which tile-laying board game is named after a walled French city?,Carcassonne,Catan,Ticket to Ride,Azul
 ¿En qué videojuego de Nintendo el mapache Tom Nook vende casas a los vecinos?,,Animal Crossing,In which Nintendo game does the raccoon Tom Nook sell houses to villagers?,Animal Crossing,Pokémon,Kirby,Splatoon
 ¿Qué metal casi indestructible recubre el esqueleto de Lobezno?,,Adamantium,Which almost indestructible metal coats Wolverine's skeleton?,Adamantium,Vibranium,Kryptonite,Uru
 ¿En qué periódico trabaja Clark Kent?,,Daily Planet,Which newspaper does Clark Kent work for?,Daily Planet,Daily Bugle,Gotham Gazette,The New York Times
@@ -2134,7 +2113,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 "¿Qué escritor británico creó ""Las crónicas de Narnia""?",,C. S. Lewis,"Which British writer created ""The Chronicles of Narnia""?",C. S. Lewis,J. R. R. Tolkien,Roald Dahl,Lewis Carroll
 "¿Quién escribió ""Mujercitas""?",,Louisa May Alcott,"Who wrote ""Little Women""?",Louisa May Alcott,Jane Austen,Harriet Beecher Stowe,Emily Dickinson
 "¿Qué escritor estadounidense es autor de ""It"" y ""El resplandor""?",,Stephen King,"Which American writer wrote ""It"" and ""The Shining""?",Stephen King,Dean Koontz,H. P. Lovecraft,Edgar Allan Poe
-"¿Qué gran templo de la Acrópolis de Atenas, construido en el siglo V a. C., estaba dedicado a Atenea Pártenos?",,Partenón,"Which great temple on the Acropolis of Athens, built in the 5th century BC, was dedicated to Athena Parthenos?",Parthenon,Pantheon,Temple of Hephaestus,Temple of Olympian Zeus
 ¿En qué ciudad se encuentra el templo de la Sagrada Familia?,,Barcelona,In which city is the Sagrada Família church?,Barcelona,Madrid,Valencia,Seville
 "¿En qué museo de Ámsterdam se expone ""La ronda de noche"" de Rembrandt?",,Rijksmuseum,"In which Amsterdam museum is Rembrandt's ""The Night Watch"" displayed?",Rijksmuseum,Van Gogh Museum,Mauritshuis,Stedelijk Museum
 "¿Qué escritora británica es autora de ""La señora Dalloway""?",,Virginia Woolf,"Which British writer is the author of ""Mrs Dalloway""?",Virginia Woolf,Agatha Christie,Doris Lessing,Mary Shelley
@@ -2391,7 +2369,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Cómo se llamaban los guerreros de la nobleza militar del Japón feudal?,,Samuráis,What were the warriors of the military nobility of feudal Japan called?,Samurai,Mamluks,Janissaries,Cossacks
 ¿Qué movimiento cultural nació en Italia en el siglo XV y recuperó la cultura clásica grecorromana?,,Renacimiento,Which cultural movement was born in Italy in the 15th century and revived classical Greco-Roman culture?,Renaissance,Baroque,Romanticism,Enlightenment
 ¿Qué pedagogo francés impulsó los Juegos Olímpicos modernos y fundó el COI en 1894?,,Pierre de Coubertin,Which French educator promoted the modern Olympic Games and founded the IOC in 1894?,Pierre de Coubertin,Avery Brundage,Juan Antonio Samaranch,Jacques Rogge
-¿Qué emperador indio de la dinastía Maurya se convirtió al budismo tras la guerra de Kalinga?,,Ashoka,Which Indian emperor of the Maurya dynasty converted to Buddhism after the Kalinga War?,Ashoka,Chandragupta Maurya,Akbar,Babur
 ¿Qué explorador escocés fue encontrado en África por el periodista Henry Stanley en 1871?,,David Livingstone,Which Scottish explorer was found in Africa by journalist Henry Stanley in 1871?,David Livingstone,Richard Burton,John Hanning Speke,Mungo Park
 "¿Qué explorador español fue el primer europeo en ver el océano Pacífico desde América, en 1513?",,Vasco Núñez de Balboa,"Which Spanish explorer was the first European to see the Pacific Ocean from the Americas, in 1513?",Vasco Núñez de Balboa,Juan Ponce de León,Francisco de Orellana,Hernando de Soto
 ¿En qué año se proclamó la Primera República española?,,1873,In what year was the First Spanish Republic proclaimed?,1873,1868,1898,1854
@@ -2676,7 +2653,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 "¿En qué país está el lago Balatón, el mayor de Europa central?",,Hungría,"In which country is Lake Balaton, the largest lake in Central Europe?",Hungary,Austria,Slovakia,Czechia
 ¿En qué ciudad fue asesinado Julio César?,,Roma,In which city was Julius Caesar assassinated?,Rome,Alexandria,Ravenna,Pompeii
 ¿Qué monumento de la antigua Roma era un anfiteatro para combates de gladiadores?,,Coliseo,Which ancient Roman monument was an amphitheatre for gladiator fights?,Colosseum,Pantheon,Circus Maximus,Roman Forum
-¿Qué navegante portugués dio nombre al océano Pacífico?,,Fernando de Magallanes,Which Portuguese navigator gave the Pacific Ocean its name?,Ferdinand Magellan,Vasco da Gama,Bartolomeu Dias,Pedro Álvares Cabral
 "¿Qué liga comercial medieval unió ciudades del norte de Europa como Lübeck, Hamburgo y Bergen?",,Liga Hanseática,"Which medieval trading league united northern European cities such as Lübeck, Hamburg and Bergen?",Hanseatic League,Delian League,Lombard League,League of Cambrai
 ¿Qué instrumento usa el médico para escuchar el corazón y los pulmones?,,Estetoscopio,Which instrument does a doctor use to listen to the heart and lungs?,Stethoscope,Otoscope,Blood pressure monitor,Thermometer
 ¿Cuál es el planeta más denso del sistema solar?,,Tierra,Which is the densest planet in the solar system?,Earth,Mercury,Venus,Jupiter
@@ -2834,7 +2810,6 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué sacerdote y filólogo mallorquín impulsó el «Diccionari català-valencià-balear»?,,Antoni Maria Alcover,"Which Majorcan priest and philologist launched the ""Catalan-Valencian-Balearic Dictionary""?",Antoni Maria Alcover,Pompeu Fabra,Joan Coromines,Marià Aguiló
 ¿Qué monje creó el alfabeto armenio a comienzos del siglo V?,,Mesrop Mashtots,Which monk created the Armenian alphabet in the early 5th century?,Mesrop Mashtots,Gregory the Illuminator,Movses Khorenatsi,Ulfilas
 "¿Qué lengua criolla se habla en Aruba, Curazao y Bonaire?",,Papiamento,"Which creole language is spoken in Aruba, Curaçao and Bonaire?",Papiamento,Sranan Tongo,Jamaican Patois,Chavacano
-¿Cuál es la capital del Reino Unido?,,Londres,What is the capital of the United Kingdom?,London,Edinburgh,Dublin,Manchester
 ¿Qué mar separa la península arábiga del noreste de África?,,Mar Rojo,Which sea separates the Arabian Peninsula from north-east Africa?,Red Sea,Black Sea,Caspian Sea,Dead Sea
 "¿En qué país se encuentra el Salto Ángel, la cascada ininterrumpida más alta del mundo?",,Venezuela,"In which country is Angel Falls, the world's highest uninterrupted waterfall?",Venezuela,Brazil,Guyana,Colombia
 ¿Qué país tiene la única bandera nacional que no es rectangular ni cuadrada?,,Nepal,Which country has the only national flag that is neither rectangular nor square?,Nepal,Bhutan,Switzerland,Qatar
@@ -3426,3 +3401,38 @@ pregunta_es,visual,correcta_es,pregunta,correcta,incorrecta1,incorrecta2,incorre
 ¿Qué película ganó el Goya 2026 a la Mejor Película?,,Los domingos,Which film won the 2026 Goya for Best Film?,The Sundays,,,
 "¿Qué país ganó por primera vez Eurovisión en 2026, en Viena, con la canción «Bangaranga»?",,Bulgaria,"Which country won Eurovision for the first time in 2026, in Vienna, with the song «Bangaranga»?",,,Romania,Australia
 "¿Qué misión tripulada rodeó la Luna en abril de 2026, la primera desde el Apolo 17?",,Artemis II,"Which crewed mission flew around the Moon in April 2026, the first since Apollo 17?",,,,Apollo 18
+¿Qué país africano tiene a Yamusukro como capital oficial?,,Costa de Marfil,Which African country has Yamoussoukro as its official capital?,Ivory Coast,Ghana,Senegal,Cameroon
+¿Cuál es la montaña más alta del mundo sobre el nivel del mar?,,Everest,Which is the highest mountain in the world above sea level?,Everest,K2,Mont Blanc,Kilimanjaro
+¿Qué dinastía gobernó Egipto desde la muerte de Alejandro Magno hasta Cleopatra?,,Ptolemaica,Which dynasty ruled Egypt from the death of Alexander the Great until Cleopatra?,Ptolemaic,Ramesside,Seleucid,Umayyad
+¿Qué rey de Castilla conquistó Sevilla en 1248?,,Fernando III el Santo,Which king of Castile conquered Seville in 1248?,Ferdinand III the Saint,Alfonso X the Wise,Alfonso VIII,Sancho IV
+"¿Qué otra ciudad romana quedó sepultada por el Vesubio en el año 79, junto a Pompeya?",,Herculano,"Which other Roman city was buried by Vesuvius in AD 79, together with Pompeii?",Herculaneum,Capua,Ostia,Paestum
+¿Qué tipo de célula sanguínea transporta el oxígeno?,,Glóbulo rojo,Which type of blood cell carries oxygen?,Red blood cell,White blood cell,Platelet,Lymphocyte
+"¿Qué ley física establece que, a temperatura constante, la presión de un gas es inversamente proporcional a su volumen?",,Ley de Boyle,"Which physical law states that, at constant temperature, the pressure of a gas is inversely proportional to its volume?",Boyle's law,Charles's law,Avogadro's law,Ohm's law
+¿Qué gas forma la capa que protege la Tierra de gran parte de la radiación ultravioleta del Sol?,,Ozono,Which gas forms the layer that shields the Earth from much of the Sun's ultraviolet radiation?,Ozone,Methane,Argon,Helium
+"¿Qué novela de Miguel Delibes narra la vida de Daniel, «el Mochuelo»?",,El camino,"Which Miguel Delibes novel tells the story of Daniel, «el Mochuelo»?",El camino,Los santos inocentes,La sombra del ciprés es alargada,Las ratas
+"¿Qué autor escribió la trilogía «Millennium», iniciada con «Los hombres que no amaban a las mujeres»?",,Stieg Larsson,"Which author wrote the «Millennium» trilogy, starting with «The Girl with the Dragon Tattoo»?",Stieg Larsson,Henning Mankell,Jo Nesbø,Camilla Läckberg
+¿Qué tenista suizo ganó 20 Grand Slams antes de retirarse en 2022?,,Roger Federer,Which Swiss tennis player won 20 Grand Slams before retiring in 2022?,Roger Federer,Stan Wawrinka,Marin Čilić,Andy Murray
+"¿Cuántos puntos vale un touchdown en fútbol americano, sin contar el punto extra?",,6,"How many points is a touchdown worth in American football, not counting the extra point?",6,7,3,5
+¿En qué ciudad se disputa el Gran Premio de Mónaco de Fórmula 1?,,Montecarlo,In which city is the Formula 1 Monaco Grand Prix held?,Monte Carlo,Nice,Cannes,Genoa
+¿Cuál es el apellido del golfista estadounidense apodado «Tiger»?,,Woods,What is the surname of the American golfer nicknamed «Tiger»?,Woods,Mickelson,Nicklaus,Palmer
+¿Qué personaje de Nintendo es un pequeño héroe con gorra verde que rescata a Zelda?,,Link,Which Nintendo character is a young hero in a green cap who rescues Zelda?,Link,Ganon,Sheik,Epona
+¿En qué videojuego se recogen anillos dorados para no perder la vida?,,Sonic the Hedgehog,In which video game do you collect golden rings to avoid losing a life?,Sonic the Hedgehog,Crash Bandicoot,Rayman,Donkey Kong
+¿Cuántos dados se usan en una partida normal de Monopoly?,,2,How many dice are used in a normal game of Monopoly?,2,1,3,4
+¿Cuántos colores se distinguen tradicionalmente en el arcoíris?,,7,How many colours are traditionally distinguished in a rainbow?,7,5,6,8
+¿En qué ciudad ficticia se ambienta el videojuego «Grand Theft Auto V»?,,Los Santos,In which fictional city is the video game «Grand Theft Auto V» set?,Los Santos,Vice City,Liberty City,San Fierro
+¿Qué directora ganó el Óscar a la mejor dirección por «Nomadland»?,,Chloé Zhao,Which director won the Oscar for Best Director for «Nomadland»?,Chloé Zhao,Kathryn Bigelow,Greta Gerwig,Jane Campion
+¿Qué película de Pedro Almodóvar ganó el Óscar al mejor guion original en 2003?,,Hable con ella,Which Pedro Almodóvar film won the Oscar for Best Original Screenplay in 2003?,Talk to Her,Volver,Pain and Glory,Bad Education
+¿Qué cantante lidera el grupo irlandés U2?,,Bono,Which singer fronts the Irish band U2?,Bono,Sting,Bob Geldof,Van Morrison
+¿Qué violinista italiano es famoso por sus 24 «Caprichos»?,,Niccolò Paganini,Which Italian violinist is famous for his 24 «Caprices»?,Niccolò Paganini,Antonio Vivaldi,Arcangelo Corelli,Giuseppe Tartini
+¿Qué legumbre es la base de la fabada asturiana?,,Fabes (alubias blancas),Which legume is the basis of the Asturian fabada?,Fabes (white beans),Lentils,Chickpeas,Green beans
+¿Qué pasta corta tiene forma de tubo con los extremos cortados en diagonal?,,Penne,Which short pasta is shaped like a tube with diagonally cut ends?,Penne,Farfalle,Fusilli,Tagliatelle
+"¿Qué queso de oveja ahumado, típico del País Vasco y Navarra, tiene denominación de origen?",,Idiazábal,"Which smoked sheep's cheese, typical of the Basque Country and Navarre, has a protected designation of origin?",Idiazábal,Manchego,Cabrales,Tetilla
+¿Qué red social usa el logotipo de una cámara con un degradado de colores?,,Instagram,Which social network uses a camera logo with a colour gradient?,Instagram,TikTok,Snapchat,Pinterest
+¿Qué protocolo seguro de navegación web se indica con una «S» al final de las siglas?,,HTTPS,Which secure web browsing protocol is indicated by an «S» at the end of its acronym?,HTTPS,FTPS,SMTP,SSH
+¿Qué animal australiano lleva a sus crías en una bolsa y se desplaza a saltos?,,Canguro,Which Australian animal carries its young in a pouch and moves by hopping?,Kangaroo,Koala,Platypus,Tasmanian devil
+"¿Qué mamífero, además del ornitorrinco, pone huevos?",,Equidna,"Which mammal, besides the platypus, lays eggs?",Echidna,Kangaroo,Koala,Tasmanian devil
+¿Qué significa «shukran» en árabe?,,Gracias,What does «shukran» mean in Arabic?,Thank you,Goodbye,Hello,Sorry
+¿Qué significa «spasibo» en ruso?,,Gracias,What does «spasibo» mean in Russian?,Thank you,Hello,Goodbye,Welcome
+¿Qué significa «obrigado» en portugués?,,Gracias,What does «obrigado» mean in Portuguese?,Thank you,Please,Sorry,Goodbye
+¿Cómo se llama la diosa hindú de la riqueza y la fortuna?,,Lakshmi,What is the Hindu goddess of wealth and fortune called?,Lakshmi,Parvati,Saraswati,Kali
+¿Qué hechicera ayudó a Jasón a conseguir el vellocino de oro?,,Medea,Which sorceress helped Jason obtain the Golden Fleece?,Medea,Circe,Calypso,Ariadne
